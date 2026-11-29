@@ -12507,7 +12507,7 @@
     "id": 97,
     "eventId": 97,
     "outline": "サードイベントの凄まじさを受け、本当にRAD WEEKENDを超えられるかもしれないと期待され始めたVivid BAD SQUAD。そんな折、大河から「大事な話がある」と呼び出され——。",
-    "bannerGameCharacterUnitId": 9,
+    "bannerGameCharacterUnitId": 10,
     "assetbundleName": "event_fire_2023",
     "eventStoryEpisodes": [
       {
@@ -26140,6 +26140,4208 @@
           {
             "storyType": "event_story",
             "resourceBoxId": 151
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 200,
+    "eventId": 200,
+    "outline": "修行と休養を終え、次に進むべき道を考え始めるワンダーランズ×ショウタイム。そんな時、かつて映画撮影で関わった大原監督から連絡が。監督はなんと、類に役者としてドラマCMへの出演を希望しており……！？",
+    "bannerGameCharacterUnitId": 16,
+    "assetbundleName": "event_direction_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001619,
+        "eventStoryId": 200,
+        "episodeNo": 1,
+        "title": "道を決めるその前に",
+        "assetbundleName": "event_direction_2026_01",
+        "scenarioId": "event_200_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001620,
+        "eventStoryId": 200,
+        "episodeNo": 2,
+        "title": "ドラマに出るなら",
+        "assetbundleName": "event_direction_2026_02",
+        "scenarioId": "event_200_02",
+        "releaseConditionId": 119901,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001621,
+        "eventStoryId": 200,
+        "episodeNo": 3,
+        "title": "大人の事情",
+        "assetbundleName": "event_direction_2026_03",
+        "scenarioId": "event_200_03",
+        "releaseConditionId": 119902,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001622,
+        "eventStoryId": 200,
+        "episodeNo": 4,
+        "title": "波乱の幕開け？",
+        "assetbundleName": "event_direction_2026_04",
+        "scenarioId": "event_200_04",
+        "releaseConditionId": 119903,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001623,
+        "eventStoryId": 200,
+        "episodeNo": 5,
+        "title": "迫るものを撮るには",
+        "assetbundleName": "event_direction_2026_05",
+        "scenarioId": "event_200_05",
+        "releaseConditionId": 119904,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001624,
+        "eventStoryId": 200,
+        "episodeNo": 6,
+        "title": "生の感情",
+        "assetbundleName": "event_direction_2026_06",
+        "scenarioId": "event_200_06",
+        "releaseConditionId": 119905,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001625,
+        "eventStoryId": 200,
+        "episodeNo": 7,
+        "title": "ファンのために",
+        "assetbundleName": "event_direction_2026_07",
+        "scenarioId": "event_200_07",
+        "releaseConditionId": 119906,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001626,
+        "eventStoryId": 200,
+        "episodeNo": 8,
+        "title": "残照の中で",
+        "assetbundleName": "event_direction_2026_08",
+        "scenarioId": "event_200_08",
+        "releaseConditionId": 119907,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 152
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 201,
+    "eventId": 201,
+    "outline": "RUSH BEATSに向けて、実践を積みながら腕を磨くVivid BAD SQUAD。しかし、杏を中心に言葉の壁に躓いてしまう。焦る中、予選の日は刻一刻と近づき——！？",
+    "bannerGameCharacterUnitId": 10,
+    "assetbundleName": "event_show_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001627,
+        "eventStoryId": 201,
+        "episodeNo": 1,
+        "title": "予選は目前",
+        "assetbundleName": "event_show_2026_01",
+        "scenarioId": "event_201_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001628,
+        "eventStoryId": 201,
+        "episodeNo": 2,
+        "title": "つのる焦燥",
+        "assetbundleName": "event_show_2026_02",
+        "scenarioId": "event_201_02",
+        "releaseConditionId": 120001,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001629,
+        "eventStoryId": 201,
+        "episodeNo": 3,
+        "title": "悔しさをバネに",
+        "assetbundleName": "event_show_2026_03",
+        "scenarioId": "event_201_03",
+        "releaseConditionId": 120002,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001630,
+        "eventStoryId": 201,
+        "episodeNo": 4,
+        "title": "はやる気持ち",
+        "assetbundleName": "event_show_2026_04",
+        "scenarioId": "event_201_04",
+        "releaseConditionId": 120003,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001631,
+        "eventStoryId": 201,
+        "episodeNo": 5,
+        "title": "見えた光明",
+        "assetbundleName": "event_show_2026_05",
+        "scenarioId": "event_201_05",
+        "releaseConditionId": 120004,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001632,
+        "eventStoryId": 201,
+        "episodeNo": 6,
+        "title": "掴んだ音は",
+        "assetbundleName": "event_show_2026_06",
+        "scenarioId": "event_201_06",
+        "releaseConditionId": 120005,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001633,
+        "eventStoryId": 201,
+        "episodeNo": 7,
+        "title": "準備は万端",
+        "assetbundleName": "event_show_2026_07",
+        "scenarioId": "event_201_07",
+        "releaseConditionId": 120006,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001634,
+        "eventStoryId": 201,
+        "episodeNo": 8,
+        "title": "歌を、言葉を",
+        "assetbundleName": "event_show_2026_08",
+        "scenarioId": "event_201_08",
+        "releaseConditionId": 120007,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 153
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 202,
+    "eventId": 202,
+    "outline": "とあるセカイで突如邂逅した一歌、遥、えむ、奏、ミク。お互いのセカイについて話すために集まると、曲作りをしている少女と出会う。だが、その少女はある事情で音楽から離れようとしており……？",
+    "assetbundleName": "event_wl_3rd_part1_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001635,
+        "eventStoryId": 202,
+        "episodeNo": 1,
+        "title": "木の下での出会い",
+        "assetbundleName": "event_wl_3rd_part1_2026_01",
+        "scenarioId": "wl_3rd_group1_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001636,
+        "eventStoryId": 202,
+        "gameCharacterId": 6,
+        "episodeNo": 2,
+        "title": "この手を伸ばして",
+        "assetbundleName": "event_wl_3rd_part1_2026_02",
+        "scenarioId": "wl_3rd_group1_02",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001637,
+        "eventStoryId": 202,
+        "gameCharacterId": 1,
+        "episodeNo": 3,
+        "title": "寄り添うためには",
+        "assetbundleName": "event_wl_3rd_part1_2026_03",
+        "scenarioId": "wl_3rd_group1_03",
+        "releaseConditionId": 120102,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001638,
+        "eventStoryId": 202,
+        "gameCharacterId": 14,
+        "episodeNo": 4,
+        "title": "どこにいても、何をしていても",
+        "assetbundleName": "event_wl_3rd_part1_2026_04",
+        "scenarioId": "wl_3rd_group1_04",
+        "releaseConditionId": 120103,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001639,
+        "eventStoryId": 202,
+        "gameCharacterId": 17,
+        "episodeNo": 5,
+        "title": "乗り越えた先にあるもの",
+        "assetbundleName": "event_wl_3rd_part1_2026_05",
+        "scenarioId": "wl_3rd_group1_05",
+        "releaseConditionId": 120104,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001640,
+        "eventStoryId": 202,
+        "gameCharacterId": 21,
+        "episodeNo": 6,
+        "title": "約束のPasserelle",
+        "assetbundleName": "event_wl_3rd_part1_2026_06",
+        "scenarioId": "wl_3rd_group1_06",
+        "releaseConditionId": 120105,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001641,
+        "eventStoryId": 202,
+        "episodeNo": 7,
+        "title": "終わらない物語",
+        "assetbundleName": "event_wl_3rd_part1_2026_07",
+        "scenarioId": "wl_3rd_group1_07",
+        "releaseConditionId": 120106,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 154
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 203,
+    "eventId": 203,
+    "outline": "忙しさが続く中、事務所からリフレッシュのための休みをもらったLeo\/need。みんなでやりたいことや行きたい場所について相談するうちに、穂波は子供の頃のある記憶を思い出して——。",
+    "bannerGameCharacterUnitId": 3,
+    "assetbundleName": "event_tracingmemories_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001642,
+        "eventStoryId": 203,
+        "episodeNo": 1,
+        "title": "忙しさの裏側で",
+        "assetbundleName": "event_tracingmemories_2026_01",
+        "scenarioId": "event_203_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001643,
+        "eventStoryId": 203,
+        "episodeNo": 2,
+        "title": "最高のオフを！",
+        "assetbundleName": "event_tracingmemories_2026_02",
+        "scenarioId": "event_203_02",
+        "releaseConditionId": 120201,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001644,
+        "eventStoryId": 203,
+        "episodeNo": 3,
+        "title": "出会った頃は",
+        "assetbundleName": "event_tracingmemories_2026_03",
+        "scenarioId": "event_203_03",
+        "releaseConditionId": 120202,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001645,
+        "eventStoryId": 203,
+        "episodeNo": 4,
+        "title": "きっかけ",
+        "assetbundleName": "event_tracingmemories_2026_04",
+        "scenarioId": "event_203_04",
+        "releaseConditionId": 120203,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001646,
+        "eventStoryId": 203,
+        "episodeNo": 5,
+        "title": "小さな大冒険",
+        "assetbundleName": "event_tracingmemories_2026_05",
+        "scenarioId": "event_203_05",
+        "releaseConditionId": 120204,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001647,
+        "eventStoryId": 203,
+        "episodeNo": 6,
+        "title": "いつの間にか",
+        "assetbundleName": "event_tracingmemories_2026_06",
+        "scenarioId": "event_203_06",
+        "releaseConditionId": 120205,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001648,
+        "eventStoryId": 203,
+        "episodeNo": 7,
+        "title": "一番嬉しいこと",
+        "assetbundleName": "event_tracingmemories_2026_07",
+        "scenarioId": "event_203_07",
+        "releaseConditionId": 120206,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001649,
+        "eventStoryId": 203,
+        "episodeNo": 8,
+        "title": "心のままに",
+        "assetbundleName": "event_tracingmemories_2026_08",
+        "scenarioId": "event_203_08",
+        "releaseConditionId": 120207,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 156
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "eventId": 204,
+    "outline": "RUSH BEATSの予選に挑むVivid BAD SQUAD。セカンドステージでも会場を大いに盛り上げ、観客達からはダークホースとして実力が認められる。そんな中、こはね達はとある人物に声をかけられて……？",
+    "bannerGameCharacterUnitId": 9,
+    "assetbundleName": "event_staysolid_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001650,
+        "eventStoryId": 204,
+        "episodeNo": 1,
+        "title": "予選の結果は",
+        "assetbundleName": "event_staysolid_2026_01",
+        "scenarioId": "event_204_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001651,
+        "eventStoryId": 204,
+        "episodeNo": 2,
+        "title": "予想外の申し出",
+        "assetbundleName": "event_staysolid_2026_02",
+        "scenarioId": "event_204_02",
+        "releaseConditionId": 120301,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001652,
+        "eventStoryId": 204,
+        "episodeNo": 3,
+        "title": "それぞれの意見",
+        "assetbundleName": "event_staysolid_2026_03",
+        "scenarioId": "event_204_03",
+        "releaseConditionId": 120302,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001653,
+        "eventStoryId": 204,
+        "episodeNo": 4,
+        "title": "音楽への想い",
+        "assetbundleName": "event_staysolid_2026_04",
+        "scenarioId": "event_204_04",
+        "releaseConditionId": 120303,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001654,
+        "eventStoryId": 204,
+        "episodeNo": 5,
+        "title": "Eagle music",
+        "assetbundleName": "event_staysolid_2026_05",
+        "scenarioId": "event_204_05",
+        "releaseConditionId": 120304,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001655,
+        "eventStoryId": 204,
+        "episodeNo": 6,
+        "title": "視線",
+        "assetbundleName": "event_staysolid_2026_06",
+        "scenarioId": "event_204_06",
+        "releaseConditionId": 120305,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001656,
+        "eventStoryId": 204,
+        "episodeNo": 7,
+        "title": "私達の進み方",
+        "assetbundleName": "event_staysolid_2026_07",
+        "scenarioId": "event_204_07",
+        "releaseConditionId": 120306,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001657,
+        "eventStoryId": 204,
+        "episodeNo": 8,
+        "title": "再会、そして",
+        "assetbundleName": "event_staysolid_2026_08",
+        "scenarioId": "event_204_08",
+        "releaseConditionId": 120307,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 157
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "eventId": 205,
+    "outline": "セカイで出会った志歩、みのり、杏、司、リン、レン。ある想いの欠片をきっかけに、夢を諦めるかどうかの瀬戸際にいる青年と出会う。夢を追う者同士、ひと肌脱ぐことになるが——！？",
+    "assetbundleName": "event_wl_3rd_part2_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001658,
+        "eventStoryId": 205,
+        "episodeNo": 1,
+        "title": "導かれた出会い",
+        "assetbundleName": "event_wl_3rd_part2_2026_01",
+        "scenarioId": "wl_3rd_group2_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001659,
+        "eventStoryId": 205,
+        "gameCharacterId": 5,
+        "episodeNo": 2,
+        "title": "ビシバシポジティブ！",
+        "assetbundleName": "event_wl_3rd_part2_2026_02",
+        "scenarioId": "wl_3rd_group2_02",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001660,
+        "eventStoryId": 205,
+        "gameCharacterId": 22,
+        "episodeNo": 3,
+        "title": "記憶に触れて",
+        "assetbundleName": "event_wl_3rd_part2_2026_03",
+        "scenarioId": "wl_3rd_group2_03",
+        "releaseConditionId": 120402,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001661,
+        "eventStoryId": 205,
+        "gameCharacterId": 4,
+        "episodeNo": 4,
+        "title": "想いと熱",
+        "assetbundleName": "event_wl_3rd_part2_2026_04",
+        "scenarioId": "wl_3rd_group2_04",
+        "releaseConditionId": 120403,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001662,
+        "eventStoryId": 205,
+        "gameCharacterId": 10,
+        "episodeNo": 5,
+        "title": "受け止めて、一緒に",
+        "assetbundleName": "event_wl_3rd_part2_2026_05",
+        "scenarioId": "wl_3rd_group2_05",
+        "releaseConditionId": 120404,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001663,
+        "eventStoryId": 205,
+        "gameCharacterId": 23,
+        "episodeNo": 6,
+        "title": "重なる想い、そして……",
+        "assetbundleName": "event_wl_3rd_part2_2026_06",
+        "scenarioId": "wl_3rd_group2_06",
+        "releaseConditionId": 120405,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001664,
+        "eventStoryId": 205,
+        "gameCharacterId": 13,
+        "episodeNo": 7,
+        "title": "ピンチをチャンスに！",
+        "assetbundleName": "event_wl_3rd_part2_2026_07",
+        "scenarioId": "wl_3rd_group2_07",
+        "releaseConditionId": 120406,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001665,
+        "eventStoryId": 205,
+        "episodeNo": 8,
+        "title": "夢は続く",
+        "assetbundleName": "event_wl_3rd_part2_2026_08",
+        "scenarioId": "wl_3rd_group2_08",
+        "releaseConditionId": 120407,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 158
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "eventId": 206,
+    "outline": "ある日、MORE MORE JUMP！のブライダル配信用衣装を作る手伝いをすることになった瑞希。しかしそんな中、瑞希達は迷子の小鳥と出会う。みんなで探した甲斐あって、どうにか飼い主を見つけることができるが——。",
+    "bannerGameCharacterUnitId": 20,
+    "assetbundleName": "event_edge_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001666,
+        "eventStoryId": 206,
+        "episodeNo": 1,
+        "title": "花嫁さん風衣装を作ろう！",
+        "assetbundleName": "event_edge_2026_01",
+        "scenarioId": "event_206_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001667,
+        "eventStoryId": 206,
+        "episodeNo": 2,
+        "title": "ようこそ小鳥さん",
+        "assetbundleName": "event_edge_2026_02",
+        "scenarioId": "event_206_02",
+        "releaseConditionId": 120501,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001668,
+        "eventStoryId": 206,
+        "episodeNo": 3,
+        "title": "織り成す日々",
+        "assetbundleName": "event_edge_2026_03",
+        "scenarioId": "event_206_03",
+        "releaseConditionId": 120502,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001669,
+        "eventStoryId": 206,
+        "episodeNo": 4,
+        "title": "見つけた手がかり",
+        "assetbundleName": "event_edge_2026_04",
+        "scenarioId": "event_206_04",
+        "releaseConditionId": 120503,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001670,
+        "eventStoryId": 206,
+        "episodeNo": 5,
+        "title": "最後のひと時",
+        "assetbundleName": "event_edge_2026_05",
+        "scenarioId": "event_206_05",
+        "releaseConditionId": 120504,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001671,
+        "eventStoryId": 206,
+        "episodeNo": 6,
+        "title": "キミは静かに",
+        "assetbundleName": "event_edge_2026_06",
+        "scenarioId": "event_206_06",
+        "releaseConditionId": 120505,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001672,
+        "eventStoryId": 206,
+        "episodeNo": 7,
+        "title": "形に",
+        "assetbundleName": "event_edge_2026_07",
+        "scenarioId": "event_206_07",
+        "releaseConditionId": 120506,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001673,
+        "eventStoryId": 206,
+        "episodeNo": 8,
+        "title": "空の向こうでも",
+        "assetbundleName": "event_edge_2026_08",
+        "scenarioId": "event_206_08",
+        "releaseConditionId": 120507,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 160
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "eventId": 207,
+    "outline": "セカイで出会った穂波、雫、こはね、まふゆ、ルカは、色が濁ってしまった想いの欠片を見つける。その欠片が垣間見せた記憶には、『こんな自分、大嫌い』とうつむく少女の姿があって——。",
+    "assetbundleName": "event_wl_3rd_part3_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001674,
+        "eventStoryId": 207,
+        "episodeNo": 1,
+        "title": "思いがけない出会い",
+        "assetbundleName": "event_wl_3rd_part3_2026_01",
+        "scenarioId": "wl_3rd_group3_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001675,
+        "eventStoryId": 207,
+        "gameCharacterId": 24,
+        "episodeNo": 2,
+        "title": "傷だらけの想いを",
+        "assetbundleName": "event_wl_3rd_part3_2026_02",
+        "scenarioId": "wl_3rd_group3_02",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001676,
+        "eventStoryId": 207,
+        "gameCharacterId": 8,
+        "episodeNo": 3,
+        "title": "カメラの向こうで",
+        "assetbundleName": "event_wl_3rd_part3_2026_03",
+        "scenarioId": "wl_3rd_group3_03",
+        "releaseConditionId": 120602,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001677,
+        "eventStoryId": 207,
+        "gameCharacterId": 3,
+        "episodeNo": 4,
+        "title": "重なる痛み",
+        "assetbundleName": "event_wl_3rd_part3_2026_04",
+        "scenarioId": "wl_3rd_group3_04",
+        "releaseConditionId": 120603,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001678,
+        "eventStoryId": 207,
+        "gameCharacterId": 9,
+        "episodeNo": 5,
+        "title": "大事なもの",
+        "assetbundleName": "event_wl_3rd_part3_2026_05",
+        "scenarioId": "wl_3rd_group3_05",
+        "releaseConditionId": 120604,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001679,
+        "eventStoryId": 207,
+        "gameCharacterId": 18,
+        "episodeNo": 6,
+        "title": "小さな変化",
+        "assetbundleName": "event_wl_3rd_part3_2026_06",
+        "scenarioId": "wl_3rd_group3_06",
+        "releaseConditionId": 120605,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001680,
+        "eventStoryId": 207,
+        "episodeNo": 7,
+        "title": "光の中で",
+        "assetbundleName": "event_wl_3rd_part3_2026_07",
+        "scenarioId": "wl_3rd_group3_07",
+        "releaseConditionId": 120606,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 161
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 208,
+    "eventId": 208,
+    "outline": "会議により自分達の公演をやろうと決めたワンダーランズ×ショウタイム。榊の協力で劇場の確保も叶い順調に初日を迎える。しかし公演後榊から「この公演はまだ良くなる。よければ手伝わせてくれない？」と言われ——。",
+    "bannerGameCharacterUnitId": 13,
+    "assetbundleName": "event_monster_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001681,
+        "eventStoryId": 208,
+        "episodeNo": 1,
+        "title": "オレ達の公演を",
+        "assetbundleName": "event_monster_2026_01",
+        "scenarioId": "event_208_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001682,
+        "eventStoryId": 208,
+        "episodeNo": 2,
+        "title": "天国へのパレード",
+        "assetbundleName": "event_monster_2026_02",
+        "scenarioId": "event_208_02",
+        "releaseConditionId": 120701,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001683,
+        "eventStoryId": 208,
+        "episodeNo": 3,
+        "title": "課せられたもの",
+        "assetbundleName": "event_monster_2026_03",
+        "scenarioId": "event_208_03",
+        "releaseConditionId": 120702,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001684,
+        "eventStoryId": 208,
+        "episodeNo": 4,
+        "title": "擦り減る心",
+        "assetbundleName": "event_monster_2026_04",
+        "scenarioId": "event_208_04",
+        "releaseConditionId": 120703,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001685,
+        "eventStoryId": 208,
+        "episodeNo": 5,
+        "title": "記憶の再演",
+        "assetbundleName": "event_monster_2026_05",
+        "scenarioId": "event_208_05",
+        "releaseConditionId": 120704,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001686,
+        "eventStoryId": 208,
+        "episodeNo": 6,
+        "title": "選んだ孤独",
+        "assetbundleName": "event_monster_2026_06",
+        "scenarioId": "event_208_06",
+        "releaseConditionId": 120705,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001687,
+        "eventStoryId": 208,
+        "episodeNo": 7,
+        "title": "胸の奥では",
+        "assetbundleName": "event_monster_2026_07",
+        "scenarioId": "event_208_07",
+        "releaseConditionId": 120706,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001688,
+        "eventStoryId": 208,
+        "episodeNo": 8,
+        "title": "浮上",
+        "assetbundleName": "event_monster_2026_08",
+        "scenarioId": "event_208_08",
+        "releaseConditionId": 120707,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 163
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 209,
+    "eventId": 209,
+    "outline": "続々と新しい仕事が増え続けるMORE MORE JUMP！。そんな中、なんとみのりにとある番組から密着取材の依頼が来る。驚きつつも引き受けるみのりだったが、続いてある大きな仕事のオファーが届いて——！？",
+    "bannerGameCharacterUnitId": 5,
+    "assetbundleName": "event_frontlines_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001689,
+        "eventStoryId": 209,
+        "episodeNo": 1,
+        "title": "お仕事いっぱい！",
+        "assetbundleName": "event_frontlines_2026_01",
+        "scenarioId": "event_209_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001690,
+        "eventStoryId": 209,
+        "episodeNo": 2,
+        "title": "注目のアイドル！？",
+        "assetbundleName": "event_frontlines_2026_02",
+        "scenarioId": "event_209_02",
+        "releaseConditionId": 120801,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001691,
+        "eventStoryId": 209,
+        "episodeNo": 3,
+        "title": "密着取材、開始！",
+        "assetbundleName": "event_frontlines_2026_03",
+        "scenarioId": "event_209_03",
+        "releaseConditionId": 120802,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001692,
+        "eventStoryId": 209,
+        "episodeNo": 4,
+        "title": "食レポにリベンジ！",
+        "assetbundleName": "event_frontlines_2026_04",
+        "scenarioId": "event_209_04",
+        "releaseConditionId": 120803,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001693,
+        "eventStoryId": 209,
+        "episodeNo": 5,
+        "title": "密着は続く",
+        "assetbundleName": "event_frontlines_2026_05",
+        "scenarioId": "event_209_05",
+        "releaseConditionId": 120804,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001694,
+        "eventStoryId": 209,
+        "episodeNo": 6,
+        "title": "一日署長",
+        "assetbundleName": "event_frontlines_2026_06",
+        "scenarioId": "event_209_06",
+        "releaseConditionId": 120805,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001695,
+        "eventStoryId": 209,
+        "episodeNo": 7,
+        "title": "希望を与えるもの",
+        "assetbundleName": "event_frontlines_2026_07",
+        "scenarioId": "event_209_07",
+        "releaseConditionId": 120806,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001696,
+        "eventStoryId": 209,
+        "episodeNo": 8,
+        "title": "未来への軌跡",
+        "assetbundleName": "event_frontlines_2026_08",
+        "scenarioId": "event_209_08",
+        "releaseConditionId": 120807,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 164
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 210,
+    "eventId": 210,
+    "outline": "まふゆが奏の家に戻って以降、ふたりの様子が心配な絵名。今の自分達ができることは何か、と瑞希と話し合い1日でみんなの行きたい場所を巡るプチ旅行をすることになり……？",
+    "bannerGameCharacterUnitId": 19,
+    "assetbundleName": "event_addcolor_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001697,
+        "eventStoryId": 210,
+        "episodeNo": 1,
+        "title": "募るもどかしさ",
+        "assetbundleName": "event_addcolor_2026_01",
+        "scenarioId": "event_210_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001698,
+        "eventStoryId": 210,
+        "episodeNo": 2,
+        "title": "気まぐれ旅行へ！",
+        "assetbundleName": "event_addcolor_2026_02",
+        "scenarioId": "event_210_02",
+        "releaseConditionId": 120901,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001699,
+        "eventStoryId": 210,
+        "episodeNo": 3,
+        "title": "最初の場所は",
+        "assetbundleName": "event_addcolor_2026_03",
+        "scenarioId": "event_210_03",
+        "releaseConditionId": 120902,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001700,
+        "eventStoryId": 210,
+        "episodeNo": 4,
+        "title": "思い出の味",
+        "assetbundleName": "event_addcolor_2026_04",
+        "scenarioId": "event_210_04",
+        "releaseConditionId": 120903,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001701,
+        "eventStoryId": 210,
+        "episodeNo": 5,
+        "title": "まさかの到着地",
+        "assetbundleName": "event_addcolor_2026_05",
+        "scenarioId": "event_210_05",
+        "releaseConditionId": 120904,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001702,
+        "eventStoryId": 210,
+        "episodeNo": 6,
+        "title": "ドタバタアスレチック！",
+        "assetbundleName": "event_addcolor_2026_06",
+        "scenarioId": "event_210_06",
+        "releaseConditionId": 120905,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001703,
+        "eventStoryId": 210,
+        "episodeNo": 7,
+        "title": "茜色のひととき",
+        "assetbundleName": "event_addcolor_2026_07",
+        "scenarioId": "event_210_07",
+        "releaseConditionId": 120906,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001704,
+        "eventStoryId": 210,
+        "episodeNo": 8,
+        "title": "いつか、この気持ちを",
+        "assetbundleName": "event_addcolor_2026_08",
+        "scenarioId": "event_210_08",
+        "releaseConditionId": 120907,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 165
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 211,
+    "eventId": 211,
+    "outline": "セカイで出会った咲希、冬弥、類、瑞希、KAITOは互いに傷つけ合っている２つの想いの欠片に遭遇する。見つけ出した想いの持ち主達も周囲が心配する程のケンカをしており、仲を取り持とうと試みるが——。",
+    "assetbundleName": "event_wl_3rd_part4_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001705,
+        "eventStoryId": 211,
+        "episodeNo": 1,
+        "title": "ぶつかり合う想いの欠片",
+        "assetbundleName": "event_wl_3rd_part4_2026_01",
+        "scenarioId": "wl_3rd_group4_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001706,
+        "eventStoryId": 211,
+        "gameCharacterId": 2,
+        "episodeNo": 2,
+        "title": "もう悔やまないために",
+        "assetbundleName": "event_wl_3rd_part4_2026_02",
+        "scenarioId": "wl_3rd_group4_02",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001707,
+        "eventStoryId": 211,
+        "gameCharacterId": 12,
+        "episodeNo": 3,
+        "title": "イチかバチかの勝負",
+        "assetbundleName": "event_wl_3rd_part4_2026_03",
+        "scenarioId": "wl_3rd_group4_03",
+        "releaseConditionId": 121002,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001708,
+        "eventStoryId": 211,
+        "gameCharacterId": 16,
+        "episodeNo": 4,
+        "title": "虚飾から本心を",
+        "assetbundleName": "event_wl_3rd_part4_2026_04",
+        "scenarioId": "wl_3rd_group4_04",
+        "releaseConditionId": 121003,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001709,
+        "eventStoryId": 211,
+        "gameCharacterId": 20,
+        "episodeNo": 5,
+        "title": "雨のち……",
+        "assetbundleName": "event_wl_3rd_part4_2026_05",
+        "scenarioId": "wl_3rd_group4_05",
+        "releaseConditionId": 121004,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001710,
+        "eventStoryId": 211,
+        "gameCharacterId": 26,
+        "episodeNo": 6,
+        "title": "あとほんの少しの勇気を",
+        "assetbundleName": "event_wl_3rd_part4_2026_06",
+        "scenarioId": "wl_3rd_group4_06",
+        "releaseConditionId": 121005,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001711,
+        "eventStoryId": 211,
+        "episodeNo": 7,
+        "title": "待ち遠しい未来",
+        "assetbundleName": "event_wl_3rd_part4_2026_07",
+        "scenarioId": "wl_3rd_group4_07",
+        "releaseConditionId": 121006,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 166
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 212,
+    "eventId": 212,
+    "outline": "Leo\/needと個人の活動、どちらも順調な一歌。そんな中、バーチャル・シンガーの曲を投稿するイベントに挑戦することに。バンドの新しい仕事も舞い込む中、学校やバンド練習ともなんとか両立しながら、曲作りに励むが——。",
+    "bannerGameCharacterUnitId": 1,
+    "assetbundleName": "event_ofprayer_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001712,
+        "eventStoryId": 212,
+        "episodeNo": 1,
+        "title": "充実した日々",
+        "assetbundleName": "event_ofprayer_2026_01",
+        "scenarioId": "event_212_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001713,
+        "eventStoryId": 212,
+        "episodeNo": 2,
+        "title": "新しい挑戦",
+        "assetbundleName": "event_ofprayer_2026_02",
+        "scenarioId": "event_212_02",
+        "releaseConditionId": 121101,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001714,
+        "eventStoryId": 212,
+        "episodeNo": 3,
+        "title": "両立のために",
+        "assetbundleName": "event_ofprayer_2026_03",
+        "scenarioId": "event_212_03",
+        "releaseConditionId": 121102,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001715,
+        "eventStoryId": 212,
+        "episodeNo": 4,
+        "title": "転機",
+        "assetbundleName": "event_ofprayer_2026_04",
+        "scenarioId": "event_212_04",
+        "releaseConditionId": 121103,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001716,
+        "eventStoryId": 212,
+        "episodeNo": 5,
+        "title": "意外な答え",
+        "assetbundleName": "event_ofprayer_2026_05",
+        "scenarioId": "event_212_05",
+        "releaseConditionId": 121104,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001717,
+        "eventStoryId": 212,
+        "episodeNo": 6,
+        "title": "選択肢を前に",
+        "assetbundleName": "event_ofprayer_2026_06",
+        "scenarioId": "event_212_06",
+        "releaseConditionId": 121105,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001718,
+        "eventStoryId": 212,
+        "episodeNo": 7,
+        "title": "大事にしたいのは",
+        "assetbundleName": "event_ofprayer_2026_07",
+        "scenarioId": "event_212_07",
+        "releaseConditionId": 121106,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001719,
+        "eventStoryId": 212,
+        "episodeNo": 8,
+        "title": "波紋は広がって",
+        "assetbundleName": "event_ofprayer_2026_08",
+        "scenarioId": "event_212_08",
+        "releaseConditionId": 121107,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 168
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 213,
+    "eventId": 213,
+    "outline": "LUMINAグランプリの決勝ステージが開幕し、ついにCheerful＊Daysと対戦することになったMORE MORE JUMP！。グループとしての実力差に悩みながらも、遥は勝機を掴むための方法を探し続けるが——。",
+    "bannerGameCharacterUnitId": 6,
+    "assetbundleName": "event_limits_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001720,
+        "eventStoryId": 213,
+        "episodeNo": 1,
+        "title": "始まりの時",
+        "assetbundleName": "event_limits_2026_01",
+        "scenarioId": "event_213_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001721,
+        "eventStoryId": 213,
+        "episodeNo": 2,
+        "title": "対戦相手",
+        "assetbundleName": "event_limits_2026_02",
+        "scenarioId": "event_213_02",
+        "releaseConditionId": 121201,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001722,
+        "eventStoryId": 213,
+        "episodeNo": 3,
+        "title": "準決勝に向けて",
+        "assetbundleName": "event_limits_2026_03",
+        "scenarioId": "event_213_03",
+        "releaseConditionId": 121202,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001723,
+        "eventStoryId": 213,
+        "episodeNo": 4,
+        "title": "決意を胸に",
+        "assetbundleName": "event_limits_2026_04",
+        "scenarioId": "event_213_04",
+        "releaseConditionId": 121203,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001724,
+        "eventStoryId": 213,
+        "episodeNo": 5,
+        "title": "霧のその先",
+        "assetbundleName": "event_limits_2026_05",
+        "scenarioId": "event_213_05",
+        "releaseConditionId": 121204,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001725,
+        "eventStoryId": 213,
+        "episodeNo": 6,
+        "title": "負けられない理由",
+        "assetbundleName": "event_limits_2026_06",
+        "scenarioId": "event_213_06",
+        "releaseConditionId": 121205,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001726,
+        "eventStoryId": 213,
+        "episodeNo": 7,
+        "title": "迷いの果てに",
+        "assetbundleName": "event_limits_2026_07",
+        "scenarioId": "event_213_07",
+        "releaseConditionId": 121206,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001727,
+        "eventStoryId": 213,
+        "episodeNo": 8,
+        "title": "“信じる”",
+        "assetbundleName": "event_limits_2026_08",
+        "scenarioId": "event_213_08",
+        "releaseConditionId": 121207,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 169
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 214,
+    "eventId": 214,
+    "outline": "セカイで出会った愛莉、彰人、寧々、絵名、MEIKO。出会えたことに驚くもつかの間、なんと想いの欠片に吸い込まれ、モンスターのうろつく不思議な場所に飛ばされてしまい……！？",
+    "assetbundleName": "event_wl_3rd_part5_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001728,
+        "eventStoryId": 214,
+        "episodeNo": 1,
+        "title": "思いがけない光",
+        "assetbundleName": "event_wl_3rd_part5_2026_01",
+        "scenarioId": "wl_3rd_group5_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001729,
+        "eventStoryId": 214,
+        "gameCharacterId": 11,
+        "episodeNo": 2,
+        "title": "決死の冒険",
+        "assetbundleName": "event_wl_3rd_part5_2026_02",
+        "scenarioId": "wl_3rd_group5_02",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001730,
+        "eventStoryId": 214,
+        "gameCharacterId": 15,
+        "episodeNo": 3,
+        "title": "探索ミッション！",
+        "assetbundleName": "event_wl_3rd_part5_2026_03",
+        "scenarioId": "wl_3rd_group5_03",
+        "releaseConditionId": 121302,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001731,
+        "eventStoryId": 214,
+        "gameCharacterId": 25,
+        "episodeNo": 4,
+        "title": "抱きしめた声",
+        "assetbundleName": "event_wl_3rd_part5_2026_04",
+        "scenarioId": "wl_3rd_group5_04",
+        "releaseConditionId": 121303,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001732,
+        "eventStoryId": 214,
+        "gameCharacterId": 19,
+        "episodeNo": 5,
+        "title": "満たされない想いは",
+        "assetbundleName": "event_wl_3rd_part5_2026_05",
+        "scenarioId": "wl_3rd_group5_05",
+        "releaseConditionId": 121304,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001733,
+        "eventStoryId": 214,
+        "gameCharacterId": 7,
+        "episodeNo": 6,
+        "title": "あなたの戦い方",
+        "assetbundleName": "event_wl_3rd_part5_2026_06",
+        "scenarioId": "wl_3rd_group5_06",
+        "releaseConditionId": 121305,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001734,
+        "eventStoryId": 214,
+        "episodeNo": 7,
+        "title": "ここで笑い合える日",
+        "assetbundleName": "event_wl_3rd_part5_2026_07",
+        "scenarioId": "wl_3rd_group5_07",
+        "releaseConditionId": 121306,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 170
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 215,
+    "eventId": 215,
+    "outline": "他のセカイの自分達と出会ったことをきっかけに、もっと色々なバーチャル・シンガー達と仲良くなりたいと考えるストリートのセカイのルカ。どうすれば、みんなが交流できる場を作れるだろうと考えていると——。",
+    "bannerGameCharacterUnitId": 24,
+    "assetbundleName": "event_partytime_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001735,
+        "eventStoryId": 215,
+        "episodeNo": 1,
+        "title": "友達になりたい！",
+        "assetbundleName": "event_partytime_2026_01",
+        "scenarioId": "event_215_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001736,
+        "eventStoryId": 215,
+        "episodeNo": 2,
+        "title": "作戦会議！",
+        "assetbundleName": "event_partytime_2026_02",
+        "scenarioId": "event_215_02",
+        "releaseConditionId": 121401,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001737,
+        "eventStoryId": 215,
+        "episodeNo": 3,
+        "title": "みんなが仲良くなるために",
+        "assetbundleName": "event_partytime_2026_03",
+        "scenarioId": "event_215_03",
+        "releaseConditionId": 121402,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001738,
+        "eventStoryId": 215,
+        "episodeNo": 4,
+        "title": "楽しい気持ちは飾り付けから",
+        "assetbundleName": "event_partytime_2026_04",
+        "scenarioId": "event_215_04",
+        "releaseConditionId": 121403,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001739,
+        "eventStoryId": 215,
+        "episodeNo": 5,
+        "title": "みんなが喜ぶメニューを",
+        "assetbundleName": "event_partytime_2026_05",
+        "scenarioId": "event_215_05",
+        "releaseConditionId": 121404,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001740,
+        "eventStoryId": 215,
+        "episodeNo": 6,
+        "title": "何が何でどれがどれ？",
+        "assetbundleName": "event_partytime_2026_06",
+        "scenarioId": "event_215_06",
+        "releaseConditionId": 121405,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001741,
+        "eventStoryId": 215,
+        "episodeNo": 7,
+        "title": "パーティースタート！",
+        "assetbundleName": "event_partytime_2026_07",
+        "scenarioId": "event_215_07",
+        "releaseConditionId": 121406,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001742,
+        "eventStoryId": 215,
+        "episodeNo": 8,
+        "title": "最後に、届けたい想い",
+        "assetbundleName": "event_partytime_2026_08",
+        "scenarioId": "event_215_08",
+        "releaseConditionId": 121407,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 172
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 216,
+    "eventId": 216,
+    "outline": "RUSH BEATSの予選を突破し、しばらく日本に帰ることになったVivid BAD SQUAD。スレイド達が開いてくれた見送りパーティーで、互いに相棒の話や大会への意気込みを語り、楽しい時間を過ごす彰人達だったが……。",
+    "bannerGameCharacterUnitId": 11,
+    "assetbundleName": "event_afterfire_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001743,
+        "eventStoryId": 216,
+        "episodeNo": 1,
+        "title": "気合いは十分",
+        "assetbundleName": "event_afterfire_2026_01",
+        "scenarioId": "event_216_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001744,
+        "eventStoryId": 216,
+        "episodeNo": 2,
+        "title": "予想外の来訪者達",
+        "assetbundleName": "event_afterfire_2026_02",
+        "scenarioId": "event_216_02",
+        "releaseConditionId": 121501,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001745,
+        "eventStoryId": 216,
+        "episodeNo": 3,
+        "title": "それぞれの相棒",
+        "assetbundleName": "event_afterfire_2026_03",
+        "scenarioId": "event_216_03",
+        "releaseConditionId": 121502,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001746,
+        "eventStoryId": 216,
+        "episodeNo": 4,
+        "title": "あの頃の距離",
+        "assetbundleName": "event_afterfire_2026_04",
+        "scenarioId": "event_216_04",
+        "releaseConditionId": 121503,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001747,
+        "eventStoryId": 216,
+        "episodeNo": 5,
+        "title": "たしかな熱を",
+        "assetbundleName": "event_afterfire_2026_05",
+        "scenarioId": "event_216_05",
+        "releaseConditionId": 121504,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001748,
+        "eventStoryId": 216,
+        "episodeNo": 6,
+        "title": "共鳴する想い",
+        "assetbundleName": "event_afterfire_2026_06",
+        "scenarioId": "event_216_06",
+        "releaseConditionId": 121505,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001749,
+        "eventStoryId": 216,
+        "episodeNo": 7,
+        "title": "混乱",
+        "assetbundleName": "event_afterfire_2026_07",
+        "scenarioId": "event_216_07",
+        "releaseConditionId": 121506,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001750,
+        "eventStoryId": 216,
+        "episodeNo": 8,
+        "title": "疑念",
+        "assetbundleName": "event_afterfire_2026_08",
+        "scenarioId": "event_216_08",
+        "releaseConditionId": 121507,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 173
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 217,
+    "eventId": 217,
+    "outline": "榊からの提案で、彼が手掛ける新作舞台のオーディションへ挑むことになったワンダーランズ×ショウタイム。合格を目指して意気込む中、寧々の元へ「ブロードウェイミュージカルの観劇チケット」の当選通知が届いて……！？",
+    "bannerGameCharacterUnitId": 15,
+    "assetbundleName": "event_drive_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001751,
+        "eventStoryId": 217,
+        "episodeNo": 1,
+        "title": "驚きの便り",
+        "assetbundleName": "event_drive_2026_01",
+        "scenarioId": "event_217_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001752,
+        "eventStoryId": 217,
+        "episodeNo": 2,
+        "title": "憧れの地へ",
+        "assetbundleName": "event_drive_2026_02",
+        "scenarioId": "event_217_02",
+        "releaseConditionId": 121601,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001753,
+        "eventStoryId": 217,
+        "episodeNo": 3,
+        "title": "トラブル発生！？",
+        "assetbundleName": "event_drive_2026_03",
+        "scenarioId": "event_217_03",
+        "releaseConditionId": 121602,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001754,
+        "eventStoryId": 217,
+        "episodeNo": 4,
+        "title": "悩むより前へ",
+        "assetbundleName": "event_drive_2026_04",
+        "scenarioId": "event_217_04",
+        "releaseConditionId": 121603,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001755,
+        "eventStoryId": 217,
+        "episodeNo": 5,
+        "title": "魔法のショータイム！",
+        "assetbundleName": "event_drive_2026_05",
+        "scenarioId": "event_217_05",
+        "releaseConditionId": 121604,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001756,
+        "eventStoryId": 217,
+        "episodeNo": 6,
+        "title": "仕上げの魔法",
+        "assetbundleName": "event_drive_2026_06",
+        "scenarioId": "event_217_06",
+        "releaseConditionId": 121605,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001757,
+        "eventStoryId": 217,
+        "episodeNo": 7,
+        "title": "進む覚悟",
+        "assetbundleName": "event_drive_2026_07",
+        "scenarioId": "event_217_07",
+        "releaseConditionId": 121606,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001758,
+        "eventStoryId": 217,
+        "episodeNo": 8,
+        "title": "胸に抱く光",
+        "assetbundleName": "event_drive_2026_08",
+        "scenarioId": "event_217_08",
+        "releaseConditionId": 121607,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 174
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 218,
+    "eventId": 218,
+    "outline": "想いの欠片の持ち主との出来事が落ち着き、日常に戻った一歌達。しかし、またしてもセカイの木に異変が起きていると、それぞれのセカイのミク達が知らせに来て——！？",
+    "assetbundleName": "event_wl_3rd_finale_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001759,
+        "eventStoryId": 218,
+        "episodeNo": 1,
+        "title": "共にセカイへ！",
+        "assetbundleName": "event_wl_3rd_finale_2026_01",
+        "scenarioId": "wl_3rd_finale_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001760,
+        "eventStoryId": 218,
+        "episodeNo": 2,
+        "title": "これからは……！",
+        "assetbundleName": "event_wl_3rd_finale_2026_02",
+        "scenarioId": "wl_3rd_finale_02",
+        "releaseConditionId": 121701,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 175
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 219,
+    "eventId": 219,
+    "outline": "絵名と買い物を楽しんでいた愛莉は、街のポスターでとあるコンテストの開催を知る。廃材で像を作るそのコンテストに参加をしようと会場へ向かうと、思わぬ人物達に遭遇し——",
+    "bannerGameCharacterUnitId": 7,
+    "assetbundleName": "event_ourways_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001761,
+        "eventStoryId": 219,
+        "episodeNo": 1,
+        "title": "街角の知らせ",
+        "assetbundleName": "event_ourways_2026_01",
+        "scenarioId": "event_219_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001762,
+        "eventStoryId": 219,
+        "episodeNo": 2,
+        "title": "目指せグランプリ！",
+        "assetbundleName": "event_ourways_2026_02",
+        "scenarioId": "event_219_02",
+        "releaseConditionId": 121801,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001763,
+        "eventStoryId": 219,
+        "episodeNo": 3,
+        "title": "ピンチだからこそ",
+        "assetbundleName": "event_ourways_2026_03",
+        "scenarioId": "event_219_03",
+        "releaseConditionId": 121802,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001764,
+        "eventStoryId": 219,
+        "episodeNo": 4,
+        "title": "いざ、お披露目！",
+        "assetbundleName": "event_ourways_2026_04",
+        "scenarioId": "event_219_04",
+        "releaseConditionId": 121803,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001765,
+        "eventStoryId": 219,
+        "episodeNo": 5,
+        "title": "特別な思い出",
+        "assetbundleName": "event_ourways_2026_05",
+        "scenarioId": "event_219_05",
+        "releaseConditionId": 121804,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001766,
+        "eventStoryId": 219,
+        "episodeNo": 6,
+        "title": "ずっと、一番近くで",
+        "assetbundleName": "event_ourways_2026_06",
+        "scenarioId": "event_219_06",
+        "releaseConditionId": 121805,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001767,
+        "eventStoryId": 219,
+        "episodeNo": 7,
+        "title": "未来の自分へ",
+        "assetbundleName": "event_ourways_2026_07",
+        "scenarioId": "event_219_07",
+        "releaseConditionId": 121806,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001768,
+        "eventStoryId": 219,
+        "episodeNo": 8,
+        "title": "つながりの証",
+        "assetbundleName": "event_ourways_2026_08",
+        "scenarioId": "event_219_08",
+        "releaseConditionId": 121807,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 176
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 220,
+    "eventId": 220,
+    "outline": "対バンライブも大成功に終わり、絶好調のLeo\/needに大手レーベル移籍の話が舞い込む。移籍が決まれば夢へ近づけることもあり、前向きに検討する４人だったが、穂波はとあることに引っかかりを覚え……。",
+    "bannerGameCharacterUnitId": 3,
+    "assetbundleName": "event_orbit_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001769,
+        "eventStoryId": 220,
+        "episodeNo": 1,
+        "title": "新たなチャンス",
+        "assetbundleName": "event_orbit_2026_01",
+        "scenarioId": "event_220_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001770,
+        "eventStoryId": 220,
+        "episodeNo": 2,
+        "title": "違和感",
+        "assetbundleName": "event_orbit_2026_02",
+        "scenarioId": "event_220_02",
+        "releaseConditionId": 121901,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001771,
+        "eventStoryId": 220,
+        "episodeNo": 3,
+        "title": "幼馴染みとして",
+        "assetbundleName": "event_orbit_2026_03",
+        "scenarioId": "event_220_03",
+        "releaseConditionId": 121902,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001772,
+        "eventStoryId": 220,
+        "episodeNo": 4,
+        "title": "週末デートは穏やかに",
+        "assetbundleName": "event_orbit_2026_04",
+        "scenarioId": "event_220_04",
+        "releaseConditionId": 121903,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001773,
+        "eventStoryId": 220,
+        "episodeNo": 5,
+        "title": "星降る夜空の下で",
+        "assetbundleName": "event_orbit_2026_05",
+        "scenarioId": "event_220_05",
+        "releaseConditionId": 121904,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001774,
+        "eventStoryId": 220,
+        "episodeNo": 6,
+        "title": "集う想い",
+        "assetbundleName": "event_orbit_2026_06",
+        "scenarioId": "event_220_06",
+        "releaseConditionId": 121905,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001775,
+        "eventStoryId": 220,
+        "episodeNo": 7,
+        "title": "本音",
+        "assetbundleName": "event_orbit_2026_07",
+        "scenarioId": "event_220_07",
+        "releaseConditionId": 121906,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001776,
+        "eventStoryId": 220,
+        "episodeNo": 8,
+        "title": "星々は空の果てへ",
+        "assetbundleName": "event_orbit_2026_08",
+        "scenarioId": "event_220_08",
+        "releaseConditionId": 121907,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 177
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 221,
+    "eventId": 221,
+    "outline": "ストリート音楽で溢れる街・ビビッドストリート。そこで語り継がれる「伝説の夜」を越え、そして世界を獲るために挑戦し続ける少年少女——Vivid BAD SQUADの総集編ストーリー！",
+    "bannerGameCharacterUnitId": 9,
+    "assetbundleName": "event_memories_vbs_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001777,
+        "eventStoryId": 221,
+        "episodeNo": 1,
+        "title": "Vivid BAD SQUAD Memories 1",
+        "assetbundleName": "event_memories_vbs_2026_01",
+        "scenarioId": "event_221_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001778,
+        "eventStoryId": 221,
+        "episodeNo": 2,
+        "title": "Vivid BAD SQUAD Memories 2",
+        "assetbundleName": "event_memories_vbs_2026_02",
+        "scenarioId": "event_221_02",
+        "releaseConditionId": 122001,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001779,
+        "eventStoryId": 221,
+        "episodeNo": 3,
+        "title": "Vivid BAD SQUAD Memories 3",
+        "assetbundleName": "event_memories_vbs_2026_03",
+        "scenarioId": "event_221_03",
+        "releaseConditionId": 122002,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001780,
+        "eventStoryId": 221,
+        "episodeNo": 4,
+        "title": "Vivid BAD SQUAD Memories 4",
+        "assetbundleName": "event_memories_vbs_2026_04",
+        "scenarioId": "event_221_04",
+        "releaseConditionId": 122003,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001781,
+        "eventStoryId": 221,
+        "episodeNo": 5,
+        "title": "Vivid BAD SQUAD Memories 5",
+        "assetbundleName": "event_memories_vbs_2026_05",
+        "scenarioId": "event_221_05",
+        "releaseConditionId": 122004,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001782,
+        "eventStoryId": 221,
+        "episodeNo": 6,
+        "title": "Vivid BAD SQUAD Memories 6",
+        "assetbundleName": "event_memories_vbs_2026_06",
+        "scenarioId": "event_221_06",
+        "releaseConditionId": 122005,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001783,
+        "eventStoryId": 221,
+        "episodeNo": 7,
+        "title": "Vivid BAD SQUAD Memories 7",
+        "assetbundleName": "event_memories_vbs_2026_07",
+        "scenarioId": "event_221_07",
+        "releaseConditionId": 122006,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001784,
+        "eventStoryId": 221,
+        "episodeNo": 8,
+        "title": "Vivid BAD SQUAD Memories 8",
+        "assetbundleName": "event_memories_vbs_2026_08",
+        "scenarioId": "event_221_08",
+        "releaseConditionId": 122007,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001785,
+        "eventStoryId": 221,
+        "episodeNo": 9,
+        "title": "Vivid BAD SQUAD Memories 9",
+        "assetbundleName": "event_memories_vbs_2026_09",
+        "scenarioId": "event_221_09",
+        "releaseConditionId": 122008,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001786,
+        "eventStoryId": 221,
+        "episodeNo": 10,
+        "title": "Vivid BAD SQUAD Memories 10",
+        "assetbundleName": "event_memories_vbs_2026_10",
+        "scenarioId": "event_221_10",
+        "releaseConditionId": 122009,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001787,
+        "eventStoryId": 221,
+        "episodeNo": 11,
+        "title": "Vivid BAD SQUAD Memories 11",
+        "assetbundleName": "event_memories_vbs_2026_11",
+        "scenarioId": "event_221_11",
+        "releaseConditionId": 122010,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001788,
+        "eventStoryId": 221,
+        "episodeNo": 12,
+        "title": "Vivid BAD SQUAD Memories 12",
+        "assetbundleName": "event_memories_vbs_2026_12",
+        "scenarioId": "event_221_12",
+        "releaseConditionId": 122011,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001789,
+        "eventStoryId": 221,
+        "episodeNo": 13,
+        "title": "Vivid BAD SQUAD Memories 13",
+        "assetbundleName": "event_memories_vbs_2026_13",
+        "scenarioId": "event_221_13",
+        "releaseConditionId": 122012,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001790,
+        "eventStoryId": 221,
+        "episodeNo": 14,
+        "title": "Vivid BAD SQUAD Memories 14",
+        "assetbundleName": "event_memories_vbs_2026_14",
+        "scenarioId": "event_221_14",
+        "releaseConditionId": 122013,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001791,
+        "eventStoryId": 221,
+        "episodeNo": 15,
+        "title": "Vivid BAD SQUAD Memories 15",
+        "assetbundleName": "event_memories_vbs_2026_15",
+        "scenarioId": "event_221_15",
+        "releaseConditionId": 122014,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001792,
+        "eventStoryId": 221,
+        "episodeNo": 16,
+        "title": "Vivid BAD SQUAD Memories 16",
+        "assetbundleName": "event_memories_vbs_2026_16",
+        "scenarioId": "event_221_16",
+        "releaseConditionId": 122015,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001793,
+        "eventStoryId": 221,
+        "episodeNo": 17,
+        "title": "Vivid BAD SQUAD Memories 17",
+        "assetbundleName": "event_memories_vbs_2026_17",
+        "scenarioId": "event_221_17",
+        "releaseConditionId": 122016,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001794,
+        "eventStoryId": 221,
+        "episodeNo": 18,
+        "title": "Vivid BAD SQUAD Memories 18",
+        "assetbundleName": "event_memories_vbs_2026_18",
+        "scenarioId": "event_221_18",
+        "releaseConditionId": 122017,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001795,
+        "eventStoryId": 221,
+        "episodeNo": 19,
+        "title": "Vivid BAD SQUAD Memories 19",
+        "assetbundleName": "event_memories_vbs_2026_19",
+        "scenarioId": "event_221_19",
+        "releaseConditionId": 122018,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 178
+          }
+        ]
+      },
+      {
+        "id": 1001796,
+        "eventStoryId": 221,
+        "episodeNo": 20,
+        "title": "Vivid BAD SQUAD Memories 20",
+        "assetbundleName": "event_memories_vbs_2026_20",
+        "scenarioId": "event_221_20",
+        "releaseConditionId": 122019,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 179
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 222,
+    "eventId": 222,
+    "outline": "明日をがんばる希望を届けたい！アイドルに憧れるひとりの少女と、一度はアイドルを辞めた少女達——MORE MORE JUMP！の総集編ストーリー！",
+    "bannerGameCharacterUnitId": 5,
+    "assetbundleName": "event_memories_mmj_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001797,
+        "eventStoryId": 222,
+        "episodeNo": 1,
+        "title": "MORE MORE JUMP！  Memories 1",
+        "assetbundleName": "event_memories_mmj_2026_01",
+        "scenarioId": "event_222_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001798,
+        "eventStoryId": 222,
+        "episodeNo": 2,
+        "title": "MORE MORE JUMP！  Memories 2",
+        "assetbundleName": "event_memories_mmj_2026_02",
+        "scenarioId": "event_222_02",
+        "releaseConditionId": 122101,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001799,
+        "eventStoryId": 222,
+        "episodeNo": 3,
+        "title": "MORE MORE JUMP！  Memories 3",
+        "assetbundleName": "event_memories_mmj_2026_03",
+        "scenarioId": "event_222_03",
+        "releaseConditionId": 122102,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001800,
+        "eventStoryId": 222,
+        "episodeNo": 4,
+        "title": "MORE MORE JUMP！  Memories 4",
+        "assetbundleName": "event_memories_mmj_2026_04",
+        "scenarioId": "event_222_04",
+        "releaseConditionId": 122103,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001801,
+        "eventStoryId": 222,
+        "episodeNo": 5,
+        "title": "MORE MORE JUMP！  Memories 5",
+        "assetbundleName": "event_memories_mmj_2026_05",
+        "scenarioId": "event_222_05",
+        "releaseConditionId": 122104,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001802,
+        "eventStoryId": 222,
+        "episodeNo": 6,
+        "title": "MORE MORE JUMP！  Memories 6",
+        "assetbundleName": "event_memories_mmj_2026_06",
+        "scenarioId": "event_222_06",
+        "releaseConditionId": 122105,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001803,
+        "eventStoryId": 222,
+        "episodeNo": 7,
+        "title": "MORE MORE JUMP！  Memories 7",
+        "assetbundleName": "event_memories_mmj_2026_07",
+        "scenarioId": "event_222_07",
+        "releaseConditionId": 122106,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001804,
+        "eventStoryId": 222,
+        "episodeNo": 8,
+        "title": "MORE MORE JUMP！  Memories 8",
+        "assetbundleName": "event_memories_mmj_2026_08",
+        "scenarioId": "event_222_08",
+        "releaseConditionId": 122107,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001805,
+        "eventStoryId": 222,
+        "episodeNo": 9,
+        "title": "MORE MORE JUMP！  Memories 9",
+        "assetbundleName": "event_memories_mmj_2026_09",
+        "scenarioId": "event_222_09",
+        "releaseConditionId": 122108,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001806,
+        "eventStoryId": 222,
+        "episodeNo": 10,
+        "title": "MORE MORE JUMP！  Memories 10",
+        "assetbundleName": "event_memories_mmj_2026_10",
+        "scenarioId": "event_222_10",
+        "releaseConditionId": 122109,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001807,
+        "eventStoryId": 222,
+        "episodeNo": 11,
+        "title": "MORE MORE JUMP！  Memories 11",
+        "assetbundleName": "event_memories_mmj_2026_11",
+        "scenarioId": "event_222_11",
+        "releaseConditionId": 122110,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001808,
+        "eventStoryId": 222,
+        "episodeNo": 12,
+        "title": "MORE MORE JUMP！  Memories 12",
+        "assetbundleName": "event_memories_mmj_2026_12",
+        "scenarioId": "event_222_12",
+        "releaseConditionId": 122111,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001809,
+        "eventStoryId": 222,
+        "episodeNo": 13,
+        "title": "MORE MORE JUMP！  Memories 13",
+        "assetbundleName": "event_memories_mmj_2026_13",
+        "scenarioId": "event_222_13",
+        "releaseConditionId": 122112,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001810,
+        "eventStoryId": 222,
+        "episodeNo": 14,
+        "title": "MORE MORE JUMP！  Memories 14",
+        "assetbundleName": "event_memories_mmj_2026_14",
+        "scenarioId": "event_222_14",
+        "releaseConditionId": 122113,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001811,
+        "eventStoryId": 222,
+        "episodeNo": 15,
+        "title": "MORE MORE JUMP！  Memories 15",
+        "assetbundleName": "event_memories_mmj_2026_15",
+        "scenarioId": "event_222_15",
+        "releaseConditionId": 122114,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001812,
+        "eventStoryId": 222,
+        "episodeNo": 16,
+        "title": "MORE MORE JUMP！  Memories 16",
+        "assetbundleName": "event_memories_mmj_2026_16",
+        "scenarioId": "event_222_16",
+        "releaseConditionId": 122115,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001813,
+        "eventStoryId": 222,
+        "episodeNo": 17,
+        "title": "MORE MORE JUMP！  Memories 17",
+        "assetbundleName": "event_memories_mmj_2026_17",
+        "scenarioId": "event_222_17",
+        "releaseConditionId": 122116,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001814,
+        "eventStoryId": 222,
+        "episodeNo": 18,
+        "title": "MORE MORE JUMP！  Memories 18",
+        "assetbundleName": "event_memories_mmj_2026_18",
+        "scenarioId": "event_222_18",
+        "releaseConditionId": 122117,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001815,
+        "eventStoryId": 222,
+        "episodeNo": 19,
+        "title": "MORE MORE JUMP！  Memories 19",
+        "assetbundleName": "event_memories_mmj_2026_19",
+        "scenarioId": "event_222_19",
+        "releaseConditionId": 122118,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001816,
+        "eventStoryId": 222,
+        "episodeNo": 20,
+        "title": "MORE MORE JUMP！  Memories 20",
+        "assetbundleName": "event_memories_mmj_2026_20",
+        "scenarioId": "event_222_20",
+        "releaseConditionId": 122119,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 181
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 223,
+    "eventId": 223,
+    "outline": "まふゆを救うためには、どうすればいいのか。家庭の問題に自分が踏み込んでもいいのだろうか、と悩み続ける奏。そんなある日、父の見舞いで訪れた病院で、ひとりの少女と出会い——。",
+    "bannerGameCharacterUnitId": 17,
+    "assetbundleName": "event_someday_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001817,
+        "eventStoryId": 223,
+        "episodeNo": 1,
+        "title": "答えの出ない日々",
+        "assetbundleName": "event_someday_2026_01",
+        "scenarioId": "event_223_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001818,
+        "eventStoryId": 223,
+        "episodeNo": 2,
+        "title": "気になる出会い",
+        "assetbundleName": "event_someday_2026_02",
+        "scenarioId": "event_223_02",
+        "releaseConditionId": 122201,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001819,
+        "eventStoryId": 223,
+        "episodeNo": 3,
+        "title": "きっかけは音楽で",
+        "assetbundleName": "event_someday_2026_03",
+        "scenarioId": "event_223_03",
+        "releaseConditionId": 122202,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001820,
+        "eventStoryId": 223,
+        "episodeNo": 4,
+        "title": "新たに見える未来",
+        "assetbundleName": "event_someday_2026_04",
+        "scenarioId": "event_223_04",
+        "releaseConditionId": 122203,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001821,
+        "eventStoryId": 223,
+        "episodeNo": 5,
+        "title": "答え",
+        "assetbundleName": "event_someday_2026_05",
+        "scenarioId": "event_223_05",
+        "releaseConditionId": 122204,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001822,
+        "eventStoryId": 223,
+        "episodeNo": 6,
+        "title": "恐怖の理由",
+        "assetbundleName": "event_someday_2026_06",
+        "scenarioId": "event_223_06",
+        "releaseConditionId": 122205,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001823,
+        "eventStoryId": 223,
+        "episodeNo": 7,
+        "title": "本当の想い",
+        "assetbundleName": "event_someday_2026_07",
+        "scenarioId": "event_223_07",
+        "releaseConditionId": 122206,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001824,
+        "eventStoryId": 223,
+        "episodeNo": 8,
+        "title": "暗闇の向こうにある音",
+        "assetbundleName": "event_someday_2026_08",
+        "scenarioId": "event_223_08",
+        "releaseConditionId": 122207,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 182
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 225,
+    "eventId": 225,
+    "outline": "LUMINAグランプリの準決勝に向け、パフォーマンスを磨くMORE MORE JUMP！。センターを引き受けた雫は、みんなを導こうと気合いを入れて練習に励む。しかし、ふいに小さな違和感を覚え始めて……。",
+    "bannerGameCharacterUnitId": 8,
+    "assetbundleName": "event_searing_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001825,
+        "eventStoryId": 225,
+        "episodeNo": 1,
+        "title": "本番に向けて",
+        "assetbundleName": "event_searing_2026_01",
+        "scenarioId": "event_225_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001826,
+        "eventStoryId": 225,
+        "episodeNo": 2,
+        "title": "違和感の理由",
+        "assetbundleName": "event_searing_2026_02",
+        "scenarioId": "event_225_02",
+        "releaseConditionId": 122401,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001827,
+        "eventStoryId": 225,
+        "episodeNo": 3,
+        "title": "踏み台",
+        "assetbundleName": "event_searing_2026_03",
+        "scenarioId": "event_225_03",
+        "releaseConditionId": 122402,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001828,
+        "eventStoryId": 225,
+        "episodeNo": 4,
+        "title": "消えないもの",
+        "assetbundleName": "event_searing_2026_04",
+        "scenarioId": "event_225_04",
+        "releaseConditionId": 122403,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001829,
+        "eventStoryId": 225,
+        "episodeNo": 5,
+        "title": "私の原点",
+        "assetbundleName": "event_searing_2026_05",
+        "scenarioId": "event_225_05",
+        "releaseConditionId": 122404,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001830,
+        "eventStoryId": 225,
+        "episodeNo": 6,
+        "title": "夢を掴む覚悟",
+        "assetbundleName": "event_searing_2026_06",
+        "scenarioId": "event_225_06",
+        "releaseConditionId": 122405,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001831,
+        "eventStoryId": 225,
+        "episodeNo": 7,
+        "title": "誰より強く、輝いて",
+        "assetbundleName": "event_searing_2026_07",
+        "scenarioId": "event_225_07",
+        "releaseConditionId": 122406,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001832,
+        "eventStoryId": 225,
+        "episodeNo": 8,
+        "title": "この先へ",
+        "assetbundleName": "event_searing_2026_08",
+        "scenarioId": "event_225_08",
+        "releaseConditionId": 122407,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 183
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 226,
+    "eventId": 226,
+    "outline": "大人気テーマパークのさびれたショーステージを復活させる！？小さなステージから始まった、最高のショーで世界中に笑顔を届ける夢を追う劇団——ワンダーランズ×ショウタイムの総集編ストーリー！",
+    "bannerGameCharacterUnitId": 13,
+    "assetbundleName": "event_memories_wds_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001833,
+        "eventStoryId": 226,
+        "episodeNo": 1,
+        "title": "ワンダーランズ×ショウタイム  Memories 1",
+        "assetbundleName": "event_memories_wds_2026_01",
+        "scenarioId": "event_226_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001834,
+        "eventStoryId": 226,
+        "episodeNo": 2,
+        "title": "ワンダーランズ×ショウタイム  Memories 2",
+        "assetbundleName": "event_memories_wds_2026_02",
+        "scenarioId": "event_226_02",
+        "releaseConditionId": 122501,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001835,
+        "eventStoryId": 226,
+        "episodeNo": 3,
+        "title": "ワンダーランズ×ショウタイム  Memories 3",
+        "assetbundleName": "event_memories_wds_2026_03",
+        "scenarioId": "event_226_03",
+        "releaseConditionId": 122502,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001836,
+        "eventStoryId": 226,
+        "episodeNo": 4,
+        "title": "ワンダーランズ×ショウタイム  Memories 4",
+        "assetbundleName": "event_memories_wds_2026_04",
+        "scenarioId": "event_226_04",
+        "releaseConditionId": 122503,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001837,
+        "eventStoryId": 226,
+        "episodeNo": 5,
+        "title": "ワンダーランズ×ショウタイム  Memories 5",
+        "assetbundleName": "event_memories_wds_2026_05",
+        "scenarioId": "event_226_05",
+        "releaseConditionId": 122504,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001838,
+        "eventStoryId": 226,
+        "episodeNo": 6,
+        "title": "ワンダーランズ×ショウタイム  Memories 6",
+        "assetbundleName": "event_memories_wds_2026_06",
+        "scenarioId": "event_226_06",
+        "releaseConditionId": 122505,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001839,
+        "eventStoryId": 226,
+        "episodeNo": 7,
+        "title": "ワンダーランズ×ショウタイム  Memories 7",
+        "assetbundleName": "event_memories_wds_2026_07",
+        "scenarioId": "event_226_07",
+        "releaseConditionId": 122506,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001840,
+        "eventStoryId": 226,
+        "episodeNo": 8,
+        "title": "ワンダーランズ×ショウタイム  Memories 8",
+        "assetbundleName": "event_memories_wds_2026_08",
+        "scenarioId": "event_226_08",
+        "releaseConditionId": 122507,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001841,
+        "eventStoryId": 226,
+        "episodeNo": 9,
+        "title": "ワンダーランズ×ショウタイム  Memories 9",
+        "assetbundleName": "event_memories_wds_2026_09",
+        "scenarioId": "event_226_09",
+        "releaseConditionId": 122508,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001842,
+        "eventStoryId": 226,
+        "episodeNo": 10,
+        "title": "ワンダーランズ×ショウタイム  Memories 10",
+        "assetbundleName": "event_memories_wds_2026_10",
+        "scenarioId": "event_226_10",
+        "releaseConditionId": 122509,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001843,
+        "eventStoryId": 226,
+        "episodeNo": 11,
+        "title": "ワンダーランズ×ショウタイム  Memories 11",
+        "assetbundleName": "event_memories_wds_2026_11",
+        "scenarioId": "event_226_11",
+        "releaseConditionId": 122510,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001844,
+        "eventStoryId": 226,
+        "episodeNo": 12,
+        "title": "ワンダーランズ×ショウタイム  Memories 12",
+        "assetbundleName": "event_memories_wds_2026_12",
+        "scenarioId": "event_226_12",
+        "releaseConditionId": 122511,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001845,
+        "eventStoryId": 226,
+        "episodeNo": 13,
+        "title": "ワンダーランズ×ショウタイム  Memories 13",
+        "assetbundleName": "event_memories_wds_2026_13",
+        "scenarioId": "event_226_13",
+        "releaseConditionId": 122512,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001846,
+        "eventStoryId": 226,
+        "episodeNo": 14,
+        "title": "ワンダーランズ×ショウタイム  Memories 14",
+        "assetbundleName": "event_memories_wds_2026_14",
+        "scenarioId": "event_226_14",
+        "releaseConditionId": 122513,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001847,
+        "eventStoryId": 226,
+        "episodeNo": 15,
+        "title": "ワンダーランズ×ショウタイム  Memories 15",
+        "assetbundleName": "event_memories_wds_2026_15",
+        "scenarioId": "event_226_15",
+        "releaseConditionId": 122514,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001848,
+        "eventStoryId": 226,
+        "episodeNo": 16,
+        "title": "ワンダーランズ×ショウタイム  Memories 16",
+        "assetbundleName": "event_memories_wds_2026_16",
+        "scenarioId": "event_226_16",
+        "releaseConditionId": 122515,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001849,
+        "eventStoryId": 226,
+        "episodeNo": 17,
+        "title": "ワンダーランズ×ショウタイム  Memories 17",
+        "assetbundleName": "event_memories_wds_2026_17",
+        "scenarioId": "event_226_17",
+        "releaseConditionId": 122516,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001850,
+        "eventStoryId": 226,
+        "episodeNo": 18,
+        "title": "ワンダーランズ×ショウタイム  Memories 18",
+        "assetbundleName": "event_memories_wds_2026_18",
+        "scenarioId": "event_226_18",
+        "releaseConditionId": 122517,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001851,
+        "eventStoryId": 226,
+        "episodeNo": 19,
+        "title": "ワンダーランズ×ショウタイム  Memories 19",
+        "assetbundleName": "event_memories_wds_2026_19",
+        "scenarioId": "event_226_19",
+        "releaseConditionId": 122518,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001852,
+        "eventStoryId": 226,
+        "episodeNo": 20,
+        "title": "ワンダーランズ×ショウタイム  Memories 20",
+        "assetbundleName": "event_memories_wds_2026_20",
+        "scenarioId": "event_226_20",
+        "releaseConditionId": 122519,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 184
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 227,
+    "eventId": 227,
+    "outline": "すれ違いから離れ離れになっていた幼馴染の少女達。『また一緒にいたい』という想いをきっかけに、かつてみんなで奏でた楽器を手に取ることに。４人の音楽を響かせる幼馴染バンド——Leo\/needの総集編ストーリー！",
+    "bannerGameCharacterUnitId": 1,
+    "assetbundleName": "event_memories_lon_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001853,
+        "eventStoryId": 227,
+        "episodeNo": 1,
+        "title": "Leo\/need  Memories 1",
+        "assetbundleName": "event_memories_lon_2026_01",
+        "scenarioId": "event_227_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001854,
+        "eventStoryId": 227,
+        "episodeNo": 2,
+        "title": "Leo\/need  Memories 2",
+        "assetbundleName": "event_memories_lon_2026_02",
+        "scenarioId": "event_227_02",
+        "releaseConditionId": 122601,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001855,
+        "eventStoryId": 227,
+        "episodeNo": 3,
+        "title": "Leo\/need  Memories 3",
+        "assetbundleName": "event_memories_lon_2026_03",
+        "scenarioId": "event_227_03",
+        "releaseConditionId": 122602,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001856,
+        "eventStoryId": 227,
+        "episodeNo": 4,
+        "title": "Leo\/need  Memories 4",
+        "assetbundleName": "event_memories_lon_2026_04",
+        "scenarioId": "event_227_04",
+        "releaseConditionId": 122603,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001857,
+        "eventStoryId": 227,
+        "episodeNo": 5,
+        "title": "Leo\/need  Memories 5",
+        "assetbundleName": "event_memories_lon_2026_05",
+        "scenarioId": "event_227_05",
+        "releaseConditionId": 122604,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001858,
+        "eventStoryId": 227,
+        "episodeNo": 6,
+        "title": "Leo\/need  Memories 6",
+        "assetbundleName": "event_memories_lon_2026_06",
+        "scenarioId": "event_227_06",
+        "releaseConditionId": 122605,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001859,
+        "eventStoryId": 227,
+        "episodeNo": 7,
+        "title": "Leo\/need  Memories 7",
+        "assetbundleName": "event_memories_lon_2026_07",
+        "scenarioId": "event_227_07",
+        "releaseConditionId": 122606,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001860,
+        "eventStoryId": 227,
+        "episodeNo": 8,
+        "title": "Leo\/need  Memories 8",
+        "assetbundleName": "event_memories_lon_2026_08",
+        "scenarioId": "event_227_08",
+        "releaseConditionId": 122607,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001861,
+        "eventStoryId": 227,
+        "episodeNo": 9,
+        "title": "Leo\/need  Memories 9",
+        "assetbundleName": "event_memories_lon_2026_09",
+        "scenarioId": "event_227_09",
+        "releaseConditionId": 122608,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001862,
+        "eventStoryId": 227,
+        "episodeNo": 10,
+        "title": "Leo\/need  Memories 10",
+        "assetbundleName": "event_memories_lon_2026_10",
+        "scenarioId": "event_227_10",
+        "releaseConditionId": 122609,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001863,
+        "eventStoryId": 227,
+        "episodeNo": 11,
+        "title": "Leo\/need  Memories 11",
+        "assetbundleName": "event_memories_lon_2026_11",
+        "scenarioId": "event_227_11",
+        "releaseConditionId": 122610,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001864,
+        "eventStoryId": 227,
+        "episodeNo": 12,
+        "title": "Leo\/need  Memories 12",
+        "assetbundleName": "event_memories_lon_2026_12",
+        "scenarioId": "event_227_12",
+        "releaseConditionId": 122611,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001865,
+        "eventStoryId": 227,
+        "episodeNo": 13,
+        "title": "Leo\/need  Memories 13",
+        "assetbundleName": "event_memories_lon_2026_13",
+        "scenarioId": "event_227_13",
+        "releaseConditionId": 122612,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001866,
+        "eventStoryId": 227,
+        "episodeNo": 14,
+        "title": "Leo\/need  Memories 14",
+        "assetbundleName": "event_memories_lon_2026_14",
+        "scenarioId": "event_227_14",
+        "releaseConditionId": 122613,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001867,
+        "eventStoryId": 227,
+        "episodeNo": 15,
+        "title": "Leo\/need  Memories 15",
+        "assetbundleName": "event_memories_lon_2026_15",
+        "scenarioId": "event_227_15",
+        "releaseConditionId": 122614,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001868,
+        "eventStoryId": 227,
+        "episodeNo": 16,
+        "title": "Leo\/need  Memories 16",
+        "assetbundleName": "event_memories_lon_2026_16",
+        "scenarioId": "event_227_16",
+        "releaseConditionId": 122615,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001869,
+        "eventStoryId": 227,
+        "episodeNo": 17,
+        "title": "Leo\/need  Memories 17",
+        "assetbundleName": "event_memories_lon_2026_17",
+        "scenarioId": "event_227_17",
+        "releaseConditionId": 122616,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001870,
+        "eventStoryId": 227,
+        "episodeNo": 18,
+        "title": "Leo\/need  Memories 18",
+        "assetbundleName": "event_memories_lon_2026_18",
+        "scenarioId": "event_227_18",
+        "releaseConditionId": 122617,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001871,
+        "eventStoryId": 227,
+        "episodeNo": 19,
+        "title": "Leo\/need  Memories 19",
+        "assetbundleName": "event_memories_lon_2026_19",
+        "scenarioId": "event_227_19",
+        "releaseConditionId": 122618,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 180
+          }
+        ]
+      },
+      {
+        "id": 1001872,
+        "eventStoryId": 227,
+        "episodeNo": 20,
+        "title": "Leo\/need  Memories 20",
+        "assetbundleName": "event_memories_lon_2026_20",
+        "scenarioId": "event_227_20",
+        "releaseConditionId": 122619,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 185
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 228,
+    "eventId": 228,
+    "outline": "秘密基地での事件後、日本に戻ったVivid BAD SQUAD。心にわだかまりを抱きながらも、本戦に向けて練習に励む４人。そんな中、冬弥はレベッカから事件についての連絡を受けて……？",
+    "bannerGameCharacterUnitId": 12,
+    "assetbundleName": "event_pulse_2026",
+    "eventStoryEpisodes": [
+      {
+        "id": 1001873,
+        "eventStoryId": 228,
+        "episodeNo": 1,
+        "title": "焦燥",
+        "assetbundleName": "event_pulse_2026_01",
+        "scenarioId": "event_228_01",
+        "releaseConditionId": 1,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001874,
+        "eventStoryId": 228,
+        "episodeNo": 2,
+        "title": "もたらされた知らせ",
+        "assetbundleName": "event_pulse_2026_02",
+        "scenarioId": "event_228_02",
+        "releaseConditionId": 122701,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001875,
+        "eventStoryId": 228,
+        "episodeNo": 3,
+        "title": "それぞれの今",
+        "assetbundleName": "event_pulse_2026_03",
+        "scenarioId": "event_228_03",
+        "releaseConditionId": 122702,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001876,
+        "eventStoryId": 228,
+        "episodeNo": 4,
+        "title": "思わぬ提案",
+        "assetbundleName": "event_pulse_2026_04",
+        "scenarioId": "event_228_04",
+        "releaseConditionId": 122703,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001877,
+        "eventStoryId": 228,
+        "episodeNo": 5,
+        "title": "懐かしい熱さ",
+        "assetbundleName": "event_pulse_2026_05",
+        "scenarioId": "event_228_05",
+        "releaseConditionId": 122704,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001878,
+        "eventStoryId": 228,
+        "episodeNo": 6,
+        "title": "伝えたいことは",
+        "assetbundleName": "event_pulse_2026_06",
+        "scenarioId": "event_228_06",
+        "releaseConditionId": 122705,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001879,
+        "eventStoryId": 228,
+        "episodeNo": 7,
+        "title": "ぶつける想い",
+        "assetbundleName": "event_pulse_2026_07",
+        "scenarioId": "event_228_07",
+        "releaseConditionId": 122706,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 2
+          }
+        ]
+      },
+      {
+        "id": 1001880,
+        "eventStoryId": 228,
+        "episodeNo": 8,
+        "title": "この火で世界を",
+        "assetbundleName": "event_pulse_2026_08",
+        "scenarioId": "event_228_08",
+        "releaseConditionId": 122707,
+        "episodeRewards": [
+          {
+            "storyType": "event_story",
+            "resourceBoxId": 186
           }
         ]
       }

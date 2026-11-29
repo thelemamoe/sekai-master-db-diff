@@ -219,5 +219,90 @@
     "name": "「コネクトライブ わん！もあ！HAPPY TIME」アフターイベントパス",
     "flavorText": "「コネクトライブ MORE MORE JUMP！× ワンダーランズ×ショウタイム わん！もあ！HAPPY TIME」のアフターイベントに入場するために必要なアイテム。",
     "assetbundleName": "rtvl_ticket_afterevent_wonmorehappytime"
+  },
+  {
+    "id": 28,
+    "virtualLiveId": 467,
+    "virtualLiveTicketType": "paid",
+    "name": "「コネクトライブ Parallel Paaaarty!!!!」公演チケット",
+    "flavorText": "「コネクトライブ Parallel Paaaarty!!!!」の公演に入場するために必要なアイテム。",
+    "assetbundleName": "rtvl_ticket_parallelpaaaarty"
+  },
+  {
+    "id": 29,
+    "virtualLiveId": 467,
+    "virtualLiveScheduleId": 7190,
+    "virtualLiveTicketType": "paid",
+    "name": "「コネクトライブ Parallel Paaaarty!!!!」アフターイベントパス",
+    "flavorText": "「コネクトライブ Parallel Paaaarty!!!!」のアフターイベントに入場するために必要なアイテム。",
+    "assetbundleName": "rtvl_ticket_afterevent_parallelpaaaarty"
+  },
+  {
+    "id": 30,
+    "virtualLiveId": 518,
+    "virtualLiveTicketType": "paid",
+    "name": "「コネクトライブ GO Hoppin' Parade」DAY1公演チケット",
+    "flavorText": "「コネクトライブ GO Hoppin' Parade」の1日目の公演に入場するために必要なアイテム。",
+    "assetbundleName": "rtvl_ticket_sp_live_gohoppinparade_day1"
+  },
+  {
+    "id": 31,
+    "virtualLiveId": 518,
+    "virtualLiveScheduleId": 14945,
+    "virtualLiveTicketType": "paid",
+    "name": "「コネクトライブ GO Hoppin' Parade」DAY1アフターイベントパス",
+    "flavorText": "「コネクトライブ GO Hoppin' Parade」の1日目のアフターイベントに入場するために必要なアイテム。",
+    "assetbundleName": "rtvl_ticket_afterevent_sp_live_gohoppinparade_day1"
+  },
+  {
+    "id": 32,
+    "virtualLiveId": 519,
+    "virtualLiveTicketType": "paid",
+    "name": "「コネクトライブ GO Hoppin' Parade」DAY2公演チケット",
+    "flavorText": "「コネクトライブ GO Hoppin' Parade」の2日目の公演に入場するために必要なアイテム。",
+    "assetbundleName": "rtvl_ticket_sp_live_gohoppinparade_day2"
+  },
+  {
+    "id": 33,
+    "virtualLiveId": 519,
+    "virtualLiveScheduleId": 14948,
+    "virtualLiveTicketType": "paid",
+    "name": "「コネクトライブ GO Hoppin' Parade」DAY2アフターイベントパス",
+    "flavorText": "「コネクトライブ GO Hoppin' Parade」の2日目のアフターイベントに入場するために必要なアイテム。",
+    "assetbundleName": "rtvl_ticket_afterevent_sp_live_gohoppinparade_day2"
+  },
+  {
+    "id": 34,
+    "virtualLiveId": 525,
+    "virtualLiveTicketType": "paid",
+    "name": "「コネクトライブ AWAKE Real Pulse」DAY1公演チケット",
+    "flavorText": "「コネクトライブ AWAKE Real Pulse」の1日目の公演に入場するために必要なアイテム。",
+    "assetbundleName": "rtvl_ticket_sp_live_awakerealpulse_day1"
+  },
+  {
+    "id": 35,
+    "virtualLiveId": 525,
+    "virtualLiveScheduleId": 15071,
+    "virtualLiveTicketType": "paid",
+    "name": "「コネクトライブ AWAKE Real Pulse」DAY1アフターイベントパス",
+    "flavorText": "「コネクトライブ AWAKE Real Pulse」の1日目のアフターイベントに入場するために必要なアイテム。",
+    "assetbundleName": "rtvl_ticket_afterevent_sp_live_awakerealpulse_day1"
+  },
+  {
+    "id": 36,
+    "virtualLiveId": 526,
+    "virtualLiveTicketType": "paid",
+    "name": "「コネクトライブ AWAKE Real Pulse」DAY2公演チケット",
+    "flavorText": "「コネクトライブ AWAKE Real Pulse」の2日目の公演に入場するために必要なアイテム。",
+    "assetbundleName": "rtvl_ticket_sp_live_awakerealpulse_day2"
+  },
+  {
+    "id": 37,
+    "virtualLiveId": 526,
+    "virtualLiveScheduleId": 15074,
+    "virtualLiveTicketType": "paid",
+    "name": "「コネクトライブ AWAKE Real Pulse」DAY2アフターイベントパス",
+    "flavorText": "「コネクトライブ AWAKE Real Pulse」の2日目のアフターイベントに入場するために必要なアイテム。",
+    "assetbundleName": "rtvl_ticket_afterevent_sp_live_awakerealpulse_day2"
   }
 ]

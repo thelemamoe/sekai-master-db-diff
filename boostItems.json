@@ -214,5 +214,53 @@
     "recoveryValue": 10,
     "assetBundleName": "boost_item27",
     "flavorText": "ライブボーナスを10回復する。"
+  },
+  {
+    "id": 28,
+    "seq": 280,
+    "name": "ピアノのフォンダンケーキ",
+    "recoveryValue": 10,
+    "assetBundleName": "boost_item28",
+    "flavorText": "ライブボーナスを10回復する。"
+  },
+  {
+    "id": 29,
+    "seq": 290,
+    "name": "ブルーフラワードリンク",
+    "recoveryValue": 10,
+    "assetBundleName": "boost_item29",
+    "flavorText": "ライブボーナスを10回復する。"
+  },
+  {
+    "id": 30,
+    "seq": 300,
+    "name": "しゅわデリサイダー",
+    "recoveryValue": 10,
+    "assetBundleName": "boost_item30",
+    "flavorText": "ライブボーナスを10回復する。"
+  },
+  {
+    "id": 31,
+    "seq": 310,
+    "name": "手作りおにぎり",
+    "recoveryValue": 10,
+    "assetBundleName": "boost_item31",
+    "flavorText": "ライブボーナスを10回復する。"
+  },
+  {
+    "id": 32,
+    "seq": 320,
+    "name": "謙さんのコーヒー",
+    "recoveryValue": 10,
+    "assetBundleName": "boost_item32",
+    "flavorText": "ライブボーナスを10回復する。"
+  },
+  {
+    "id": 33,
+    "seq": 330,
+    "name": "お猿さんのトロピカルフルーツ",
+    "recoveryValue": 10,
+    "assetBundleName": "boost_item33",
+    "flavorText": "ライブボーナスを10回復する。"
   }
 ]

@@ -22223,5 +22223,5912 @@
         "weight": 1
       }
     ]
+  },
+  {
+    "id": 78,
+    "name": "[復刻]「Ensemble in SEKAI」コレクションBOX",
+    "startAt": 1776049200000,
+    "endAt": 1777301999000,
+    "assetbundleName": "resale_collab_es_collection",
+    "description": "『[復刻]「Ensemble in SEKAI」コレクションBOX』が登場！\n\n『[復刻]「Ensemble in SEKAI」コレクションBOX』からはコラボ限定のコレクションアイテムとして、コラボ限定キャラクター達の缶バッジやアクリルスタンド、ライブグッズをモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・本コレクションBOXで登場したコラボ限定コレクションは今後再登場する可能性があります。再登場予定については現在未定です。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "temporary",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 232,
+        "customProfileGachaId": 78,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 233,
+        "customProfileGachaId": 78,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 234,
+        "customProfileGachaId": 78,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2417,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 797,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2418,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 798,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2419,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 799,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2420,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 800,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2421,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 801,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2422,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 802,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2423,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 803,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2424,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 804,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2425,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 805,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2426,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 806,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2427,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 807,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2428,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 808,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2429,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 809,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2430,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 810,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2431,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 811,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2432,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 812,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2433,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 813,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2434,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 814,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2435,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 815,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2436,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 816,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2437,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 817,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2438,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 818,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2439,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 819,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2440,
+        "customProfileGachaId": 78,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 820,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "name": "「Parallel Paaaarty!!!!」コレクションBOX",
+    "startAt": 1777615200000,
+    "endAt": 1778565599000,
+    "assetbundleName": "collection_gacha_parallelpaaaarty",
+    "description": "『「Parallel Paaaarty!!!!」コレクションBOX』が登場！\n\n『「Parallel Paaaarty!!!!」コレクションBOX』からは、期間限定のコレクションアイテムとして、全ユニットのキャラクターの缶バッジやアクリルスタンド、ライブグッズをモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "temporary",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 235,
+        "customProfileGachaId": 79,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 236,
+        "customProfileGachaId": 79,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 237,
+        "customProfileGachaId": 79,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2441,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1079,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2442,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1080,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2443,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1081,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2444,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1082,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2445,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1083,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2446,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1084,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2447,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1085,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2448,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1086,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2449,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1087,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2450,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1088,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2451,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1089,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2452,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1090,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2453,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1091,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2454,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1092,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2455,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1093,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2456,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1094,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2457,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1095,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2458,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1096,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2459,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1097,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2460,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1098,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2461,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1099,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2462,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1100,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2463,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1101,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2464,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1102,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2465,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1103,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2466,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1104,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2467,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1105,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2468,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1106,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2469,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1107,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2470,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1108,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2471,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1109,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2472,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1110,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2473,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1111,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2474,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1112,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2475,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1113,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2476,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1114,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2477,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1115,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2478,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1116,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2479,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1117,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2480,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1118,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2481,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1119,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2482,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1120,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2483,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1121,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2484,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1122,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2485,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1123,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2486,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1124,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2487,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1125,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2488,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1126,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2489,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1127,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2490,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1128,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2491,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1129,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2492,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1130,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2493,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1131,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2494,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1132,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2495,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1133,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2496,
+        "customProfileGachaId": 79,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1134,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "name": "[復刻][ALL]「Dreamscape」コレクションBOX",
+    "startAt": 1782831600000,
+    "assetbundleName": "resale_collection_gacha_dreamscape_live_01",
+    "description": "『[復刻][ALL]「Dreamscape」コレクションBOX』が再登場！\n\n『[復刻][ALL]「Dreamscape」コレクションBOX』からはコレクションアイテムとして、「25時、ナイトコードで。」と「[誰もいないセカイ]のバーチャル・シンガー」キャラクターおよび「バーチャル・シンガー」キャラクターの缶バッジやアクリルスタンド、ライブグッズをモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "permanent",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 238,
+        "customProfileGachaId": 80,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 239,
+        "customProfileGachaId": 80,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 240,
+        "customProfileGachaId": 80,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2497,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 830,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2498,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 831,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2499,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 832,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2500,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 833,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2501,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 834,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2502,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 835,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2503,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 836,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2504,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 837,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2505,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 838,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2506,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 839,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2507,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 840,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2508,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 841,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2509,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 842,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2510,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 843,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2511,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 844,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2512,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 845,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2513,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 846,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2514,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 847,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2515,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 848,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2516,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 849,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2517,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 850,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2518,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 851,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2519,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 852,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2520,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 853,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2521,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 854,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2522,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 855,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2523,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 856,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2524,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 857,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2525,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 858,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2526,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 859,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2527,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 860,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2528,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 861,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2529,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 862,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2530,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 863,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2531,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 864,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2532,
+        "customProfileGachaId": 80,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 865,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "name": "[復刻][25時、ナイトコードで。]「Dreamscape」コレクションBOX",
+    "startAt": 1782831600000,
+    "assetbundleName": "resale_collection_gacha_dreamscape_live_02",
+    "description": "『[復刻][25時、ナイトコードで。]「Dreamscape」コレクションBOX』が再登場！\n\n『[復刻][25時、ナイトコードで。]「Dreamscape」コレクションBOX』からはコレクションアイテムとして、「25時、ナイトコードで。」と「[誰もいないセカイ]のバーチャル・シンガー」キャラクターの缶バッジやアクリルスタンド、ライブグッズをモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "permanent",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 241,
+        "customProfileGachaId": 81,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 242,
+        "customProfileGachaId": 81,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 243,
+        "customProfileGachaId": 81,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2533,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 830,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2534,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 831,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2535,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 832,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2536,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 833,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2537,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 834,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2538,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 835,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2539,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 836,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2540,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 837,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2541,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 838,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2542,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 839,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2543,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 840,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2544,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 841,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2545,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 842,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2546,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 843,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2547,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 844,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2548,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 845,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2549,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 846,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2550,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 847,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2551,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 848,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2552,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 849,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2553,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 850,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2554,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 851,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2555,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 852,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2556,
+        "customProfileGachaId": 81,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 853,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "name": "[復刻][バーチャル・シンガー]「Dreamscape」コレクションBOX",
+    "startAt": 1782831600000,
+    "assetbundleName": "resale_collection_gacha_dreamscape_live_03",
+    "description": "『[復刻][バーチャル・シンガー]「Dreamscape」コレクションBOX』が再登場！\n\n『[復刻][バーチャル・シンガー]「Dreamscape」コレクションBOX』からはコレクションアイテムとして、「バーチャル・シンガー」キャラクターの缶バッジやアクリルスタンド、ライブグッズをモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "permanent",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 244,
+        "customProfileGachaId": 82,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 245,
+        "customProfileGachaId": 82,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 246,
+        "customProfileGachaId": 82,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2557,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 830,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2558,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 831,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2559,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 832,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2560,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 833,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2561,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 854,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2562,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 855,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2563,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 856,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2564,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 857,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2565,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 858,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2566,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 859,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2567,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 860,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2568,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 861,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2569,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 862,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2570,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 863,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2571,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 864,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2572,
+        "customProfileGachaId": 82,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 865,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "name": "[復刻][ALL]「5th ANNIVERSARY 感謝祭」コレクションBOX",
+    "startAt": 1790780400000,
+    "assetbundleName": "resale_collection_gacha_5th_anv_live_01",
+    "description": "『[復刻][ALL]「5th ANNIVERSARY 感謝祭」コレクションBOX』が登場！\n\n『[復刻][ALL]「5th ANNIVERSARY 感謝祭」コレクションBOX』からはコレクションアイテムとして、「5th ANNIVERSARY 感謝祭」をモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "permanent",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 247,
+        "customProfileGachaId": 83,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 248,
+        "customProfileGachaId": 83,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 249,
+        "customProfileGachaId": 83,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2573,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 867,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2574,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 868,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2575,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 869,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2576,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 870,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2577,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 871,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2578,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 872,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2579,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 873,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2580,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 874,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2581,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 875,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2582,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 876,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2583,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 877,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2584,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 878,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2585,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 879,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2586,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 880,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2587,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 881,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2588,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 882,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2589,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 883,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2590,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 884,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2591,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 885,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2592,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 886,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2593,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 887,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2594,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 888,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2595,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 889,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2596,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 890,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2597,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 891,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2598,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 892,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2599,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 893,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2600,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 894,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2601,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 895,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2602,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 896,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2603,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 897,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2604,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 898,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2605,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 899,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2606,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 900,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2607,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 901,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2608,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 902,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2609,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 903,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2610,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 904,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2611,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 905,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2612,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 906,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2613,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 907,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2614,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 908,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2615,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 909,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2616,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 910,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2617,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 911,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2618,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 912,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2619,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 913,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2620,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 914,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2621,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 915,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2622,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 916,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2623,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 917,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2624,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 918,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2625,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 919,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2626,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 920,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2627,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 921,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2628,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 922,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2629,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 923,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2630,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 924,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2631,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 925,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2632,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 926,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2633,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 927,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2634,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 928,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2635,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 929,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2636,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 930,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2637,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 931,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2638,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 932,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2639,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 933,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2640,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 934,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2641,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 935,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2642,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 936,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2643,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 937,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2644,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 938,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2645,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 939,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2646,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 940,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2647,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 941,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2648,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 942,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2649,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 943,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2650,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 944,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2651,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 945,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2652,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 946,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2653,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 947,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2654,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 948,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2655,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 949,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2656,
+        "customProfileGachaId": 83,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 950,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "name": "[復刻][バーチャル・シンガー]「5th ANNIVERSARY 感謝祭」コレクションBOX",
+    "startAt": 1790780400000,
+    "assetbundleName": "resale_collection_gacha_5th_anv_live_02",
+    "description": "『[復刻][バーチャル・シンガー]「5th ANNIVERSARY 感謝祭」コレクションBOX』が登場！\n\n『[復刻][バーチャル・シンガー]「5th ANNIVERSARY 感謝祭」コレクションBOX』からはコレクションアイテムとして、「バーチャル・シンガー」メンバーの「5th ANNIVERSARY 感謝祭」をモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "permanent",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 250,
+        "customProfileGachaId": 84,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 251,
+        "customProfileGachaId": 84,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 252,
+        "customProfileGachaId": 84,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2657,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 867,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2658,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 873,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2659,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 874,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2660,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 875,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2661,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 876,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2662,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 877,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2663,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 878,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2664,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 879,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2665,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 880,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2666,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 881,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2667,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 882,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2668,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 883,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2669,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 884,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2670,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 885,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2671,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 886,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2672,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 887,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2673,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 888,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2674,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 889,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2675,
+        "customProfileGachaId": 84,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 890,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "name": "[復刻][Leo\/need]「5th ANNIVERSARY 感謝祭」コレクションBOX",
+    "startAt": 1790780400000,
+    "assetbundleName": "resale_collection_gacha_5th_anv_live_03",
+    "description": "『[復刻][Leo\/need]「5th ANNIVERSARY 感謝祭」コレクションBOX』が登場！\n\n『[復刻][Leo\/need]「5th ANNIVERSARY 感謝祭」コレクションBOX』からはコレクションアイテムとして、「Leo\/need」メンバーの「5th ANNIVERSARY 感謝祭」をモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "permanent",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 253,
+        "customProfileGachaId": 85,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 254,
+        "customProfileGachaId": 85,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 255,
+        "customProfileGachaId": 85,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2676,
+        "customProfileGachaId": 85,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 868,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2677,
+        "customProfileGachaId": 85,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 891,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2678,
+        "customProfileGachaId": 85,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 892,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2679,
+        "customProfileGachaId": 85,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 893,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2680,
+        "customProfileGachaId": 85,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 894,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2681,
+        "customProfileGachaId": 85,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 895,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2682,
+        "customProfileGachaId": 85,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 896,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2683,
+        "customProfileGachaId": 85,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 897,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2684,
+        "customProfileGachaId": 85,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 898,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2685,
+        "customProfileGachaId": 85,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 899,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2686,
+        "customProfileGachaId": 85,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 900,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2687,
+        "customProfileGachaId": 85,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 901,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2688,
+        "customProfileGachaId": 85,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 902,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "name": "[復刻][MORE MORE JUMP！]「5th ANNIVERSARY 感謝祭」コレクションBOX",
+    "startAt": 1790780400000,
+    "assetbundleName": "resale_collection_gacha_5th_anv_live_04",
+    "description": "『[復刻][MORE MORE JUMP！]「5th ANNIVERSARY 感謝祭」コレクションBOX』が登場！\n\n『[復刻][MORE MORE JUMP！]「5th ANNIVERSARY 感謝祭」コレクションBOX』からはコレクションアイテムとして、「MORE MORE JUMP！」メンバーの「5th ANNIVERSARY 感謝祭」をモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "permanent",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 256,
+        "customProfileGachaId": 86,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 257,
+        "customProfileGachaId": 86,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 258,
+        "customProfileGachaId": 86,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2689,
+        "customProfileGachaId": 86,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 869,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2690,
+        "customProfileGachaId": 86,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 903,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2691,
+        "customProfileGachaId": 86,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 904,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2692,
+        "customProfileGachaId": 86,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 905,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2693,
+        "customProfileGachaId": 86,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 906,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2694,
+        "customProfileGachaId": 86,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 907,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2695,
+        "customProfileGachaId": 86,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 908,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2696,
+        "customProfileGachaId": 86,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 909,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2697,
+        "customProfileGachaId": 86,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 910,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2698,
+        "customProfileGachaId": 86,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 911,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2699,
+        "customProfileGachaId": 86,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 912,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2700,
+        "customProfileGachaId": 86,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 913,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2701,
+        "customProfileGachaId": 86,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 914,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "name": "[復刻][Vivid BAD SQUAD]「5th ANNIVERSARY 感謝祭」コレクションBOX",
+    "startAt": 1790780400000,
+    "assetbundleName": "resale_collection_gacha_5th_anv_live_05",
+    "description": "『[復刻][Vivid BAD SQUAD]「5th ANNIVERSARY 感謝祭」コレクションBOX』が登場！\n\n『[復刻][Vivid BAD SQUAD]「5th ANNIVERSARY 感謝祭」コレクションBOX』からはコレクションアイテムとして、「Vivid BAD SQUAD」メンバーの「5th ANNIVERSARY 感謝祭」をモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "permanent",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 259,
+        "customProfileGachaId": 87,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 260,
+        "customProfileGachaId": 87,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 261,
+        "customProfileGachaId": 87,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2702,
+        "customProfileGachaId": 87,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 870,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2703,
+        "customProfileGachaId": 87,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 915,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2704,
+        "customProfileGachaId": 87,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 916,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2705,
+        "customProfileGachaId": 87,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 917,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2706,
+        "customProfileGachaId": 87,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 918,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2707,
+        "customProfileGachaId": 87,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 919,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2708,
+        "customProfileGachaId": 87,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 920,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2709,
+        "customProfileGachaId": 87,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 921,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2710,
+        "customProfileGachaId": 87,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 922,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2711,
+        "customProfileGachaId": 87,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 923,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2712,
+        "customProfileGachaId": 87,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 924,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2713,
+        "customProfileGachaId": 87,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 925,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2714,
+        "customProfileGachaId": 87,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 926,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "name": "[復刻][ワンダーランズ×ショウタイム]「5th ANNIVERSARY 感謝祭」コレクションBOX",
+    "startAt": 1790780400000,
+    "assetbundleName": "resale_collection_gacha_5th_anv_live_06",
+    "description": "『[復刻][ワンダーランズ×ショウタイム]「5th ANNIVERSARY 感謝祭」コレクションBOX』が登場！\n\n『[復刻][ワンダーランズ×ショウタイム]「5th ANNIVERSARY 感謝祭」コレクションBOX』からはコレクションアイテムとして、「ワンダーランズ×ショウタイム」メンバーの「5th ANNIVERSARY 感謝祭」をモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "permanent",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 262,
+        "customProfileGachaId": 88,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 263,
+        "customProfileGachaId": 88,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 264,
+        "customProfileGachaId": 88,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2715,
+        "customProfileGachaId": 88,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 871,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2716,
+        "customProfileGachaId": 88,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 927,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2717,
+        "customProfileGachaId": 88,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 928,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2718,
+        "customProfileGachaId": 88,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 929,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2719,
+        "customProfileGachaId": 88,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 930,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2720,
+        "customProfileGachaId": 88,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 931,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2721,
+        "customProfileGachaId": 88,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 932,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2722,
+        "customProfileGachaId": 88,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 933,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2723,
+        "customProfileGachaId": 88,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 934,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2724,
+        "customProfileGachaId": 88,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 935,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2725,
+        "customProfileGachaId": 88,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 936,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2726,
+        "customProfileGachaId": 88,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 937,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2727,
+        "customProfileGachaId": 88,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 938,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "name": "[復刻][25時、ナイトコードで。]「5th ANNIVERSARY 感謝祭」コレクションBOX",
+    "startAt": 1790780400000,
+    "assetbundleName": "resale_collection_gacha_5th_anv_live_07",
+    "description": "『[復刻][25時、ナイトコードで。]「5th ANNIVERSARY 感謝祭」コレクションBOX』が登場！\n\n『[復刻][25時、ナイトコードで。]「5th ANNIVERSARY 感謝祭」コレクションBOX』からはコレクションアイテムとして、「25時、ナイトコードで。」メンバーの「5th ANNIVERSARY 感謝祭」をモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "permanent",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 265,
+        "customProfileGachaId": 89,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 266,
+        "customProfileGachaId": 89,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 267,
+        "customProfileGachaId": 89,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2728,
+        "customProfileGachaId": 89,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 872,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2729,
+        "customProfileGachaId": 89,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 939,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2730,
+        "customProfileGachaId": 89,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 940,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2731,
+        "customProfileGachaId": 89,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 941,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2732,
+        "customProfileGachaId": 89,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 942,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2733,
+        "customProfileGachaId": 89,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 943,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2734,
+        "customProfileGachaId": 89,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 944,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2735,
+        "customProfileGachaId": 89,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 945,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2736,
+        "customProfileGachaId": 89,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 946,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2737,
+        "customProfileGachaId": 89,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 947,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2738,
+        "customProfileGachaId": 89,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 948,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2739,
+        "customProfileGachaId": 89,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 949,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2740,
+        "customProfileGachaId": 89,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 950,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "name": "[ALL]「6th ANNIVERSARY 感謝祭」コレクションBOX",
+    "startAt": 1790996400000,
+    "endAt": 1791687599000,
+    "assetbundleName": "collection_gacha_6th_live_anv_all",
+    "description": "『[ALL]「6th ANNIVERSARY 感謝祭」コレクションBOX』が登場！\n\n『[ALL]「6th ANNIVERSARY 感謝祭」コレクションBOX』からはコレクションアイテムとして、「6th ANNIVERSARY 感謝祭」をモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・本コレクションBOXで登場した期間限定コレクションは今後再登場する可能性があります。再登場予定については現在未定です。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "temporary",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 268,
+        "customProfileGachaId": 90,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 269,
+        "customProfileGachaId": 90,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 270,
+        "customProfileGachaId": 90,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2741,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1162,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2742,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1163,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2743,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1164,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2744,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1165,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2745,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1166,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2746,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1167,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2747,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1168,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2748,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1169,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2749,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1170,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2750,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1171,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2751,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1172,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2752,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1173,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2753,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1174,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2754,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1175,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2755,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1176,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2756,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1177,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2757,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1178,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2758,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1179,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2759,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1180,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2760,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1181,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2761,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1182,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2762,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1183,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2763,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1184,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2764,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1185,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2765,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1186,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2766,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1187,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2767,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1188,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2768,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1189,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2769,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1190,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2770,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1191,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2771,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1192,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2772,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1193,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2773,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1194,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2774,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1195,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2775,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1196,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2776,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1197,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2777,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1198,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2778,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1199,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2779,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1200,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2780,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1201,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2781,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1202,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2782,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1203,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2783,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1204,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2784,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1205,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2785,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1206,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2786,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1207,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2787,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1208,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2788,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1209,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2789,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1210,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2790,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1211,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2791,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1212,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2792,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1213,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2793,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1214,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2794,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1215,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2795,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1216,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2796,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1217,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2797,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1218,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2798,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1219,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2799,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1220,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2800,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1221,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2801,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1222,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2802,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1223,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2803,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1224,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2804,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1225,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2805,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1226,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2806,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1227,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2807,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1228,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2808,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1229,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2809,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1230,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2810,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1231,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2811,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1232,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2812,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1233,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2813,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1234,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2814,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1235,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2815,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1236,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2816,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1237,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2817,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1238,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2818,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1239,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2819,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1240,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2820,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1241,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2821,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1242,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2822,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1243,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2823,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1244,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2824,
+        "customProfileGachaId": 90,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1245,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "name": "[バーチャル・シンガー]「6th ANNIVERSARY 感謝祭」コレクションBOX",
+    "startAt": 1790996400000,
+    "endAt": 1791687599000,
+    "assetbundleName": "collection_gacha_6th_live_anv_01",
+    "description": "『[バーチャル・シンガー]「6th ANNIVERSARY 感謝祭」コレクションBOX』が登場！\n\n『[バーチャル・シンガー]「6th ANNIVERSARY 感謝祭」コレクションBOX』からはコレクションアイテムとして、「バーチャル・シンガー」メンバーの「6th ANNIVERSARY 感謝祭」をモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・本コレクションBOXで登場した期間限定コレクションは今後再登場する可能性があります。再登場予定については現在未定です。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "temporary",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 271,
+        "customProfileGachaId": 91,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 272,
+        "customProfileGachaId": 91,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 273,
+        "customProfileGachaId": 91,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2825,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1162,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2826,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1168,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2827,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1169,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2828,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1170,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2829,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1171,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2830,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1172,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2831,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1173,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2832,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1174,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2833,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1175,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2834,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1176,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2835,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1177,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2836,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1178,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2837,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1179,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2838,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1180,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2839,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1181,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2840,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1182,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2841,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1183,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2842,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1184,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2843,
+        "customProfileGachaId": 91,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1185,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "name": "[Leo\/need]「6th ANNIVERSARY 感謝祭」コレクションBOX",
+    "startAt": 1790996400000,
+    "endAt": 1791687599000,
+    "assetbundleName": "collection_gacha_6th_live_anv_02",
+    "description": "『[Leo\/need]「6th ANNIVERSARY 感謝祭」コレクションBOX』が登場！\n\n『[Leo\/need]「6th ANNIVERSARY 感謝祭」コレクションBOX』からはコレクションアイテムとして、「Leo\/need」メンバーの「6th ANNIVERSARY 感謝祭」をモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・本コレクションBOXで登場した期間限定コレクションは今後再登場する可能性があります。再登場予定については現在未定です。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "temporary",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 274,
+        "customProfileGachaId": 92,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 275,
+        "customProfileGachaId": 92,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 276,
+        "customProfileGachaId": 92,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2844,
+        "customProfileGachaId": 92,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1163,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2845,
+        "customProfileGachaId": 92,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1186,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2846,
+        "customProfileGachaId": 92,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1187,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2847,
+        "customProfileGachaId": 92,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1188,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2848,
+        "customProfileGachaId": 92,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1189,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2849,
+        "customProfileGachaId": 92,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1190,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2850,
+        "customProfileGachaId": 92,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1191,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2851,
+        "customProfileGachaId": 92,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1192,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2852,
+        "customProfileGachaId": 92,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1193,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2853,
+        "customProfileGachaId": 92,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1194,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2854,
+        "customProfileGachaId": 92,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1195,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2855,
+        "customProfileGachaId": 92,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1196,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2856,
+        "customProfileGachaId": 92,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1197,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "name": "[MORE MORE JUMP！]「6th ANNIVERSARY 感謝祭」コレクションBOX",
+    "startAt": 1790996400000,
+    "endAt": 1791687599000,
+    "assetbundleName": "collection_gacha_6th_live_anv_03",
+    "description": "『[MORE MORE JUMP！]「6th ANNIVERSARY 感謝祭」コレクションBOX』が登場！\n\n『[MORE MORE JUMP！]「6th ANNIVERSARY 感謝祭」コレクションBOX』からはコレクションアイテムとして、「MORE MORE JUMP！」メンバーの「6th ANNIVERSARY 感謝祭」をモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・本コレクションBOXで登場した期間限定コレクションは今後再登場する可能性があります。再登場予定については現在未定です。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "temporary",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 277,
+        "customProfileGachaId": 93,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 278,
+        "customProfileGachaId": 93,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 279,
+        "customProfileGachaId": 93,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2857,
+        "customProfileGachaId": 93,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1164,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2858,
+        "customProfileGachaId": 93,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1198,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2859,
+        "customProfileGachaId": 93,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1199,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2860,
+        "customProfileGachaId": 93,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1200,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2861,
+        "customProfileGachaId": 93,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1201,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2862,
+        "customProfileGachaId": 93,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1202,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2863,
+        "customProfileGachaId": 93,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1203,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2864,
+        "customProfileGachaId": 93,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1204,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2865,
+        "customProfileGachaId": 93,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1205,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2866,
+        "customProfileGachaId": 93,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1206,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2867,
+        "customProfileGachaId": 93,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1207,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2868,
+        "customProfileGachaId": 93,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1208,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2869,
+        "customProfileGachaId": 93,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1209,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "name": "[Vivid BAD SQUAD]「6th ANNIVERSARY 感謝祭」コレクションBOX",
+    "startAt": 1790996400000,
+    "endAt": 1791687599000,
+    "assetbundleName": "collection_gacha_6th_live_anv_04",
+    "description": "『[Vivid BAD SQUAD]「6th ANNIVERSARY 感謝祭」コレクションBOX』が登場！\n\n『[Vivid BAD SQUAD]「6th ANNIVERSARY 感謝祭」コレクションBOX』からはコレクションアイテムとして、「Vivid BAD SQUAD」メンバーの「6th ANNIVERSARY 感謝祭」をモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・本コレクションBOXで登場した期間限定コレクションは今後再登場する可能性があります。再登場予定については現在未定です。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "temporary",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 280,
+        "customProfileGachaId": 94,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 281,
+        "customProfileGachaId": 94,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 282,
+        "customProfileGachaId": 94,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2870,
+        "customProfileGachaId": 94,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1165,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2871,
+        "customProfileGachaId": 94,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1210,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2872,
+        "customProfileGachaId": 94,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1211,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2873,
+        "customProfileGachaId": 94,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1212,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2874,
+        "customProfileGachaId": 94,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1213,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2875,
+        "customProfileGachaId": 94,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1214,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2876,
+        "customProfileGachaId": 94,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1215,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2877,
+        "customProfileGachaId": 94,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1216,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2878,
+        "customProfileGachaId": 94,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1217,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2879,
+        "customProfileGachaId": 94,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1218,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2880,
+        "customProfileGachaId": 94,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1219,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2881,
+        "customProfileGachaId": 94,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1220,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2882,
+        "customProfileGachaId": 94,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1221,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "name": "[ワンダーランズ×ショウタイム]「6th ANNIVERSARY 感謝祭」コレクションBOX",
+    "startAt": 1790996400000,
+    "endAt": 1791687599000,
+    "assetbundleName": "collection_gacha_6th_live_anv_05",
+    "description": "『[ワンダーランズ×ショウタイム]「6th ANNIVERSARY 感謝祭」コレクションBOX』が登場！\n\n『[ワンダーランズ×ショウタイム]「6th ANNIVERSARY 感謝祭」コレクションBOX』からはコレクションアイテムとして、「ワンダーランズ×ショウタイム」メンバーの「6th ANNIVERSARY 感謝祭」をモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・本コレクションBOXで登場した期間限定コレクションは今後再登場する可能性があります。再登場予定については現在未定です。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "temporary",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 283,
+        "customProfileGachaId": 95,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 284,
+        "customProfileGachaId": 95,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 285,
+        "customProfileGachaId": 95,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2883,
+        "customProfileGachaId": 95,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1166,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2884,
+        "customProfileGachaId": 95,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1222,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2885,
+        "customProfileGachaId": 95,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1223,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2886,
+        "customProfileGachaId": 95,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1224,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2887,
+        "customProfileGachaId": 95,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1225,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2888,
+        "customProfileGachaId": 95,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1226,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2889,
+        "customProfileGachaId": 95,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1227,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2890,
+        "customProfileGachaId": 95,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1228,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2891,
+        "customProfileGachaId": 95,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1229,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2892,
+        "customProfileGachaId": 95,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1230,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2893,
+        "customProfileGachaId": 95,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1231,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2894,
+        "customProfileGachaId": 95,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1232,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2895,
+        "customProfileGachaId": 95,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1233,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "name": "[25時、ナイトコードで。]「6th ANNIVERSARY 感謝祭」コレクションBOX",
+    "startAt": 1790996400000,
+    "endAt": 1791687599000,
+    "assetbundleName": "collection_gacha_6th_live_anv_06",
+    "description": "『[25時、ナイトコードで。]「6th ANNIVERSARY 感謝祭」コレクションBOX』が登場！\n\n『[25時、ナイトコードで。]「6th ANNIVERSARY 感謝祭」コレクションBOX』からはコレクションアイテムとして、「25時、ナイトコードで。」メンバーの「6th ANNIVERSARY 感謝祭」をモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・本コレクションBOXで登場した期間限定コレクションは今後再登場する可能性があります。再登場予定については現在未定です。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "temporary",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 286,
+        "customProfileGachaId": 96,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 287,
+        "customProfileGachaId": 96,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 288,
+        "customProfileGachaId": 96,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2896,
+        "customProfileGachaId": 96,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1167,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2897,
+        "customProfileGachaId": 96,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1234,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2898,
+        "customProfileGachaId": 96,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1235,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2899,
+        "customProfileGachaId": 96,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1236,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2900,
+        "customProfileGachaId": 96,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1237,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2901,
+        "customProfileGachaId": 96,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1238,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2902,
+        "customProfileGachaId": 96,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1239,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2903,
+        "customProfileGachaId": 96,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1240,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2904,
+        "customProfileGachaId": 96,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1241,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2905,
+        "customProfileGachaId": 96,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1242,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2906,
+        "customProfileGachaId": 96,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1243,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2907,
+        "customProfileGachaId": 96,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1244,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2908,
+        "customProfileGachaId": 96,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1245,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "name": "「GO Hoppin' Parade」コレクションBOX",
+    "startAt": 1792130400000,
+    "endAt": 1793080799000,
+    "assetbundleName": "collection_gacha_gohoppinparade",
+    "description": "『「GO Hoppin' Parade」コレクションBOX』が登場！\n\n『「GO Hoppin' Parade」コレクションBOX』からは、限定のコレクションアイテムとして、キャラクターの缶バッジやアクリルスタンド、ライブグッズをモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "temporary",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 289,
+        "customProfileGachaId": 97,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 290,
+        "customProfileGachaId": 97,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 291,
+        "customProfileGachaId": 97,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2909,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1249,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2910,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1250,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2911,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1251,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2912,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1252,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2913,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1253,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2914,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1254,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2915,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1255,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2916,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1256,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2917,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1257,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2918,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1258,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2919,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1259,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2920,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1260,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2921,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1261,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2922,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1262,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2923,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1263,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2924,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1264,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2925,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1265,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2926,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1266,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2927,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1267,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2928,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1268,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2929,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1269,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2930,
+        "customProfileGachaId": 97,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1270,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "name": "[復刻][ALL]「わん！もあ！HAPPY TIME」コレクションBOX",
+    "startAt": 1793458800000,
+    "assetbundleName": "resale_collection_gacha_wonmorehappytime_live_01",
+    "description": "『[復刻][ALL]「わん！もあ！HAPPY TIME」コレクションBOX』が再登場！\n\n『[復刻][ALL]「わん！もあ！HAPPY TIME」コレクションBOX』からはコレクションアイテムとして、「MORE MORE JUMP！」と「[ステージのセカイ]のバーチャル・シンガー」のキャラクターおよび「ワンダーランズ×ショウタイム」と「[ワンダーランドのセカイ]のバーチャル・シンガー」のキャラクター缶バッジやアクリルスタンド、ライブグッズをモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "permanent",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 292,
+        "customProfileGachaId": 98,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 293,
+        "customProfileGachaId": 98,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 294,
+        "customProfileGachaId": 98,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2931,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 956,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2932,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 957,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2933,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 958,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2934,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 959,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2935,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 960,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2936,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 961,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2937,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 962,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2938,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 963,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2939,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 964,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2940,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 965,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2941,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 966,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2942,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 967,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2943,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 968,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2944,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 969,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2945,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 970,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2946,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 971,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2947,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 972,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2948,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 973,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2949,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 974,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2950,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 975,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2951,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 976,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2952,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 977,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2953,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 978,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2954,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 979,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2955,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 980,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2956,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 981,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2957,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 982,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2958,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 983,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2959,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 984,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2960,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 985,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2961,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 986,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2962,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 987,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2963,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 988,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2964,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 989,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2965,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 990,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2966,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 991,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2967,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 992,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2968,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 993,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2969,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 994,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2970,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 995,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2971,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 996,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2972,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 997,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2973,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 998,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2974,
+        "customProfileGachaId": 98,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 999,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "name": "[復刻][MORE MORE JUMP！]「わん！もあ！HAPPY TIME」コレクションBOX",
+    "startAt": 1793458800000,
+    "assetbundleName": "resale_collection_gacha_wonmorehappytime_live_02",
+    "description": "『[復刻][MORE MORE JUMP！]「わん！もあ！HAPPY TIME」コレクションBOX』が再登場！\n\n『[復刻][MORE MORE JUMP！]「わん！もあ！HAPPY TIME」コレクションBOX』からはコレクションアイテムとして、「MORE MORE JUMP！」と「[ステージのセカイ]のバーチャル・シンガー」のキャラクター缶バッジやアクリルスタンド、ライブグッズをモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "permanent",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 295,
+        "customProfileGachaId": 99,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 296,
+        "customProfileGachaId": 99,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 297,
+        "customProfileGachaId": 99,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2975,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 956,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2976,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 957,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2977,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 958,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2978,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 959,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2979,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 960,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2980,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 961,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2981,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 962,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2982,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 963,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2983,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 964,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2984,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 965,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2985,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 966,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2986,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 967,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2987,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 968,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2988,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 969,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2989,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 970,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2990,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 971,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2991,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 972,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2992,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 973,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2993,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 974,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2994,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 975,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2995,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 976,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2996,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 977,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2997,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 978,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 2998,
+        "customProfileGachaId": 99,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 979,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "name": "[復刻][ワンダーランズ×ショウタイム]「わん！もあ！HAPPY TIME」コレクションBOX",
+    "startAt": 1793458800000,
+    "assetbundleName": "resale_collection_gacha_wonmorehappytime_live_03",
+    "description": "『[復刻][ワンダーランズ×ショウタイム]「わん！もあ！HAPPY TIME」コレクションBOX』が再登場！\n\n『[復刻][ワンダーランズ×ショウタイム]「わん！もあ！HAPPY TIME」コレクションBOX』からはコレクションアイテムとして、「ワンダーランズ×ショウタイム」と「[ワンダーランドのセカイ]のバーチャル・シンガー」のキャラクター缶バッジやアクリルスタンド、ライブグッズをモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "permanent",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 298,
+        "customProfileGachaId": 100,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 299,
+        "customProfileGachaId": 100,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 300,
+        "customProfileGachaId": 100,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 2999,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 956,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3000,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 957,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3001,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 958,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3002,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 959,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3003,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 980,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3004,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 981,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3005,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 982,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3006,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 983,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3007,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 984,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3008,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 985,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3009,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 986,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3010,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 987,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3011,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 988,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3012,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 989,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3013,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 990,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3014,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 991,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3015,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 992,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3016,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 993,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3017,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 994,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3018,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 995,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3019,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 996,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3020,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 997,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3021,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 998,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3022,
+        "customProfileGachaId": 100,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 999,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "name": "「AWAKE Real Pulse」コレクションBOX",
+    "startAt": 1795154400000,
+    "endAt": 1796104799000,
+    "assetbundleName": "collection_gacha_awakerealpulse",
+    "description": "『「AWAKE Real Pulse」コレクションBOX』が登場！\n\n『「AWAKE Real Pulse」コレクションBOX』からは、限定のコレクションアイテムとして、キャラクターの缶バッジやアクリルスタンド、ライブグッズをモチーフとしたアイテムが出現します。\n獲得したコレクションアイテムは、「カスタムプロフィール」の素材として使用できるほか、「マイセカイ」でディスプレイとして飾ることができます。\n",
+    "notice": "・クリスタルは無償分から先に消費されます。\n・コレクションBOXで出現するコレクションは重複する場合があります。重複したコレクションについてはカスタムプロフィールやマイセカイで複数使用することができます。\n・コレクションBOXは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のコレクションが100回中1回必ず出現するという仕組みではありません。\n・コレクションBOXの提供割合につきましては、提供割合タブにてご確認ください。\n・提供割合タブで表示している確率は表示上小数点第5位にて四捨五入しているため、すべてを合算しても100％にならない場合があります。\n・コレクションBOX実行後に強制終了、もしくは回線が切断され正常に結果画面が表示されなかった場合でも、コレクションは獲得されております。カスタムプロフィールのコレクションやマイセカイのグッズからご確認ください。\n・開催スケジュールは予告なく変更する場合がございます。",
+    "customProfileGachaCategory": "temporary",
+    "customProfileGachaBehaviors": [
+      {
+        "id": 301,
+        "customProfileGachaId": 101,
+        "seq": 1,
+        "costResourceType": "virtual_coin",
+        "costResourceQuantity": 3000,
+        "spinCount": 10
+      },
+      {
+        "id": 302,
+        "customProfileGachaId": 101,
+        "seq": 2,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 1000,
+        "spinCount": 10
+      },
+      {
+        "id": 303,
+        "customProfileGachaId": 101,
+        "seq": 3,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "spinCount": 1
+      }
+    ],
+    "customProfileGachaDetails": [
+      {
+        "id": 3023,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1274,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3024,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1275,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3025,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1276,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3026,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1277,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3027,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1278,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3028,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1279,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3029,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1280,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3030,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1281,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3031,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1282,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3032,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1283,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3033,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1284,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3034,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1285,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3035,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1286,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3036,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1287,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3037,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1288,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3038,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1289,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3039,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1290,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3040,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1291,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3041,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1292,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      },
+      {
+        "id": 3042,
+        "customProfileGachaId": 101,
+        "customProfileResourceType": "collection",
+        "customProfileResourceId": 1293,
+        "customProfileResourceQuantity": 1,
+        "weight": 1
+      }
+    ]
   }
 ]

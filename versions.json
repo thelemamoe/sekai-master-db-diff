@@ -1,10 +1,10 @@
 {
-  "appHash": "e05c2d77-89ba-e8d5-499e-ae38549c3996",
   "systemProfile": "production",
-  "appVersion": "6.3.5",
+  "appVersion": "7.1.0",
   "multiPlayVersion": "kaito",
-  "assetVersion": "6.3.5.50",
+  "assetVersion": "7.1.0.100",
   "appVersionStatus": "available",
-  "dataVersion": "6.3.5.50",
-  "assetHash": "7bb38b4c-f954-adb8-9f04-7f653967ad6b"
+  "dataVersion": "7.1.0.100",
+  "appHash": "833770f2-7169-40b3-bb69-c0d27f312156",
+  "assetHash": "031ee347-8f39-4d65-91c1-00a91ad08f1d"
 }

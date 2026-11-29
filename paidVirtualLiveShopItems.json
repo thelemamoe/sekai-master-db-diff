@@ -3138,6 +3138,424 @@
     "assetbundleName": "vl_archive_thumbnail_20137"
   },
   {
+    "id": 20138,
+    "seq": 20138,
+    "name": "志歩 2026",
+    "resourceBoxId": 20138,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201381,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1774969200000
+      },
+      {
+        "id": 201382,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1774969200000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20138"
+  },
+  {
+    "id": 20139,
+    "seq": 20139,
+    "name": "まふゆ 2026",
+    "resourceBoxId": 20139,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201391,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1774969200000
+      },
+      {
+        "id": 201392,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1774969200000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20139"
+  },
+  {
+    "id": 20140,
+    "seq": 20140,
+    "name": "ルカ 2026",
+    "resourceBoxId": 20140,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201401,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1774969200000
+      },
+      {
+        "id": 201402,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1774969200000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20140"
+  },
+  {
+    "id": 20141,
+    "seq": 20141,
+    "name": "奏 2026",
+    "resourceBoxId": 20141,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201411,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1777561200000
+      },
+      {
+        "id": 201412,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1777561200000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20141"
+  },
+  {
+    "id": 20142,
+    "seq": 20142,
+    "name": "KAITO 2026",
+    "resourceBoxId": 20142,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201421,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1777561200000
+      },
+      {
+        "id": 201422,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1777561200000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20142"
+  },
+  {
+    "id": 20143,
+    "seq": 20143,
+    "name": "こはね 2026",
+    "resourceBoxId": 20143,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201431,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1780239600000
+      },
+      {
+        "id": 201432,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1780239600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20143"
+  },
+  {
+    "id": 20144,
+    "seq": 20144,
+    "name": "愛莉 2026",
+    "resourceBoxId": 20144,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201441,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1780239600000
+      },
+      {
+        "id": 201442,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1780239600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20144"
+  },
+  {
+    "id": 20145,
+    "seq": 20145,
+    "name": "みのり 2026",
+    "resourceBoxId": 20145,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201451,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1782831600000
+      },
+      {
+        "id": 201452,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1782831600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20145"
+  },
+  {
+    "id": 20146,
+    "seq": 20146,
+    "name": "絵名 2026",
+    "resourceBoxId": 20146,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201461,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1782831600000
+      },
+      {
+        "id": 201462,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1782831600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20146"
+  },
+  {
+    "id": 20147,
+    "seq": 20147,
+    "name": "咲希 2026",
+    "resourceBoxId": 20147,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201471,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1785510000000
+      },
+      {
+        "id": 201472,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1785510000000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20147"
+  },
+  {
+    "id": 20148,
+    "seq": 20148,
+    "name": "司 2026",
+    "resourceBoxId": 20148,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201481,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1785510000000
+      },
+      {
+        "id": 201482,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1785510000000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20148"
+  },
+  {
+    "id": 20149,
+    "seq": 20149,
+    "name": "冬弥 2026",
+    "resourceBoxId": 20149,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201491,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1785510000000
+      },
+      {
+        "id": 201492,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1785510000000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20149"
+  },
+  {
+    "id": 20150,
+    "seq": 20150,
+    "name": "類 2026",
+    "resourceBoxId": 20150,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201501,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1788188400000
+      },
+      {
+        "id": 201502,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1788188400000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20150"
+  },
+  {
+    "id": 20151,
+    "seq": 20151,
+    "name": "寧々 2026",
+    "resourceBoxId": 20151,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201511,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1790780400000
+      },
+      {
+        "id": 201512,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1790780400000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20151"
+  },
+  {
+    "id": 20152,
+    "seq": 20152,
+    "name": "杏 2026",
+    "resourceBoxId": 20152,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201521,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1790780400000
+      },
+      {
+        "id": 201522,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1790780400000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20152"
+  },
+  {
+    "id": 20153,
+    "seq": 20153,
+    "name": "一歌 2026",
+    "resourceBoxId": 20153,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201531,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1793458800000
+      },
+      {
+        "id": 201532,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1793458800000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20153"
+  },
+  {
+    "id": 20154,
+    "seq": 20154,
+    "name": "瑞希 2026",
+    "resourceBoxId": 20154,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201541,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1793458800000
+      },
+      {
+        "id": 201542,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1793458800000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20154"
+  },
+  {
+    "id": 20155,
+    "seq": 20155,
+    "name": "ミク 2026",
+    "resourceBoxId": 20155,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201551,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1793458800000
+      },
+      {
+        "id": 201552,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1793458800000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20155"
+  },
+  {
+    "id": 20156,
+    "seq": 20156,
+    "name": "えむ 2026",
+    "resourceBoxId": 20156,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 201561,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1796050800000
+      },
+      {
+        "id": 201562,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1796050800000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_20156"
+  },
+  {
     "id": 30008,
     "seq": 30008,
     "name": "ハロウィン 2020",
@@ -4238,6 +4656,28 @@
     "assetbundleName": "vl_archive_thumbnail_30057"
   },
   {
+    "id": 30058,
+    "seq": 30058,
+    "name": "5周年記念",
+    "resourceBoxId": 30058,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 300581,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1790780400000
+      },
+      {
+        "id": 300582,
+        "costResourceType": "paid_jewel",
+        "costResourceQuantity": 300,
+        "startAt": 1790780400000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_30058"
+  },
+  {
     "id": 40001,
     "seq": 40001,
     "name": "ウェルカムライブ バーチャル・シンガー",
@@ -4832,5 +5272,421 @@
         "endAt": 1761922799000
       }
     ]
+  },
+  {
+    "id": 60000,
+    "seq": 60000,
+    "name": "6th Anniversary スペシャルソロライブ（一歌）",
+    "resourceBoxId": 60000,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600001,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60000"
+  },
+  {
+    "id": 60001,
+    "seq": 60001,
+    "name": "6th Anniversary スペシャルソロライブ（咲希）",
+    "resourceBoxId": 60001,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600011,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60001"
+  },
+  {
+    "id": 60002,
+    "seq": 60002,
+    "name": "6th Anniversary スペシャルソロライブ（穂波）",
+    "resourceBoxId": 60002,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600021,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60002"
+  },
+  {
+    "id": 60003,
+    "seq": 60003,
+    "name": "6th Anniversary スペシャルソロライブ（志歩）",
+    "resourceBoxId": 60003,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600031,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60003"
+  },
+  {
+    "id": 60004,
+    "seq": 60004,
+    "name": "6th Anniversary スペシャルソロライブ（みのり）",
+    "resourceBoxId": 60004,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600041,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60004"
+  },
+  {
+    "id": 60005,
+    "seq": 60005,
+    "name": "6th Anniversary スペシャルソロライブ（遥）",
+    "resourceBoxId": 60005,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600051,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60005"
+  },
+  {
+    "id": 60006,
+    "seq": 60006,
+    "name": "6th Anniversary スペシャルソロライブ（愛莉）",
+    "resourceBoxId": 60006,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600061,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60006"
+  },
+  {
+    "id": 60007,
+    "seq": 60007,
+    "name": "6th Anniversary スペシャルソロライブ（雫）",
+    "resourceBoxId": 60007,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600071,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60007"
+  },
+  {
+    "id": 60008,
+    "seq": 60008,
+    "name": "6th Anniversary スペシャルソロライブ（こはね）",
+    "resourceBoxId": 60008,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600081,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60008"
+  },
+  {
+    "id": 60009,
+    "seq": 60009,
+    "name": "6th Anniversary スペシャルソロライブ（杏）",
+    "resourceBoxId": 60009,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600091,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60009"
+  },
+  {
+    "id": 60010,
+    "seq": 60010,
+    "name": "6th Anniversary スペシャルソロライブ（彰人）",
+    "resourceBoxId": 60010,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600101,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60010"
+  },
+  {
+    "id": 60011,
+    "seq": 60011,
+    "name": "6th Anniversary スペシャルソロライブ（冬弥）",
+    "resourceBoxId": 60011,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600111,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60011"
+  },
+  {
+    "id": 60012,
+    "seq": 60012,
+    "name": "6th Anniversary スペシャルソロライブ（司）",
+    "resourceBoxId": 60012,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600121,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60012"
+  },
+  {
+    "id": 60013,
+    "seq": 60013,
+    "name": "6th Anniversary スペシャルソロライブ（えむ）",
+    "resourceBoxId": 60013,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600131,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60013"
+  },
+  {
+    "id": 60014,
+    "seq": 60014,
+    "name": "6th Anniversary スペシャルソロライブ（寧々）",
+    "resourceBoxId": 60014,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600141,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60014"
+  },
+  {
+    "id": 60015,
+    "seq": 60015,
+    "name": "6th Anniversary スペシャルソロライブ（類）",
+    "resourceBoxId": 60015,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600151,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60015"
+  },
+  {
+    "id": 60016,
+    "seq": 60016,
+    "name": "6th Anniversary スペシャルソロライブ（奏）",
+    "resourceBoxId": 60016,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600161,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60016"
+  },
+  {
+    "id": 60017,
+    "seq": 60017,
+    "name": "6th Anniversary スペシャルソロライブ（まふゆ）",
+    "resourceBoxId": 60017,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600171,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60017"
+  },
+  {
+    "id": 60018,
+    "seq": 60018,
+    "name": "6th Anniversary スペシャルソロライブ（絵名）",
+    "resourceBoxId": 60018,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600181,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60018"
+  },
+  {
+    "id": 60019,
+    "seq": 60019,
+    "name": "6th Anniversary スペシャルソロライブ（瑞希）",
+    "resourceBoxId": 60019,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600191,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60019"
+  },
+  {
+    "id": 60020,
+    "seq": 60020,
+    "name": "6th Anniversary スペシャルソロライブ（ミク）",
+    "resourceBoxId": 60020,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600201,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60020"
+  },
+  {
+    "id": 60021,
+    "seq": 60021,
+    "name": "6th Anniversary スペシャルソロライブ（リン）",
+    "resourceBoxId": 60021,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600211,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60021"
+  },
+  {
+    "id": 60022,
+    "seq": 60022,
+    "name": "6th Anniversary スペシャルソロライブ（レン）",
+    "resourceBoxId": 60022,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600221,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60022"
+  },
+  {
+    "id": 60023,
+    "seq": 60023,
+    "name": "6th Anniversary スペシャルソロライブ（ルカ）",
+    "resourceBoxId": 60023,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600231,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60023"
+  },
+  {
+    "id": 60024,
+    "seq": 60024,
+    "name": "6th Anniversary スペシャルソロライブ（MEIKO）",
+    "resourceBoxId": 60024,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600241,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60024"
+  },
+  {
+    "id": 60025,
+    "seq": 60025,
+    "name": "6th Anniversary スペシャルソロライブ（KAITO）",
+    "resourceBoxId": 60025,
+    "paidVirtualLiveShopItemPurchaseType": "single",
+    "paidVirtualLiveShopCosts": [
+      {
+        "id": 600251,
+        "costResourceType": "jewel",
+        "costResourceQuantity": 100,
+        "startAt": 1792767600000
+      }
+    ],
+    "assetbundleName": "vl_archive_thumbnail_60025"
   }
 ]

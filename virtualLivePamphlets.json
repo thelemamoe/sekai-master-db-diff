@@ -89,5 +89,26 @@
     "name": "「コネクトライブ わん！もあ！HAPPY TIME」パンフレット",
     "flavorText": "「コネクトライブ MORE MORE JUMP！× ワンダーランズ×ショウタイム わん！もあ！HAPPY TIME」のパンフレットです。",
     "assetbundleName": "pamphlet_wonmorehappytime"
+  },
+  {
+    "id": 14,
+    "virtualLiveId": 467,
+    "name": "「コネクトライブ Parallel Paaaarty!!!!」パンフレット",
+    "flavorText": "「コネクトライブ Parallel Paaaarty!!!!」のパンフレットです。",
+    "assetbundleName": "pamphlet_parallelpaaaarty"
+  },
+  {
+    "id": 15,
+    "virtualLiveId": 518,
+    "name": "「コネクトライブ GO Hoppin' Parade」パンフレット",
+    "flavorText": "「コネクトライブ GO Hoppin' Parade」のパンフレットです。",
+    "assetbundleName": "pamphlet_gohoppinparade"
+  },
+  {
+    "id": 16,
+    "virtualLiveId": 525,
+    "name": "「コネクトライブ AWAKE Real Pulse」パンフレット",
+    "flavorText": "「コネクトライブ AWAKE Real Pulse」のパンフレットです。",
+    "assetbundleName": "pamphlet_awakerealpulse"
   }
 ]

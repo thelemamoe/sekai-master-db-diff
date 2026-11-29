@@ -1,5 +1,13 @@
 [
   {
+    "wordingKey": "BODY_BULK_HARVEST_SETTING_DIALOG",
+    "value": "※所持数の上限を超えた素材も、すべて取得できます。\n※スタミナやツールの残量により一部採取できないことがあります。\n※データ引き継ぎ・キャッシュクリア時は設定がリセットされます。"
+  },
+  {
+    "wordingKey": "BODY_MYSEKAI_BULK_HARVEST_CANNOT_PASS_EXPIRED_DIALOG",
+    "value": "ワールドパスの期限が切れています。 \n一括採取できませんでした。"
+  },
+  {
     "wordingKey": "COLLECTION_BOX_PROVISION_TAB_TITLE",
     "value": "コレクションBOX説明"
   },
@@ -76,6 +84,10 @@
     "value": "パス加入につき{0}%短縮中"
   },
   {
+    "wordingKey": "FORMAT_COUNT_RATIO",
+    "value": "{0}\/{1}"
+  },
+  {
     "wordingKey": "FORMAT_DAY",
     "value": "DAY {0}"
   },
@@ -93,11 +105,15 @@
   },
   {
     "wordingKey": "FORMAT_MSG_CONFIRM_GATE_CHANGE",
-    "value": "{0}を設置します。\nよろしいですか？\n\n<color=#FF5588>※翌日の5:00までメモリアを受け取ることができなくなります。\n※ゲートの再設置が{1}日間できなくなります。\n※誰かに招待状を送っている場合は、キャンセルされます。<\/color>"
+    "value": "{0}を設置します。\nよろしいですか？\n\n<color=#FF5588>※翌日の5:00までメモリアを受け取ることができなくなります。\n※ゲートの再設置が{1}日間できなくなります。\n※招待中のキャラクターが{0}から\n来訪できない場合、招待がキャンセルされます。<\/color>"
   },
   {
     "wordingKey": "FORMAT_MSG_CONFIRM_GATE_CHANGE_TUTORIAL",
     "value": "{0}を設置します。\nよろしいですか？"
+  },
+  {
+    "wordingKey": "FORMAT_MUSIC_SCORE_SAVE_COUNT",
+    "value": "{0}\/{1}"
   },
   {
     "wordingKey": "FORMAT_MYSEKAI_BLUEPRINT_NAME",
@@ -178,6 +194,10 @@
   {
     "wordingKey": "FORMAT_SECRET_SHOP_PURCHASE_CONFIRM",
     "value": "クリスタル<color=#ff5599>{0}個<\/color>を消費して\n{1}を購入します。\nよろしいですか？"
+  },
+  {
+    "wordingKey": "FORMAT_SECRET_SHOP_RESOURCE_PURCHASE_CONFIRM",
+    "value": "クリスタル<color=#FF5588>{0}<\/color>個を消費して\n{1}を購入します。よろしいですか？"
   },
   {
     "wordingKey": "FORMAT_SEND_INVITATION_CHARACTER",
@@ -289,7 +309,7 @@
   },
   {
     "wordingKey": "MSG_ADMISSION_LIMIT_PAID_FOR_AFTER_EVENT",
-    "value": "アフターイベントは「アフターイベントチケット」を\nお持ちの方のみ参加できます。\n公演に参加される場合は、チケットを購入してください。"
+    "value": "アフターイベントは「アフターイベントパス」を\nお持ちの方のみ参加できます。\n公演に参加される場合は、チケットを購入してください。"
   },
   {
     "wordingKey": "MSG_ADMISSION_LIMIT_PAID_FOR_CONNECT_LIVE",
@@ -441,7 +461,11 @@
   },
   {
     "wordingKey": "MSG_AREA_ITEM_EFFECT",
-    "value": "サブユニットが設定されているメンバーには、\nパフォーマンスが高くなるユニットの\nエリアアイテム効果が自動的に適用されます。\n\n複数ユニットのエリアアイテム効果が\n適用されることはありません。"
+    "value": "サブユニットが設定されているメンバーには、\nパフォーマンスが高くなるユニットの\nエリアアイテム効果が自動的に適用されます。\n\n複数ユニットのエリアアイテム効果が\n適用されることはありません。\n\n同ユニットのみでの編成効果と2種類以上のユニットの編成効果についても\nパフォーマンスが高くなるエリアアイテムの効果のみが\n自動的に適用されます。"
+  },
+  {
+    "wordingKey": "MSG_AREA_ITEM_EFFECT_WISH_TREE",
+    "value": "サブユニットが設定されているメンバーを編成している場合、\n同ユニットのみでの編成効果と2種類以上のユニットの編成効果は\nパフォーマンスが高くなるエリアアイテムの効果のみが\n自動的に適用されます。\nチャレンジライブでは2種類以上のユニットの編成効果は適用されません。"
   },
   {
     "wordingKey": "MSG_AREA_RELEASED_WITH_THUMBNAIL",
@@ -464,12 +488,20 @@
     "value": "※ライブボーナスドリンクが優先して使用されます。\n※オートライブ設定を使用すると、MVは軽量モードでのプレイになります。"
   },
   {
+    "wordingKey": "MSG_AUTO_SAVE_MUSIC_SCORE_LIST_NOT_FOUND",
+    "value": "自動保存データがありません。"
+  },
+  {
     "wordingKey": "MSG_B1_TMP_NONE_MEMBER",
     "value": "メンバー不足"
   },
   {
     "wordingKey": "MSG_B1_TMP_NONE_MEMBER_CAUTION",
     "value": "該当キャラクターのメンバーを所持していないため \nライブが出来ません。"
+  },
+  {
+    "wordingKey": "MSG_BACK_WITHOUT_SAVE",
+    "value": "保存しないで戻る"
   },
   {
     "wordingKey": "MSG_BECAUSE_AUTO_LIVE_NO_JUDGEMENT_RESULT",
@@ -592,8 +624,16 @@
     "value": "ハイライト"
   },
   {
+    "wordingKey": "MSG_BPM_CHANGE_NOTES_OUTSIDE_AUDIO_REMOVE_CONFIRM",
+    "value": "BPMの変更により、音源の再生時間外になるデータがあります。\nこれらを削除してBPMを変更しますか？"
+  },
+  {
     "wordingKey": "MSG_BROKEN_TOOL",
     "value": "ツールが壊れました。"
+  },
+  {
+    "wordingKey": "MSG_BULK_HARVEST_OPTION_ANNOTATION",
+    "value": "※一括採取はワールドパス加入時のみ使用可能です。"
   },
   {
     "wordingKey": "MSG_BUNDLE_FIXTURE_BLUE_PRINT_BUY",
@@ -618,6 +658,10 @@
   {
     "wordingKey": "MSG_CAN_ENTRY_OFFLINE_EVENT_DIALOG",
     "value": "{0}の\n申込みを開始しました。\nカラフルパスの「イベント申込み」よりご確認ください。"
+  },
+  {
+    "wordingKey": "MSG_CARD_SKILL_SCORE_UP_LIMIT_NOTICE",
+    "value": "※イベント期間中、発揮可能なスキルUP効果値は{0}%\nまでに制限されます。"
   },
   {
     "wordingKey": "MSG_CHALLENGE_CHARACTER_SELECT_BODY",
@@ -660,8 +704,20 @@
     "value": "{0}個スタンプを集めると、以下の中から選択した報酬を1つ獲得できます。"
   },
   {
+    "wordingKey": "MSG_CHANGE_BPM_AT_TIMING",
+    "value": "指定したタイミングでBPMを変更します。"
+  },
+  {
     "wordingKey": "MSG_CHANGE_DAY",
     "value": "日付が更新されました。\nタイトルに戻ります。"
+  },
+  {
+    "wordingKey": "MSG_CHANGE_RATE_CERTAIN_OR_MORE_BY_POSTS_POSSIBLE",
+    "value": "※変更率が{0}%以上で投稿が可能になります。"
+  },
+  {
+    "wordingKey": "MSG_CHANGE_TIME_SIGNATURE_AT_TIMING",
+    "value": "指定したタイミングで譜面の拍子を変更します。"
   },
   {
     "wordingKey": "MSG_CHAPTER_EPISODE_TITLE",
@@ -684,8 +740,20 @@
     "value": "以下のミッションを達成し、アイテムを受け取りました。"
   },
   {
+    "wordingKey": "MSG_CHARACTER_SELECTING_CAUTION",
+    "value": "※設定後は提供キャラクターを変更することができません。"
+  },
+  {
+    "wordingKey": "MSG_CHARACTER_SELECTING_CONFIRM",
+    "value": "このキャラクターを設定します。\n選んだキャラクターのみがガチャから提供されます。\nよろしいですか？"
+  },
+  {
     "wordingKey": "MSG_CHARACTER_SELECT_DESCRIPTION",
     "value": "キャラクターを選択してください"
+  },
+  {
+    "wordingKey": "MSG_CHARACTER_SELECT_GACHA_DESCRIPTION",
+    "value": "キャラクターを1人選んでください。\n選んだキャラクターのみガチャから提供されます。"
   },
   {
     "wordingKey": "MSG_CHARA_MATERIAL_DROP",
@@ -893,7 +961,7 @@
   },
   {
     "wordingKey": "MSG_CONFIRM_LEAVE_MYSEKAI",
-    "value": "{0}のマイセカイを退出します。\nよろしいですか？"
+    "value": "{0}のマイセカイから離れます。\nよろしいですか？"
   },
   {
     "wordingKey": "MSG_CONFIRM_MYLIST_RESET",
@@ -934,6 +1002,10 @@
   {
     "wordingKey": "MSG_CONFIRM_REMOVE_SUPPORT_MEMBER",
     "value": "サポートユニットに編成されているメンバーが含まれています。\nメンバーをサポートユニットから外し、\nこのユニットでライブを開始します。\nよろしいですか？"
+  },
+  {
+    "wordingKey": "MSG_CONFIRM_SHUFFLE_GATE_CHANGE",
+    "value": "交わるセカイのゲートを設置します。\nよろしいですか？\n\n<color=#FF5588>※翌日の5:00までメモリアを受け取ることができなくなります。\n※ゲートの再設置が1日間できなくなります。\n<\/color>"
   },
   {
     "wordingKey": "MSG_CONFIRM_STREAMING_LIVE_ENTER_WITHOUT_TICKET",
@@ -1080,6 +1152,10 @@
     "value": "{0}に選択したプロフィールカードの\nコピーを作成します。\nよろしいですか？"
   },
   {
+    "wordingKey": "MSG_COPY_COMPLETE_CUSTOM_MUSIC_SCORE_ID",
+    "value": "譜面IDをコピーしました。"
+  },
+  {
     "wordingKey": "MSG_COPY_COMPLETE_ROOM_ID",
     "value": "ルームIDをコピーしました。"
   },
@@ -1112,12 +1188,20 @@
     "value": "持ち物に収納できる数量の上限に達しています"
   },
   {
+    "wordingKey": "MSG_CRAFT_REMAIN_COUNT_ZERO",
+    "value": "製作可能数が0個です"
+  },
+  {
     "wordingKey": "MSG_CRAFT_TERM_LIMIT_DIALOG_BODY",
-    "value": "イベント期間が終了したため、\n製作することができません。"
+    "value": "この家具は製作可能期間が終了したため、製作することができません。"
   },
   {
     "wordingKey": "MSG_CREATE_CUSTOM_ROOM_TITLE",
     "value": "カスタムルーム作成"
+  },
+  {
+    "wordingKey": "MSG_CREATE_FIXTURE_AND_DO_NOT_PARTY",
+    "value": "{0}を<color=#FF5599>{1}個<\/color>制作します。\nよろしいですか？\n<color=#FF3366>※こちらの家具ではパーティーを行うことができません。<\/color>"
   },
   {
     "wordingKey": "MSG_CREATE_PRIVATE_ROOM",
@@ -1164,6 +1248,10 @@
     "value": "表示できる称号がありません"
   },
   {
+    "wordingKey": "MSG_CUSTOM_MUSIC_SCORE_NOT_FOUND",
+    "value": "クリエイト譜面が削除されたため、\nライブを行うことができません。\nもう一度譜面を選択してください。"
+  },
+  {
     "wordingKey": "MSG_CUSTOM_PROFILE_COLLECTION_ALERT",
     "value": "選択したコレクションの所持数が0になると、\n同じセット内で使用できなくなります。\n\n※コレクションのレイヤーを削除すると、\n削除した枚数に応じて所持数が戻ります。\n※使用数はセット内の合計でカウントされます。"
   },
@@ -1182,6 +1270,10 @@
   {
     "wordingKey": "MSG_CUSTOM_PROFILE_TEMPLATE_SELECT",
     "value": "テンプレートを選択してください。"
+  },
+  {
+    "wordingKey": "MSG_CUSTOM_QUANTIZE_DIALOG",
+    "value": "1小節内のグリッドの分割数を設定します。\n4分音符を基準に設定ができます。"
   },
   {
     "wordingKey": "MSG_DATA_DOWNLOADING",
@@ -1294,6 +1386,10 @@
   {
     "wordingKey": "MSG_EDITABLE_MYLIST",
     "value": "好きな楽曲を追加して、\nあなたのマイリストをつくりましょう。"
+  },
+  {
+    "wordingKey": "MSG_EDIT_NOT_SAVED",
+    "value": "編集した譜面が保存されていません。"
   },
   {
     "wordingKey": "MSG_EMPTY_COLLECTION_GACHA_RESALE_BOX",
@@ -1490,6 +1586,14 @@
   {
     "wordingKey": "MSG_EX_MISSION_LOOPS_INFORMATION",
     "value": "EXミッション {0}回目"
+  },
+  {
+    "wordingKey": "MSG_FAVORITE_CHARACTER_GACHA_CAUTION",
+    "value": "<color=#ff3366>※選択されたキャラクターのメンバーのみが登場します。 \n各メンバーの排出確率はキャラクター選択後に決まります。<\/color>"
+  },
+  {
+    "wordingKey": "MSG_FAVORITE_CHARACTER_SELECT_CANCEL",
+    "value": "キャラクターが未決定です。\n提供されるキャラクターを設定するまで\n{0}\nを引くことができません。\nキャラクターをあとで設定しますか？"
   },
   {
     "wordingKey": "MSG_FAVORITE_COMMENT_INFORMATION",
@@ -1829,7 +1933,7 @@
   },
   {
     "wordingKey": "MSG_INHERIT_INVALID_TOKEN",
-    "value": "現在、引き継ぎID・パスワードが設定されていません。\n\nお客さまのゲームデータ保護のため、\nアプリ内メニュー「データ引き継ぎ」より\n設定を行っていただくことをおすすめします。"
+    "value": "お客さまのゲームデータ保護のため、\nアプリ内メニュー「データ引き継ぎ」より\n各種連携を行っていただくことをおすすめします。"
   },
   {
     "wordingKey": "MSG_INHERIT_IPASS_OVERWRITE_CONFIRM",
@@ -1853,7 +1957,7 @@
   },
   {
     "wordingKey": "MSG_INHERIT_SETTING_IPASS_WARNING",
-    "value": "引き継ぎIDとパスワードは、\nこの画面を閉じた後に再表示することはできません。"
+    "value": "引き継ぎIDとパスワードは、\nこの画面を閉じた後に再表示することはできません。\n※発行後、24時間経過で無効になります。"
   },
   {
     "wordingKey": "MSG_INHERIT_SETTING_PASSWORD1",
@@ -1862,6 +1966,10 @@
   {
     "wordingKey": "MSG_INHERIT_SETTING_PASSWORD2",
     "value": "※パスワード設定後、引き継ぎIDが発行されます。"
+  },
+  {
+    "wordingKey": "MSG_INPUT_CUSTOM_MUSIC_SCORE_ID_NOT_FOUND",
+    "value": "入力されたIDの譜面は見つかりません。"
   },
   {
     "wordingKey": "MSG_INPUT_FIELD_ERROR_EMPTY",
@@ -2184,8 +2292,64 @@
     "value": "ライブ会場へ移動しています。"
   },
   {
+    "wordingKey": "MSG_MOVE_TO_OTHER_MYSEKAI",
+    "value": "別のマイセカイに移動します。"
+  },
+  {
     "wordingKey": "MSG_MOVIE_SKIP_BODY",
     "value": "ムービーをスキップしますか？"
+  },
+  {
+    "wordingKey": "MSG_MSM_BACK_TOP_CUSTOM_MUSIC_SCORE_DELETED",
+    "value": "譜面が削除されたため、トップに戻ります。"
+  },
+  {
+    "wordingKey": "MSG_MSM_BACK_TOP_CUSTOM_MUSIC_SCORE_USER_NOT_FOUND",
+    "value": "作成者が見つかりませんでした。"
+  },
+  {
+    "wordingKey": "MSG_MSM_CUSTOM_MUSIC_SCORE_DERIVATION_WORK_NOT_UPDATED",
+    "value": "ベースにした譜面から変更が少ないため投稿することができません。"
+  },
+  {
+    "wordingKey": "MSG_MSM_CUSTOM_MUSIC_SCORE_INVALID_JSON_SIZE",
+    "value": "配置されたノーツがファイル容量の既定値を超えています。\nノーツを削除してください。"
+  },
+  {
+    "wordingKey": "MSG_MSM_CUSTOM_MUSIC_SCORE_NOT_FOUND_FOR_BASE_MUSIC_SCORE",
+    "value": "クリエイト譜面が削除されたため、\n親譜面を閲覧することができません。"
+  },
+  {
+    "wordingKey": "MSG_MSM_CUSTOM_MUSIC_SCORE_NOT_FOUND_FOR_BOOKMARK",
+    "value": "クリエイト譜面が削除されたため、\n譜面マイリストへの登録を行うことができません。"
+  },
+  {
+    "wordingKey": "MSG_MSM_CUSTOM_MUSIC_SCORE_NOT_FOUND_FOR_BOOKMARK_REMOVE",
+    "value": "クリエイト譜面が削除されたため、\n譜面マイリストから削除することができません。"
+  },
+  {
+    "wordingKey": "MSG_MSM_INVALID_PLACEMENT_COMBO_COUNT_OVERFLOW",
+    "value": "配置可能最大コンボ数を超えています({1}\/{0})"
+  },
+  {
+    "wordingKey": "MSG_MSM_INVALID_PLACEMENT_COMBO_COUNT_UNDERFLOW",
+    "value": "最低コンボ数に足りていません({1}\/{0})"
+  },
+  {
+    "wordingKey": "MSG_MSM_INVALID_PLACEMENT_TAP_NOTES_UNDERFLOW",
+    "value": "通常、フリック、ロングノーツの合計数が足りていません({1}\/{0})"
+  },
+  {
+    "wordingKey": "MSG_MSM_INVALID_PUBLISH_FOR_BASE_MUSIC_SCORE_BAN",
+    "value": "ベースにした譜面に利用制限がかかっているため、投稿することができません。"
+  },
+  {
+    "wordingKey": "MSG_MSM_INVALID_SAVE_DRAFT_FOR_BASE_MUSIC_SCORE_BAN",
+    "value": "ベースにした譜面に利用制限がかかっているため、保存することができません。"
+  },
+  {
+    "wordingKey": "MSG_MSM_OFFICIAL_MUSIC_SCORE_NOT_UPDATED",
+    "value": "ベースにした譜面から変更が少ないため投稿することができません。"
   },
   {
     "wordingKey": "MSG_MULTIPLAY_AUTH_FAILED_WITH_ERROR_CODE",
@@ -2324,6 +2488,110 @@
     "value": "楽曲のボーカルver.データ数の上限を以下で設定します。\nよろしいですか？"
   },
   {
+    "wordingKey": "MSG_MUSIC_SCORE_CREATE_MUSIC_SELECT_CONFIRM",
+    "value": "この楽曲で新しく譜面を作成します。\nよろしいですか？"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_DELETE_COMPLETED",
+    "value": "譜面を削除しました。"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_DELETE_CONFIRM",
+    "value": "この譜面を削除します。\nよろしいですか？"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_LIST_NOT_FOUND",
+    "value": "該当する譜面がありません。"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_ADD_TAG",
+    "value": "タグを追加する"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_ADD_TAG_INITIAL",
+    "value": "タグを1個以上設定してください"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_DERIVATIVE_ALLOWED_CONFIRM",
+    "value": "二次利用をOKにすると、他のユーザーが\nこの譜面を親に作成することができるようになります。\nよろしいですか？"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_EDIT_AFTER_FULL_COMBO",
+    "value": "現在の譜面でフルコンボを達成しています。\n譜面を編集すると、再度フルコンボを達成する必要があります。\n譜面を編集してもよろしいですか？"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_FULL_COMBO_CHECK",
+    "value": "投稿するには現在の譜面でフルコンボを達成する必要があります。\nテストプレイを開始しますか？"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_FULL_COMBO_FAILED",
+    "value": "<color=#FF3366>フルコンボでクリアしないと投稿できません。<\/color>\nリトライしますか？"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_FULL_COMBO_SUCCESS",
+    "value": "フルコンボを達成しました。\n投稿情報を設定しますか？"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_INVALID_PLACEMENT",
+    "value": "不正なノーツ配置か拍子設定があるため投稿・テストプレイができません。\n該当箇所を修正してください。"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_LOAD_COMPLETED",
+    "value": "譜面を読み込みました。"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_LOAD_UNSAVED_CONFIRM",
+    "value": "編集された譜面が保存されていません。\n保存しますか？"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_NO_NOTES_FOR_TEST_PLAY",
+    "value": "再生開始位置以降にノーツが配置されていないため、\nテストプレイを開始できません。"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_POST_BLOCKED_SAME_AS_OFFICIAL",
+    "value": "公式譜面と同一のため投稿できません。\n譜面を編集してから投稿してください。"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_SAVE_DRAFT_ONLY_PUBLISHED_LIMIT_CONFIRM",
+    "value": "投稿譜面がいっぱいのため新しくつくる譜面は一時保存のみ可能です。\nよろしいですか？"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_SAVE_DRAFT_PUBLISHED_LIMIT_CONFIRM",
+    "value": "投稿譜面がいっぱいのため投稿できません。\n一時保存しますか？"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_SEARCH_DESCRIPTION",
+    "value": "他のプレイヤーがつくった譜面を探してあそぶ"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_MAKER_TEST_PLAY_FINISH",
+    "value": "テストプレイを終了しますか？"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_OF_CREATE_SCORE",
+    "value": "のクリエイト譜面"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_REVIEW_DONE",
+    "value": "いいね済みです"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_SAVE_DRAFT_CREATE_CONFIRM",
+    "value": "現在の譜面を一時保存します。\n譜面データの保存名、メモを入力してください。"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_SAVE_DRAFT_EDIT_CONFIRM",
+    "value": "譜面データの保存名、メモを入力してください。"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_SAVE_DRAFT_UPDATE_CONFIRM",
+    "value": "この譜面データに現在の譜面を上書き保存します。\nよろしいですか？\n\n※譜面データの保存名、メモの変更が可能です。"
+  },
+  {
+    "wordingKey": "MSG_MUSIC_SCORE_SELECT_DIFFICULTY_TO_NEW_CREATE_BY_OFFICIAL_SCORE",
+    "value": "親にする公式譜面の難易度を選択してください。"
+  },
+  {
     "wordingKey": "MSG_MUSIC_SHOP_PURCHASE",
     "value": "{0}を{1}個消費して楽曲と交換しますか？"
   },
@@ -2400,6 +2668,38 @@
     "value": "お祝いパーティー開催に必要なエリアに他の家具が設置されているか、\nレイアウト範囲外にあるため、このレイアウトだと招待できません。\n保存してよろしいですか？"
   },
   {
+    "wordingKey": "MSG_MYSEKAI_BULK_HARVEST_CANNOT_NO_TARGET",
+    "value": "採取できる素材が\nありません"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_BULK_HARVEST_CANNOT_PASS_EXPIRED",
+    "value": "ワールドパスの\n期限が切れています"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_BULK_HARVEST_CANNOT_POSSESSION_LIMIT",
+    "value": "所持数が上限に達しています"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_BULK_HARVEST_CANNOT_STAMINA_SHORTAGE",
+    "value": "スタミナが\n不足しています"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_BULK_HARVEST_CANNOT_TOOL_SHORTAGE",
+    "value": "一括採取に必要な\nツールが足りません"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_BULK_HARVEST_RECEIVED_REWARD",
+    "value": "以下の素材とアイテムを受け取りました。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_BULK_HARVEST_RESULT_STAMINA_SHORTAGE",
+    "value": "※スタミナ不足のため、すべての素材を採取できませんでした。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_BULK_HARVEST_RESULT_TOOL_SHORTAGE",
+    "value": "※ツール不足のため、すべての素材を採取できませんでした。"
+  },
+  {
     "wordingKey": "MSG_MYSEKAI_CATEGORY_REPORT_PART_TYPE",
     "value": "通報する箇所を詳しく教えてください。"
   },
@@ -2462,6 +2762,18 @@
   {
     "wordingKey": "MSG_MYSEKAI_GATE_DETAIL_ATTENTION",
     "value": "※サブユニットが同じバーチャル・シンガーにもボーナスが発生します。\n※オリジナルのバーチャル・シンガーは、すべてのゲートの中で最も高いボーナスが発生するひとつから恩恵を受けられます。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_GATE_INVITATION_COOLDOWN",
+    "value": "次の招待まであと{0}"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_GATE_INVITATION_SELECT_CHARACTER",
+    "value": "マイセカイに招待するキャラクターを選択してください"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_GATE_INVITATION_SHUFFLE_VS_DISABLED",
+    "value": "※交わるセカイのゲート設置中はすべてのキャラクターに招待状を送ることができます。"
   },
   {
     "wordingKey": "MSG_MYSEKAI_GATE_IN_INVITATION",
@@ -2553,7 +2865,7 @@
   },
   {
     "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_LEAVE_CONFIRM",
-    "value": "{0}を退出します。\n よろしいですか？"
+    "value": "{0}から離れます。\n よろしいですか？"
   },
   {
     "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_LOADING_PAGE",
@@ -2602,6 +2914,10 @@
   {
     "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_REVIEW_OUT_OF_TERM",
     "value": "コンテストが更新されたため、いいねができません。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_REVIEW_RANK_RESTRICTION",
+    "value": "プレイヤーランク{0}に到達"
   },
   {
     "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_SELECT_SUBMISSION_SITE",
@@ -2716,6 +3032,10 @@
     "value": "今週の購入可能回数の上限に達しているため、購入できません。"
   },
   {
+    "wordingKey": "MSG_MYSEKAI_SHUFFLE_GATE_DETAIL_ATTENTION",
+    "value": "※交わるセカイのゲートはゲートレベル、パフォーマンスボーナスはありません。\n※遊びに来る人数の確率は「ユニット」のゲートの最大レベルのものと同じになります。\n※交わるセカイのゲート設置中は、すべてのキャラクターが来訪の抽選対象となります。"
+  },
+  {
     "wordingKey": "MSG_MYSEKAI_SITE_EDIT_SAVE",
     "value": "保存しました"
   },
@@ -2828,6 +3148,10 @@
     "value": "設定されているしおりがありません。"
   },
   {
+    "wordingKey": "MSG_NONE_CREATE_SCORE",
+    "value": "クリエイト譜面がありません。"
+  },
+  {
     "wordingKey": "MSG_NONE_DOWNLOAD",
     "value": "ダウンロードなし"
   },
@@ -2850,6 +3174,10 @@
   {
     "wordingKey": "MSG_NONE_MYSEKAI_FRIEND_LIST",
     "value": "遊びに行けるフレンドがいません。"
+  },
+  {
+    "wordingKey": "MSG_NONE_OFFICIAL_SCORE",
+    "value": "公式譜面がありません。"
   },
   {
     "wordingKey": "MSG_NONE_PAID_LIVE_REWARD",
@@ -3060,6 +3388,10 @@
     "value": "招待がありません。"
   },
   {
+    "wordingKey": "MSG_NO_RESULT_WORD_FILTER",
+    "value": "キーワード候補が見つかりませんでした。"
+  },
+  {
     "wordingKey": "MSG_NO_SETTING_CHARACTER",
     "value": "メンバーが編成されていません。"
   },
@@ -3244,6 +3576,26 @@
     "value": "スタートランクの決定まで\n残り<color=#FF5599>{0}<\/color>マッチ"
   },
   {
+    "wordingKey": "MSG_PLAYER_FRAME_COLOR_CONFIRM",
+    "value": "このフレームカラーでよろしいですか？"
+  },
+  {
+    "wordingKey": "MSG_PLAYER_FRAME_COLOR_FINAL_CONFIRM",
+    "value": "<color=#FF3366>決定後、フレームカラーは変更できません。<\/color>\n本当によろしいですか？"
+  },
+  {
+    "wordingKey": "MSG_PLAYER_FRAME_COLOR_SELECT_CANCEL",
+    "value": "フレームカラーが未決定です。\nフレームカラーをあとで設定しますか？\n\n<color=#FF3366>※設定途中のカラーは保存されません。<\/color>"
+  },
+  {
+    "wordingKey": "MSG_PLAYER_FRAME_COLOR_SETTING_BODY",
+    "value": "このフレームはパーツごとに好きなカラーを設定できます。\nフレームカラーを設定しますか？\n\n<color=#FF3366>※フレームカラーは一度決定すると変更できません。<\/color>"
+  },
+  {
+    "wordingKey": "MSG_PLAYER_FRAME_COLOR_UNSET_PREVIEW_BODY",
+    "value": "フレームカラーが未設定です。\n設定後に確認できます。"
+  },
+  {
     "wordingKey": "MSG_PLAYER_FRAME_NONE",
     "value": "フレームがありません。"
   },
@@ -3266,6 +3618,10 @@
   {
     "wordingKey": "MSG_PLEASE_SELECT_REWARD",
     "value": "受け取る報酬を1つ選んでください。"
+  },
+  {
+    "wordingKey": "MSG_POSSESSION_LIMIT",
+    "value": "所持上限数に達しています。"
   },
   {
     "wordingKey": "MSG_POSSESSION_OVER_LIMIT",
@@ -3321,6 +3677,30 @@
   },
   {
     "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_13",
+    "value": "ガチャを1回引くごとに、各種アイテムがプライズとして獲得できます。\n\n※プライズの抽選は、ガチャの結果画面にて実行されます。\n※プライズは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のアイテムが100回中1回必ず出現するという仕組みではありません。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_14",
+    "value": "ガチャを1回引くごとに、各種アイテムがプライズとして獲得できます。\n\n※プライズの抽選は、ガチャの結果画面にて実行されます。\n※プライズは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のアイテムが100回中1回必ず出現するという仕組みではありません。\n※プライズで獲得できる「[6周年記念]ブルームフェスティバルガチャ専用チケット」は、「[6周年記念]ブルームフェスティバルガチャ ドリームピック」でのみ使用できるガチャチケットです。また、開催期限を過ぎた場合、「[6周年記念]ブルームフェスティバルガチャ専用チケット」はご利用いただけなくなりますのでご注意ください。\n※プライズで獲得できる「[6周年記念]無料ガチャチケット」は、「[6周年記念]無料ガチャ」でのみ使用できるガチャチケットです。また、開催期限を過ぎた場合、「[6周年記念]無料ガチャチケット」はご利用いただけなくなりますのでご注意ください。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_15",
+    "value": "ガチャを1回引くごとに、各種アイテムがプライズとして獲得できます。\n\n※プライズの抽選は、ガチャの結果画面にて実行されます。\n※プライズは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のアイテムが100回中1回必ず出現するという仕組みではありません。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_16",
+    "value": "ガチャを1回引くごとに、各種アイテムがプライズとして獲得できます。\n\n※プライズの抽選は、ガチャの結果画面にて実行されます。\n※プライズは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のアイテムが100回中1回必ず出現するという仕組みではありません。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_17",
+    "value": "ガチャを1回引くごとに、各種アイテムがプライズとして獲得できます。\n\n※プライズの抽選は、ガチャの結果画面にて実行されます。\n※プライズは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のアイテムが100回中1回必ず出現するという仕組みではありません。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_18",
+    "value": "ガチャを1回引くごとに、各種アイテムがプライズとして獲得できます。\n\n※プライズの抽選は、ガチャの結果画面にて実行されます。\n※プライズは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のアイテムが100回中1回必ず出現するという仕組みではありません。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_19",
     "value": "ガチャを1回引くごとに、各種アイテムがプライズとして獲得できます。\n\n※プライズの抽選は、ガチャの結果画面にて実行されます。\n※プライズは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のアイテムが100回中1回必ず出現するという仕組みではありません。"
   },
   {
@@ -3484,6 +3864,34 @@
     "value": "ランクマッチ機能の解放は3月30日 18:00予定です。\n今しばらくお待ち下さい。"
   },
   {
+    "wordingKey": "MSG_RATE_CHOICE_GACHA_RATE_NOTICE",
+    "value": "・★4メンバーの確率はピックアップリストに全て選択した際の確率を表記しております。そのため、合計が100%にならない場合がございます。\n・ピックアップリストに選択されると「★★★★メンバー」の一覧から「★★★★ピックアップメンバー」の一覧に移動します。"
+  },
+  {
+    "wordingKey": "MSG_RATE_CHOICE_GACHA_REGISTER_CAUTION",
+    "value": "※設定後はリストのメンバーを変更することができません。"
+  },
+  {
+    "wordingKey": "MSG_RATE_CHOICE_GACHA_REGISTER_CONFIRM",
+    "value": "メンバーを設定します。よろしいですか？"
+  },
+  {
+    "wordingKey": "MSG_RATE_CHOICE_GACHA_SELECTED_RATE_NOTICE",
+    "value": "ピックアップリストで選択されたメンバーが、ピックアップ確率で登場します。"
+  },
+  {
+    "wordingKey": "MSG_RATE_CHOICE_GACHA_SELECTION_CARD_NUMBER",
+    "value": "好きなメンバーを下から{0}人選んでください"
+  },
+  {
+    "wordingKey": "MSG_RATE_CHOICE_GACHA_SELECT_MEMBER_BALLOON",
+    "value": "まずはメンバーを選ぼう！"
+  },
+  {
+    "wordingKey": "MSG_RATE_CHOICE_GACHA_UNDECIDED_CONFIRM",
+    "value": "メンバーが未決定です。\nリストに全員設定するまで、\n{0}\nを引くことができません。\nピックアップリストをあとで設定しますか？"
+  },
+  {
     "wordingKey": "MSG_RATING",
     "value": "『プロジェクトセカイ』を\n遊んでいただきありがとうございます！\n\n皆様にさらに楽しんでいただけるように、\n今後もアップデートを行ってまいりますのでご期待ください。\n\nここまでゲームはお楽しみいただけましたか？"
   },
@@ -3628,6 +4036,14 @@
     "value": "ツールを持っていません。\n作業台で製作してください。"
   },
   {
+    "wordingKey": "MSG_REPEAT_BETWEEN_MEASURES",
+    "value": "小節の間をリピート。"
+  },
+  {
+    "wordingKey": "MSG_REPEAT_FROM_START_AFTER_END",
+    "value": "曲が最後まできたら、最初からリピートさせる。"
+  },
+  {
     "wordingKey": "MSG_REPLACE_CUT_IN_NOTE",
     "value": "※変更前後のいずれかのセリフで条件を満たすと解放されます。"
   },
@@ -3673,7 +4089,7 @@
   },
   {
     "wordingKey": "MSG_RETURN_TO_PLAYER_MYSEKAI",
-    "value": "自分のマイセカイに戻ります"
+    "value": "自分のマイセカイに戻ります。"
   },
   {
     "wordingKey": "MSG_REVIEW_GIFT",
@@ -3724,8 +4140,36 @@
     "value": "エリア「ショッピングモール」の \n衣装ショップで製作"
   },
   {
+    "wordingKey": "MSG_SAVE_AND_BACK",
+    "value": "保存して戻る"
+  },
+  {
+    "wordingKey": "MSG_SAVE_AND_BACK_CONFIRM",
+    "value": "保存して戻りますか？"
+  },
+  {
+    "wordingKey": "MSG_SCORE_RESET_CONFIRM",
+    "value": "譜面に配置されたものをすべて削除しますか？\n<color=#FF3366>※この操作は取り消せません。<\/color>"
+  },
+  {
+    "wordingKey": "MSG_SECRET_SHOP_BLUEPRINT_NOTATION",
+    "value": "-設計図1枚でその家具の全てのカラーが製作可能です。\n-ご購入は1商品につき1個までとなります。\n-商品はご購入後すぐのお届けになります。"
+  },
+  {
+    "wordingKey": "MSG_SECRET_SHOP_RESOURCE_EXCHANGE_LIMIT_NOTATION",
+    "value": "-購入回数制限はワールドパス有効期間の30日間で購入できる回数です。\n-購入回数制限はワールドパスを更新すると購入回数制限がリセットされます。\n-購入回数の引き継ぎはありません。\n-商品はご購入後すぐのお届けになります。"
+  },
+  {
+    "wordingKey": "MSG_SECRET_SHOP_RESOURCE_NOTATION",
+    "value": "-商品はご購入後すぐのお届けになります。"
+  },
+  {
     "wordingKey": "MSG_SELECT_ACTION_FROM_BELOW",
     "value": "設定したいアクションを下から選んでください"
+  },
+  {
+    "wordingKey": "MSG_SELECT_CHARACTER_BALLOON",
+    "value": "まずはキャラクターを選ぼう！"
   },
   {
     "wordingKey": "MSG_SELECT_CLEANUP",
@@ -3916,6 +4360,22 @@
     "value": "シーンをスキップしますか？"
   },
   {
+    "wordingKey": "MSG_SOLO_VIRTUAL_LIVE_CAUTION",
+    "value": "・｢6th Anniversary スペシャルソロライブ｣では、通常の｢バーチャルコイン｣、および｢クリスタル｣は消費できません。\n・本ライブのすべての公演が終了後、｢バーチャルエールコイン｣の消費数が報酬獲得可能消費数に達しなかった場合や合計7500を超えた場合は、余剰に消費した分の｢バーチャルエールコイン｣10個毎に｢出演キャラクターの想いのカケラ｣を1個獲得できます。\n・余剰分で獲得できる｢出演キャラクターの想いのカケラ｣は、本ライブの待合エリア公開終了後、ホーム画面へ移動することで付与されます。"
+  },
+  {
+    "wordingKey": "MSG_SOLO_VIRTUAL_LIVE_CHARACTER_SELECT",
+    "value": "ライブを見たいキャラクターを選択してください"
+  },
+  {
+    "wordingKey": "MSG_SOLO_VIRTUAL_LIVE_DETAIL",
+    "value": "｢6th Anniversary スペシャルソロライブ｣は、選択したキャラクターによって出演者が変わるライブです。\nライブ中に消費したバーチャルエールコイン数が一定数に到達すると、出演キャラクターに応じた報酬を獲得できます。\n報酬の詳細は｢報酬｣タブをご確認ください。\n※バーチャル・シンガーは各セカイのバーチャル・シンガーとして登場します。"
+  },
+  {
+    "wordingKey": "MSG_SOLO_VIRTUAL_LIVE_REWARD_CONFIRM",
+    "value": "選択中のキャラクターの報酬獲得状況を確認できます。"
+  },
+  {
     "wordingKey": "MSG_SPECIAL_TRAINING_1_CONFIRM",
     "value": "メンバーLv.が不足しています。"
   },
@@ -4064,6 +4524,10 @@
     "value": "通報"
   },
   {
+    "wordingKey": "MSG_TEST_PLAY_START_DESC",
+    "value": "テストプレイを開始します。"
+  },
+  {
     "wordingKey": "MSG_TICKET_EXCHANGE_EXPIRED",
     "value": "期限が過ぎたため、交換できませんでした。"
   },
@@ -4074,6 +4538,10 @@
   {
     "wordingKey": "MSG_TOTAL_LIVE_POINT",
     "value": "今月の累計ライブP♪"
+  },
+  {
+    "wordingKey": "MSG_TOTAL_POWER_DETAIL_EVENT_LIMIT_CAUTION",
+    "value": "※イベント開催中、発揮可能な総合力は{0}までに制限されます。"
   },
   {
     "wordingKey": "MSG_TOTAL_POWER_SETTING_ERROR",
@@ -4668,6 +5136,10 @@
     "value": "リタイア"
   },
   {
+    "wordingKey": "WORD_ABOUT_ERROR_ELIMINATING",
+    "value": "エラーの解消について"
+  },
+  {
     "wordingKey": "WORD_ACCESSORIES_CHANGE_CONFIRM_MESSAGE_1",
     "value": "選択したアクセサリは設定中のヘアスタイルと\n同時に設定することができません。"
   },
@@ -4826,6 +5298,10 @@
   {
     "wordingKey": "WORD_ALL_CHARACTER",
     "value": "全キャラクター"
+  },
+  {
+    "wordingKey": "WORD_ALL_MEMBER",
+    "value": "全メンバー"
   },
   {
     "wordingKey": "WORD_ALL_PERFECT",
@@ -5024,6 +5500,10 @@
     "value": "オート"
   },
   {
+    "wordingKey": "WORD_AUTO_EXCHANGE_VOCAL_DUPLICATE_CAUTION",
+    "value": "<color=#FF3366>※同一ボーカルの所持は1つまでです。重複獲得はできません。<\/color>"
+  },
+  {
     "wordingKey": "WORD_AUTO_LIVE_COMPLETE",
     "value": "オートライブ完了"
   },
@@ -5038,6 +5518,18 @@
   {
     "wordingKey": "WORD_AUTO_LIVE_PAUSE",
     "value": "オートライブ中断"
+  },
+  {
+    "wordingKey": "WORD_AUTO_PLAY",
+    "value": "オートプレイする"
+  },
+  {
+    "wordingKey": "WORD_AUTO_SAVE_PREFERENCE",
+    "value": "自動保存設定"
+  },
+  {
+    "wordingKey": "WORD_AUTO_SAVE_SETTING",
+    "value": "自動保存設定"
   },
   {
     "wordingKey": "WORD_AVAILABLE_TO_APPLY_EVENT",
@@ -5076,12 +5568,32 @@
     "value": "背景"
   },
   {
+    "wordingKey": "WORD_BACK_TO_EDIT_SCREEN",
+    "value": "編集画面に戻る"
+  },
+  {
+    "wordingKey": "WORD_BACK_TO_TEST_PLAY",
+    "value": "テストプレイに戻る"
+  },
+  {
     "wordingKey": "WORD_BANNER_URL_DIALOG_TITLE",
     "value": "確認"
   },
   {
+    "wordingKey": "WORD_BAR",
+    "value": "拍子"
+  },
+  {
+    "wordingKey": "WORD_BASE_COMBO_NUMBER",
+    "value": "基準コンボ数"
+  },
+  {
     "wordingKey": "WORD_BATTERY_ALERT",
     "value": "バッテリーアラート"
+  },
+  {
+    "wordingKey": "WORD_BD_AND_AN",
+    "value": "BD・AN"
   },
   {
     "wordingKey": "WORD_BED",
@@ -5364,6 +5876,10 @@
     "value": "ボーナス詳細"
   },
   {
+    "wordingKey": "WORD_BPM_BEAT_CHANGE",
+    "value": "BPM・拍子の変更"
+  },
+  {
     "wordingKey": "WORD_BRACKETS",
     "value": "「{0}」"
   },
@@ -5398,6 +5914,10 @@
   {
     "wordingKey": "WORD_BULK_DOWNLOAD",
     "value": "一括ダウンロード"
+  },
+  {
+    "wordingKey": "WORD_BULK_HARVEST_SETTING",
+    "value": "一括採取設定"
   },
   {
     "wordingKey": "WORD_BULK_TIDYING",
@@ -5500,6 +6020,26 @@
     "value": "後編"
   },
   {
+    "wordingKey": "WORD_CARD_FILTER_DIALOG_CARD_TYPE_BLOOM_FESTIVAL",
+    "value": "ブルフェス限定"
+  },
+  {
+    "wordingKey": "WORD_CARD_FILTER_DIALOG_CARD_TYPE_COLORFUL_FESTIVAL",
+    "value": "カラフェス限定"
+  },
+  {
+    "wordingKey": "WORD_CARD_FILTER_DIALOG_CARD_TYPE_NORMAL",
+    "value": "恒常"
+  },
+  {
+    "wordingKey": "WORD_CARD_FILTER_DIALOG_CARD_TYPE_TERM_LIMITED",
+    "value": "期間限定"
+  },
+  {
+    "wordingKey": "WORD_CARD_FILTER_DIALOG_CARD_TYPE_UNIT_EVENT",
+    "value": "ユニイベ限定"
+  },
+  {
     "wordingKey": "WORD_CARD_LIST_FILTER",
     "value": "メンバー絞り込み"
   },
@@ -5514,6 +6054,14 @@
   {
     "wordingKey": "WORD_CARD_RELEASE_CONDITION_FORMAT",
     "value": "「{0} {1}」を入手"
+  },
+  {
+    "wordingKey": "WORD_CARD_SELECT_DIALOG_CARD_EMPTY",
+    "value": "---"
+  },
+  {
+    "wordingKey": "WORD_CARD_SKILL_SCORE_UP_LIMIT_NOTICE",
+    "value": "スキル制限"
   },
   {
     "wordingKey": "WORD_CARD_SORT",
@@ -5600,6 +6148,18 @@
     "value": "ライブ衣装変更完了"
   },
   {
+    "wordingKey": "WORD_CHANGE_2",
+    "value": "チェンジ"
+  },
+  {
+    "wordingKey": "WORD_CHANGE_BPM",
+    "value": "BPMを変更"
+  },
+  {
+    "wordingKey": "WORD_CHANGE_CHARACTER",
+    "value": "キャラクター切り替え"
+  },
+  {
     "wordingKey": "WORD_CHANGE_COLOR",
     "value": "カラー変更"
   },
@@ -5614,6 +6174,14 @@
   {
     "wordingKey": "WORD_CHANGE_NAME",
     "value": "名前編集"
+  },
+  {
+    "wordingKey": "WORD_CHANGE_RATE_FROM_QUOTE_SCORE",
+    "value": "ベースにした譜面からの変更率"
+  },
+  {
+    "wordingKey": "WORD_CHANGE_TIME_SIGNATURE",
+    "value": "拍子を変更"
   },
   {
     "wordingKey": "WORD_CHANGE_VOCAL",
@@ -5920,6 +6488,10 @@
     "value": "所持している素材の総数"
   },
   {
+    "wordingKey": "WORD_CHOICE",
+    "value": "選択肢"
+  },
+  {
     "wordingKey": "WORD_CLASS",
     "value": "クラス{0}"
   },
@@ -6177,7 +6749,7 @@
   },
   {
     "wordingKey": "WORD_CONSUME_NUM",
-    "value": "消費数"
+    "value": "消費"
   },
   {
     "wordingKey": "WORD_CONTAINS_SPOILER_RADIO_BUTTON",
@@ -6292,6 +6864,10 @@
     "value": "コピー"
   },
   {
+    "wordingKey": "WORD_COPY_AND_PASTE",
+    "value": "コピー＆ペースト"
+  },
+  {
     "wordingKey": "WORD_COPY_COMPLETE",
     "value": "コピー完了"
   },
@@ -6340,6 +6916,10 @@
     "value": "{0}回目"
   },
   {
+    "wordingKey": "WORD_COUNT_LEFT",
+    "value": "あと"
+  },
+  {
     "wordingKey": "WORD_CRAFT",
     "value": "製作"
   },
@@ -6372,6 +6952,10 @@
     "value": "製作数"
   },
   {
+    "wordingKey": "WORD_CRAFT_LIMITED_COUNT_NONE",
+    "value": "制限なし"
+  },
+  {
     "wordingKey": "WORD_CRAFT_REACHED_POSSESSION_LIMIT",
     "value": "作成不可"
   },
@@ -6400,12 +6984,20 @@
     "value": "ルーム作成"
   },
   {
+    "wordingKey": "WORD_CREATE_SCORE",
+    "value": "譜面をつくる"
+  },
+  {
     "wordingKey": "WORD_CREATOR",
     "value": "作者"
   },
   {
     "wordingKey": "WORD_CREATOR_NAME",
     "value": "{0}"
+  },
+  {
+    "wordingKey": "WORD_CRITICAL",
+    "value": "クリティカル"
   },
   {
     "wordingKey": "WORD_CRYSTAL_POSSESSION",
@@ -6440,6 +7032,18 @@
     "value": "現在のハイスコア"
   },
   {
+    "wordingKey": "WORD_CURRENT_LEVEL",
+    "value": "{0}"
+  },
+  {
+    "wordingKey": "WORD_CURRENT_LEVEL_OR_MORE",
+    "value": "現在の難易度 {0}以上"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM",
+    "value": "カスタム"
+  },
+  {
     "wordingKey": "WORD_CUSTOM_DISPLAY_TITLE",
     "value": "ディスプレイ"
   },
@@ -6450,6 +7054,50 @@
   {
     "wordingKey": "WORD_CUSTOM_GOODS_DISPLAY",
     "value": "グッズを置くディスプレイを選択してください。"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_MUSIC_CREATED_SCORE",
+    "value": "投稿した譜面"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_MUSIC_SCORE",
+    "value": "譜面メーカー"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_MUSIC_SCORE_BOOKMARK",
+    "value": "登録"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_MUSIC_SCORE_BOOKMARKED",
+    "value": "マイリスト"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_MUSIC_SCORE_BOOKMARK_COUNT_REACHED_LIMIT",
+    "value": "譜面マイリストの登録数が上限に達したため、\nこの譜面を登録できません。"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_MUSIC_SCORE_BOOKMARK_REGISTERED",
+    "value": "登録中"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_MUSIC_SCORE_FULLCOMBO_RATE",
+    "value": "{0:F1}%"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_MUSIC_SCORE_HEADER",
+    "value": "参加者のクリエイト譜面"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_MUSIC_SCORE_HEADER_FREE_LIVE",
+    "value": "クリエイト譜面"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_MUSIC_SCORE_ID",
+    "value": "譜面ID"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_MUSIC_TOTAL_REVIEW",
+    "value": "合計いいね"
   },
   {
     "wordingKey": "WORD_CUSTOM_PHOTO_DISPLAY",
@@ -6490,6 +7138,26 @@
   {
     "wordingKey": "WORD_CUSTOM_ROOM_EN",
     "value": "CUSTOM ROOM"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_ROOM_SCORE_SELECT",
+    "value": "選択中の譜面"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_ROOM_SCORE_SELECTED",
+    "value": "あそんだ譜面"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_RULE_SCORE_SELECT",
+    "value": "譜面選択"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_RULE_SCORE_SELECT_ALL_PLAYER",
+    "value": "全員が選択"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_RULE_SCORE_SELECT_ONLY_OWNER",
+    "value": "オーナーが選択"
   },
   {
     "wordingKey": "WORD_CUTIN_EFFECT",
@@ -6564,6 +7232,10 @@
     "value": "総合力"
   },
   {
+    "wordingKey": "WORD_DECK_TOTAL_POWER_LIMITE",
+    "value": "イベント制限"
+  },
+  {
     "wordingKey": "WORD_DEFAULT",
     "value": "デフォルト"
   },
@@ -6586,6 +7258,10 @@
   {
     "wordingKey": "WORD_DEFAULT_USER_NAME",
     "value": "セカイの住人"
+  },
+  {
+    "wordingKey": "WORD_DEFORMED_FACE",
+    "value": "デフォルメ"
   },
   {
     "wordingKey": "WORD_DELAY_OPTION_TIME_TITLE",
@@ -6628,6 +7304,10 @@
     "value": "異なるタイプ"
   },
   {
+    "wordingKey": "WORD_DIFFERENT_UNIT_BONUS_DESCRIPTION",
+    "value": "異なるユニット"
+  },
+  {
     "wordingKey": "WORD_DIFFICULTY_SELECT",
     "value": "難易度選択"
   },
@@ -6648,12 +7328,24 @@
     "value": "表示難易度"
   },
   {
+    "wordingKey": "WORD_DISPLAY_SETTING",
+    "value": "表示設定"
+  },
+  {
     "wordingKey": "WORD_DISSCONNECTED",
     "value": "切断されました"
   },
   {
     "wordingKey": "WORD_DISSOLUSION",
     "value": "解散"
+  },
+  {
+    "wordingKey": "WORD_DIVIDE",
+    "value": "分割する。"
+  },
+  {
+    "wordingKey": "WORD_DIVIDED_LIMIT_EXCEEDED",
+    "value": "※分割の限度を超えているため、設定できません。"
   },
   {
     "wordingKey": "WORD_DIVIDE_FORMAT",
@@ -6964,6 +7656,10 @@
     "value": "エラー"
   },
   {
+    "wordingKey": "WORD_ESTIMATED_LEVEL",
+    "value": "推定難易度"
+  },
+  {
     "wordingKey": "WORD_EVALUTE",
     "value": "今すぐ評価する"
   },
@@ -7070,6 +7766,10 @@
   {
     "wordingKey": "WORD_EVENT_TOP_CHEERFUL_CARNIVAL_LIVE",
     "value": "チアフル\nライブ"
+  },
+  {
+    "wordingKey": "WORD_EVERY_MINUTES_FORMAT",
+    "value": "{0}分おき"
   },
   {
     "wordingKey": "WORD_EVNET_STORY_INFOMATION",
@@ -7192,6 +7892,10 @@
     "value": "FAQ"
   },
   {
+    "wordingKey": "WORD_FAQ_DESCRIPTION",
+    "value": "FAQでは「譜面メーカーのつかいかた」で記載されていない、より詳しい内容もご覧になることができます。"
+  },
+  {
     "wordingKey": "WORD_FARMAT_MACHING",
     "value": "{0}マッチング"
   },
@@ -7206,6 +7910,10 @@
   {
     "wordingKey": "WORD_FAVORITE",
     "value": "お気に入り"
+  },
+  {
+    "wordingKey": "WORD_FAVORITE_CHARACTER_GACHA_DETAIL_TITLE",
+    "value": "セレクトキャラクター"
   },
   {
     "wordingKey": "WORD_FAVORITE_COMMENT",
@@ -7248,12 +7956,20 @@
     "value": "対象の衣装がありません。"
   },
   {
+    "wordingKey": "WORD_FILTER_BLOOM_FESTIVAL_LIMITED",
+    "value": "ブルフェス限定"
+  },
+  {
     "wordingKey": "WORD_FILTER_CARD_NORMAL",
     "value": "恒常"
   },
   {
     "wordingKey": "WORD_FILTER_CARD_SUPPLY_TYPE",
     "value": "メンバー種類"
+  },
+  {
+    "wordingKey": "WORD_FILTER_COLLABORATION_LIMITED",
+    "value": "コラボ限定"
   },
   {
     "wordingKey": "WORD_FILTER_COLORFUL_FESTIVAL_LIMITED",
@@ -7294,6 +8010,10 @@
   {
     "wordingKey": "WORD_FILTER_TOGGLE_NOT_JOINED_VIRTUAL_LIVE",
     "value": "バーチャルライブ未視聴"
+  },
+  {
+    "wordingKey": "WORD_FILTER_UNIT_EVENT_LIMITED",
+    "value": "ユニイベ限定"
   },
   {
     "wordingKey": "WORD_FINAL_CONFIRM",
@@ -7400,6 +8120,10 @@
     "value": "枠線カラー"
   },
   {
+    "wordingKey": "WORD_FRAME_LINE_OPACITY",
+    "value": "枠線不透明度"
+  },
+  {
     "wordingKey": "WORD_FRAME_LINE_SIZE",
     "value": "枠線サイズ"
   },
@@ -7448,6 +8172,10 @@
     "value": "招待コード"
   },
   {
+    "wordingKey": "WORD_FRIEND_INVITE_CODE_CLOSED",
+    "value": "終了しました"
+  },
+  {
     "wordingKey": "WORD_FRIEND_INVITE_CODE_ENTERED",
     "value": "入力済み"
   },
@@ -7457,7 +8185,7 @@
   },
   {
     "wordingKey": "WORD_FRIEND_INVITE_FIRST_ANNOTATION",
-    "value": "※本キャンペーンで初回限定報酬を受け取った場合、次回以降のキャンペーンで獲得できる「クリアボーナス1人目」報酬は初回時と異なります。"
+    "value": "※本キャンペーンで初回限定報酬を受け取った場合、次回以降のキャンペーンで獲得できる「クリアボーナス1人目」報酬は初回時と異なる場合があります。"
   },
   {
     "wordingKey": "WORD_FRIEND_INVITE_INFORMATION_TITLE",
@@ -7554,6 +8282,14 @@
   {
     "wordingKey": "WORD_FRIENT_INVITE_TITLE",
     "value": "フレンドに招待を送る"
+  },
+  {
+    "wordingKey": "WORD_FROM_MEASURE",
+    "value": "小節から"
+  },
+  {
+    "wordingKey": "WORD_FROM_REPRODUCING_POSITION",
+    "value": "開始位置から"
   },
   {
     "wordingKey": "WORD_FULL",
@@ -7706,6 +8442,10 @@
   {
     "wordingKey": "WORD_GATE_CONTENT_INVITATION",
     "value": "招待状"
+  },
+  {
+    "wordingKey": "WORD_GATE_CONTENT_SHUFFLE",
+    "value": "その他"
   },
   {
     "wordingKey": "WORD_GATE_CONTENT_SKIN",
@@ -7940,6 +8680,10 @@
     "value": "チケット購入"
   },
   {
+    "wordingKey": "WORD_GO_TO_VISIT_TOP",
+    "value": "おでかけ画面へ"
+  },
+  {
     "wordingKey": "WORD_GO_VIRTUAL_LIVE",
     "value": "バーチャルライブへ"
   },
@@ -7950,6 +8694,10 @@
   {
     "wordingKey": "WORD_GRATE_MISFORTUNE",
     "value": "大凶"
+  },
+  {
+    "wordingKey": "WORD_GRID",
+    "value": "グリッド"
   },
   {
     "wordingKey": "WORD_GROUND",
@@ -8020,6 +8768,10 @@
     "value": "壁掛け家具"
   },
   {
+    "wordingKey": "WORD_HARVEST_SELECT",
+    "value": "採取選択"
+  },
+  {
     "wordingKey": "WORD_HARVST_SITE_RELEASE_NEW_SITE",
     "value": "採取エリアの拡大"
   },
@@ -8030,6 +8782,10 @@
   {
     "wordingKey": "WORD_HAS_3D_MV_CUTIN",
     "value": "3DMVアナザーカットあり"
+  },
+  {
+    "wordingKey": "WORD_HAS_BASE_MUSIC_SCORE",
+    "value": "親譜面あり"
   },
   {
     "wordingKey": "WORD_HATED_FOOD",
@@ -8144,6 +8900,10 @@
     "value": "称号＆\nプロフィール"
   },
   {
+    "wordingKey": "WORD_HONOR_BG_GET_HOLDER",
+    "value": "称号イラスト「{0}」"
+  },
+  {
     "wordingKey": "WORD_HONOR_CHANGE_ORDER",
     "value": "称号並び替え"
   },
@@ -8224,6 +8984,10 @@
     "value": "称号名「{0}」"
   },
   {
+    "wordingKey": "WORD_HORIZONTAL_FLIP",
+    "value": "左右反転"
+  },
+  {
     "wordingKey": "WORD_HOURS_LEFT",
     "value": "あと{0}時間"
   },
@@ -8234,6 +8998,14 @@
   {
     "wordingKey": "WORD_HOUSING_COMPETITION_COMING_SOON",
     "value": "アップデート予定"
+  },
+  {
+    "wordingKey": "WORD_HOW_TO_USE",
+    "value": "つかいかた"
+  },
+  {
+    "wordingKey": "WORD_ICON",
+    "value": "アイコン"
   },
   {
     "wordingKey": "WORD_ID",
@@ -8272,12 +9044,20 @@
     "value": "開催期間"
   },
   {
+    "wordingKey": "WORD_INSTALLATION_NOTES",
+    "value": "配置ノーツ数"
+  },
+  {
     "wordingKey": "WORD_INSTRUMENTLE_VERSION",
     "value": "Inst. ver."
   },
   {
     "wordingKey": "WORD_INSTRUMENTLE_VERSION_NAMES",
     "value": "-"
+  },
+  {
+    "wordingKey": "WORD_INTERMEDIATE_NOTE",
+    "value": "中間ノーツ"
   },
   {
     "wordingKey": "WORD_INVENTORY",
@@ -8354,6 +9134,10 @@
   {
     "wordingKey": "WORD_ITEM_DETAIL",
     "value": "アイテム詳細"
+  },
+  {
+    "wordingKey": "WORD_ITEM_ICON",
+    "value": "アイテムアイコン"
   },
   {
     "wordingKey": "WORD_ITEM_NAME",
@@ -8748,8 +9532,16 @@
     "value": "みんなで\nライブ"
   },
   {
+    "wordingKey": "WORD_LIVE_TOP_COMING_SOON",
+    "value": "coming\nsoon..."
+  },
+  {
     "wordingKey": "WORD_LIVE_VOLUME",
     "value": "ライブ音量"
+  },
+  {
+    "wordingKey": "WORD_LOAD_SCORE_DATA",
+    "value": "譜面読み込み"
   },
   {
     "wordingKey": "WORD_LOG",
@@ -8762,6 +9554,10 @@
   {
     "wordingKey": "WORD_LONG",
     "value": "ロング"
+  },
+  {
+    "wordingKey": "WORD_LONG_NOTES",
+    "value": "ロングノーツ"
   },
   {
     "wordingKey": "WORD_LONG_NOTES_ALPHA",
@@ -9020,6 +9816,14 @@
     "value": "サブ"
   },
   {
+    "wordingKey": "WORD_MIN_SIZE",
+    "value": "最小サイズ"
+  },
+  {
+    "wordingKey": "WORD_MIRROR_FLIP",
+    "value": "ミラー反転"
+  },
+  {
     "wordingKey": "WORD_MIRROR_SETTING",
     "value": "ミラー譜面"
   },
@@ -9062,6 +9866,10 @@
   {
     "wordingKey": "WORD_MISSION_START",
     "value": "ミッションスタート"
+  },
+  {
+    "wordingKey": "WORD_MISSION_TITLE_AREA_ITEM_LEVEL_UP_ALL_CHARACTER",
+    "value": "想いの大樹"
   },
   {
     "wordingKey": "WORD_MISSION_TITLE_AREA_ITEM_LEVEL_UP_CHARACTER",
@@ -9168,6 +9976,62 @@
     "value": "ムービースキップ"
   },
   {
+    "wordingKey": "WORD_MSM_BASE_MUSIC_SCORE",
+    "value": "親譜面"
+  },
+  {
+    "wordingKey": "WORD_MSM_DERIVATIVE",
+    "value": "二次利用"
+  },
+  {
+    "wordingKey": "WORD_MSM_DERIVATIVE_ALLOWED",
+    "value": "二次利用OK"
+  },
+  {
+    "wordingKey": "WORD_MSM_DERIVATIVE_ALLOWED_ONLY",
+    "value": "二次利用OK"
+  },
+  {
+    "wordingKey": "WORD_MSM_DERIVATIVE_NOT_ALLOWED",
+    "value": "二次利用不可"
+  },
+  {
+    "wordingKey": "WORD_MSM_INVALID_PLACEMENT_GUIDE_MESH_OVERFLOW",
+    "value": "一定時間内のガイドノーツ描画上限を超えています"
+  },
+  {
+    "wordingKey": "WORD_MSM_INVALID_PLACEMENT_JUDGMENT_NOTE_GAP",
+    "value": "10秒以上判定のあるノーツが配置されていません"
+  },
+  {
+    "wordingKey": "WORD_MSM_INVALID_PLACEMENT_LANE_OVERLAP",
+    "value": "ノーツが重なっています"
+  },
+  {
+    "wordingKey": "WORD_MSM_INVALID_PLACEMENT_LONG_NOTE_MESH_OVERFLOW",
+    "value": "一定時間内のロングノーツ描画上限を超えています"
+  },
+  {
+    "wordingKey": "WORD_MSM_INVALID_PLACEMENT_NOTE_DENSITY_OVERFLOW",
+    "value": "{0}秒間でノーツが{1}個以上配置されています"
+  },
+  {
+    "wordingKey": "WORD_MSM_INVALID_PLACEMENT_TIME_SIGNATURE_OFFSET",
+    "value": "拍子の設定が小節の開始地点に設定されていません"
+  },
+  {
+    "wordingKey": "WORD_MSM_MUSIC_SEARCH_TITLE",
+    "value": "楽曲"
+  },
+  {
+    "wordingKey": "WORD_MSM_PARENT_OF_CHILD_MUSIC_SCORE",
+    "value": "の親譜面"
+  },
+  {
+    "wordingKey": "WORD_MSM_PLAY",
+    "value": "プレイ"
+  },
+  {
     "wordingKey": "WORD_MULTI",
     "value": "マルチ"
   },
@@ -9180,6 +10044,10 @@
     "value": "{0} × {1}"
   },
   {
+    "wordingKey": "WORD_MULTIPLY",
+    "value": "×"
+  },
+  {
     "wordingKey": "WORD_MULTIPLY_FORMAT",
     "value": "×{0}"
   },
@@ -9190,6 +10058,14 @@
   {
     "wordingKey": "WORD_MULTI_TOTAL_SCORE",
     "value": "全体スコア"
+  },
+  {
+    "wordingKey": "WORD_MULTI_UNIT_DECK",
+    "value": "複数ユニット編成"
+  },
+  {
+    "wordingKey": "WORD_MULTI_UNIT_EFFECT",
+    "value": "複数ユニット編成効果"
   },
   {
     "wordingKey": "WORD_MUSIC",
@@ -9212,6 +10088,10 @@
     "value": "その他"
   },
   {
+    "wordingKey": "WORD_MUSIC_CHANGE",
+    "value": "楽曲変更"
+  },
+  {
     "wordingKey": "WORD_MUSIC_DATA",
     "value": "楽曲情報"
   },
@@ -9228,12 +10108,24 @@
     "value": "楽曲詳細"
   },
   {
+    "wordingKey": "WORD_MUSIC_DOWNLOAD",
+    "value": "楽曲ダウンロード"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_DOWNLOADED",
+    "value": "楽曲ダウンロード済み"
+  },
+  {
     "wordingKey": "WORD_MUSIC_INFO",
     "value": "楽曲情報"
   },
   {
     "wordingKey": "WORD_MUSIC_LEVEL",
     "value": "楽曲Lv."
+  },
+  {
+    "wordingKey": "WORD_MUSIC_LEVEL_LABEL_APPEND",
+    "value": "<size={0}>APD<\/size>"
   },
   {
     "wordingKey": "WORD_MUSIC_LEVEL_ORDER",
@@ -9274,6 +10166,154 @@
   {
     "wordingKey": "WORD_MUSIC_SAVE_NUM_FORMAT",
     "value": "{0}曲"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_AUTHOR_LABEL",
+    "value": "{0}さんのクリエイト譜面"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_MAKER",
+    "value": "譜面メーカー"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_MAKER_AUTO_SAVE",
+    "value": "自動保存"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_MAKER_FINISH",
+    "value": "終了する"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_MAKER_LOAD_WITHOUT_SAVE",
+    "value": "保存せずに読み込み"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_MAKER_PLAY_AGAIN",
+    "value": "もう一度プレイ"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_MAKER_PUBLICATION",
+    "value": "投稿"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_MAKER_RESEARCH",
+    "value": "再検索"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_MAKER_RETRY",
+    "value": "もう一度"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_MAKER_RETURN_TO_EDITOR",
+    "value": "編集画面に戻る"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_MAKER_SAVE",
+    "value": "保存"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_MAKER_SAVE_DRAFT",
+    "value": "一時保存"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_MAKER_SET_POST_INFO",
+    "value": "投稿情報を設定"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_MAKER_TO_SAVE_DRAFT",
+    "value": "一時保存へ"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_NEW_CREATE",
+    "value": "はじめからつくる"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_NEW_CREATE_BY_BOOKMARK",
+    "value": "譜面マイリストからつくる"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_NEW_CREATE_BY_MY_SCORE",
+    "value": "自作譜面からつくる"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_NEW_CREATE_BY_OFFICIAL_SCORE",
+    "value": "公式譜面からつくる"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_PREVIEW_NOT_FOUND",
+    "value": "NOT FOUND"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_PRIORITY_CATEGORY_HIGH_DIFFICULTY",
+    "value": "高難易度"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_PRIORITY_CATEGORY_NEW_ARRIVAL",
+    "value": "新着"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_PRIORITY_CATEGORY_POPULAR",
+    "value": "人気"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_PRIORITY_CATEGORY_RANDOM",
+    "value": "ランダム"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_REVIEW",
+    "value": "いいね"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_SAVE_CONFIRMATION",
+    "value": "編集した譜面が保存されていません。\n保存して戻りますか？"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_SAVE_DRAFT_EMPTY",
+    "value": "-"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_SEARCH_CATEGORY_AUTO_SAVE",
+    "value": "自動保存"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_SEARCH_CATEGORY_MUSIC",
+    "value": "楽曲"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_SEARCH_CATEGORY_NEW_ARRIVAL",
+    "value": "新着"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_SEARCH_CATEGORY_PUBLISHED",
+    "value": "投稿済み"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_SEARCH_CATEGORY_RANKING",
+    "value": "ランキング"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_SEARCH_CATEGORY_RECOMMEND",
+    "value": "おすすめ"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_SEARCH_CATEGORY_SAVE_DRAFT",
+    "value": "一時保存"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_SEARCH_CATEGORY_SEARCH",
+    "value": "検索"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_SEARCH_RANKING_TYPE_ALL",
+    "value": "総合"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_SEARCH_RANKING_TYPE_DAILY",
+    "value": "デイリー"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SCORE_SELECT_NEW_CREATE",
+    "value": "譜面の作成方法を選択してください。"
   },
   {
     "wordingKey": "WORD_MUSIC_SELECT",
@@ -9381,7 +10421,7 @@
   },
   {
     "wordingKey": "WORD_MYSEKAI_BIRTHDAY_PARTY_CRAFT_TERM",
-    "value": "限定家具制作"
+    "value": "限定家具製作"
   },
   {
     "wordingKey": "WORD_MYSEKAI_BIRTHDAY_PARTY_DATE_PERIOD",
@@ -9728,6 +10768,10 @@
     "value": "レイアウトコスト順"
   },
   {
+    "wordingKey": "WORD_MYSEKAI_LIMITED_UPDATE",
+    "value": "加入期間中\n購入回数制限"
+  },
+  {
     "wordingKey": "WORD_MYSEKAI_MATERIAL_MAX",
     "value": "9,999+"
   },
@@ -9796,6 +10840,14 @@
     "value": "楽曲マイリスト"
   },
   {
+    "wordingKey": "WORD_MY_MUSIC_SCORE",
+    "value": "自作譜面"
+  },
+  {
+    "wordingKey": "WORD_MY_SCORE",
+    "value": "自作譜面をみる"
+  },
+  {
     "wordingKey": "WORD_MY_SEKAI_MATERIAL_GAME_CHARACTER",
     "value": "メモリア"
   },
@@ -9812,6 +10864,10 @@
     "value": "お知らせ"
   },
   {
+    "wordingKey": "WORD_NEW_SAVE",
+    "value": "新規保存"
+  },
+  {
     "wordingKey": "WORD_NEXT",
     "value": "次へ"
   },
@@ -9822,6 +10878,10 @@
   {
     "wordingKey": "WORD_NEXT_HIGH_SCORE_BONUS",
     "value": "次のハイスコアボーナス"
+  },
+  {
+    "wordingKey": "WORD_NEXT_REWORD",
+    "value": "次の報酬まで"
   },
   {
     "wordingKey": "WORD_NEXT_STORY",
@@ -9864,12 +10924,28 @@
     "value": "各種表記"
   },
   {
+    "wordingKey": "WORD_NOTES_COMBO_COUNT",
+    "value": "ノーツ数確認"
+  },
+  {
+    "wordingKey": "WORD_NOTES_GRID",
+    "value": "ノーツグリッド"
+  },
+  {
     "wordingKey": "WORD_NOTES_SE",
     "value": "ノーツのSE"
   },
   {
     "wordingKey": "WORD_NOTES_SKIN",
     "value": "ノーツスキン"
+  },
+  {
+    "wordingKey": "WORD_NOTE_COMBO_COUNT",
+    "value": "ノーツ数確認"
+  },
+  {
+    "wordingKey": "WORD_NOTE_LOCK",
+    "value": "ノーツロック"
   },
   {
     "wordingKey": "WORD_NOTICE",
@@ -10066,6 +11142,10 @@
   {
     "wordingKey": "WORD_OLD_COLORFUL_PASS_USER_DIALOG_TITLE",
     "value": "旧カラフルパス詳細"
+  },
+  {
+    "wordingKey": "WORD_OMAKASE",
+    "value": "おまかせ"
   },
   {
     "wordingKey": "WORD_OMIKUJI_DETAIL",
@@ -10380,8 +11460,16 @@
     "value": "ピックアップメンバー"
   },
   {
+    "wordingKey": "WORD_PIECES",
+    "value": "{0}個"
+  },
+  {
     "wordingKey": "WORD_PILLAR",
     "value": "柱"
+  },
+  {
+    "wordingKey": "WORD_PINCH_IN_OUT_SENSITIVITY",
+    "value": "ピンチイン\/アウト感度"
   },
   {
     "wordingKey": "WORD_PLACEHOLDER_SEARCH_KEYWORD_TAG",
@@ -10404,8 +11492,16 @@
     "value": "フレーム"
   },
   {
+    "wordingKey": "WORD_PLAYER_FRAME_COLOR_UNSET",
+    "value": "フレームカラー未設定"
+  },
+  {
     "wordingKey": "WORD_PLAYER_FRAME_LIST_PREVIEW",
     "value": "リストプレビュー"
+  },
+  {
+    "wordingKey": "WORD_PLAYER_FRAME_PART",
+    "value": "パーツ{0}"
   },
   {
     "wordingKey": "WORD_PLAYER_ID",
@@ -10464,6 +11560,10 @@
     "value": "バースデー\nアニバーサリー"
   },
   {
+    "wordingKey": "WORD_PLAY_MUSIC",
+    "value": "楽曲再生"
+  },
+  {
     "wordingKey": "WORD_PLAY_MUSIC_VIDEO_FROM_EVENT_STORY",
     "value": "MV視聴へ"
   },
@@ -10505,6 +11605,10 @@
   },
   {
     "wordingKey": "WORD_POST",
+    "value": "投稿"
+  },
+  {
+    "wordingKey": "WORD_POSTS",
     "value": "投稿"
   },
   {
@@ -10626,6 +11730,10 @@
   {
     "wordingKey": "WORD_PREVIEW",
     "value": "プレビュー"
+  },
+  {
+    "wordingKey": "WORD_PREVIEW_10_FROM_BAR",
+    "value": "小節から10秒間をプレビュー"
   },
   {
     "wordingKey": "WORD_PREVIEW_EVENT_BREAK",
@@ -10760,8 +11868,20 @@
     "value": "マイセカイ品質設定"
   },
   {
+    "wordingKey": "WORD_QUANTIZE_FORMAT",
+    "value": "{0}分音符"
+  },
+  {
+    "wordingKey": "WORD_QUANTIZE_RESULT_FORMAT",
+    "value": "{0}分"
+  },
+  {
     "wordingKey": "WORD_RANGE",
     "value": "範囲"
+  },
+  {
+    "wordingKey": "WORD_RANGE_SELECT",
+    "value": "範囲選択"
   },
   {
     "wordingKey": "WORD_RANK",
@@ -10840,6 +11960,18 @@
     "value": "★★★★メンバー"
   },
   {
+    "wordingKey": "WORD_RATE_CHOICE_GACHA_SELECT_MEMBER_HEADER_MAIN",
+    "value": "メイン"
+  },
+  {
+    "wordingKey": "WORD_RATE_CHOICE_GACHA_SELECT_MEMBER_HEADER_SUB",
+    "value": "サブ"
+  },
+  {
+    "wordingKey": "WORD_RATE_CHOICE_GACHA_SELECT_MEMBER_SORTING",
+    "value": "並び替え"
+  },
+  {
     "wordingKey": "WORD_RATING_TITLE",
     "value": "ご評価のお願い"
   },
@@ -10878,6 +12010,10 @@
   {
     "wordingKey": "WORD_RECEIVE_PRESENT",
     "value": "以下のアイテムを受け取りました。"
+  },
+  {
+    "wordingKey": "WORD_RECEIVE_VOCAL_PRESENT",
+    "value": "以下のボーカルを獲得しました。"
   },
   {
     "wordingKey": "WORD_RECOLLECTION_BONUS_PROVISION_RATE_TAB",
@@ -11216,12 +12352,24 @@
     "value": "保存しました"
   },
   {
+    "wordingKey": "WORD_SAVE_DRAFT_NEW",
+    "value": "一時保存"
+  },
+  {
+    "wordingKey": "WORD_SAVE_DRAFT_UPDATE",
+    "value": "上書き保存"
+  },
+  {
     "wordingKey": "WORD_SAVE_MYLIST",
     "value": "マイリスト保存"
   },
   {
     "wordingKey": "WORD_SAVE_RETURN",
     "value": "保存して戻る"
+  },
+  {
+    "wordingKey": "WORD_SAVING",
+    "value": "マイリスト"
   },
   {
     "wordingKey": "WORD_SCHEDULE",
@@ -11240,12 +12388,28 @@
     "value": "スコア"
   },
   {
+    "wordingKey": "WORD_SCORE_LOAD",
+    "value": "譜面読み込み"
+  },
+  {
+    "wordingKey": "WORD_SCORE_MAKER_HOW_TO_USE",
+    "value": "譜面メーカーのつかいかた"
+  },
+  {
     "wordingKey": "WORD_SCORE_RANK",
     "value": "スコアランク"
   },
   {
     "wordingKey": "WORD_SCORE_REGISTER_DATE",
     "value": "スコア獲得日時"
+  },
+  {
+    "wordingKey": "WORD_SCORE_RESET",
+    "value": "譜面リセット"
+  },
+  {
+    "wordingKey": "WORD_SCORE_SAVE",
+    "value": "譜面保存"
   },
   {
     "wordingKey": "WORD_SCREEN_FIXED",
@@ -11260,6 +12424,10 @@
     "value": "検索"
   },
   {
+    "wordingKey": "WORD_SEARCH_AND_PLAY",
+    "value": "探してあそぶ"
+  },
+  {
     "wordingKey": "WORD_SEARCH_CANDIDATES",
     "value": "検索候補"
   },
@@ -11270,6 +12438,10 @@
   {
     "wordingKey": "WORD_SEARCH_PLAYER_ID",
     "value": "プレイヤーID検索"
+  },
+  {
+    "wordingKey": "WORD_SEARCH_RESULT",
+    "value": "検索結果"
   },
   {
     "wordingKey": "WORD_SEASON",
@@ -11289,19 +12461,51 @@
   },
   {
     "wordingKey": "WORD_SECRET_DAILY_PICKUP",
-    "value": "TOP>DAILY PICKUP"
+    "value": "TOP>BLUE PRINT>DAILY PICK UP"
   },
   {
-    "wordingKey": "WORD_SECRET_DAILY_PICKUP_COMPLETE",
-    "value": "TOP>DAILY PICKUP>注文完了"
+    "wordingKey": "WORD_SECRET_SHOP_BREADCRUMB_COMPLETE",
+    "value": ">注文完了"
+  },
+  {
+    "wordingKey": "WORD_SECRET_SHOP_BREADCRUMB_DAILY_PICKUP",
+    "value": "TOP>BLUE PRINT>DAILY PICK UP"
+  },
+  {
+    "wordingKey": "WORD_SECRET_SHOP_BREADCRUMB_MATERIAL",
+    "value": "TOP>MATERIAL"
+  },
+  {
+    "wordingKey": "WORD_SECRET_SHOP_BREADCRUMB_TOOL",
+    "value": "TOP>TOOL"
+  },
+  {
+    "wordingKey": "WORD_SECRET_SHOP_BREADCRUMB_WEEKLY_PICKUP",
+    "value": "TOP>BLUE PRINT>WEEKLY PICK UP"
+  },
+  {
+    "wordingKey": "WORD_SECRET_SHOP_EXCHANGE_LIMIT",
+    "value": "あと{0}回"
+  },
+  {
+    "wordingKey": "WORD_SECRET_SHOP_RESOURCE_QUANTITY",
+    "value": "×{0}"
+  },
+  {
+    "wordingKey": "WORD_SECRET_SHOP_TAB_BLUEPRINT",
+    "value": "設計図"
+  },
+  {
+    "wordingKey": "WORD_SECRET_SHOP_TAB_MATERIAL",
+    "value": "素材"
+  },
+  {
+    "wordingKey": "WORD_SECRET_SHOP_TAB_TOOL",
+    "value": "ツール"
   },
   {
     "wordingKey": "WORD_SECRET_WEEKLY_PICKUP",
-    "value": "TOP>WEEKLY PICKUP"
-  },
-  {
-    "wordingKey": "WORD_SECRET_WEEKLY_PICKUP_COMPLETE",
-    "value": "TOP>WEEKLY PICKUP>注文完了"
+    "value": "TOP>BLUE PRINT>WEEKLY PICK UP"
   },
   {
     "wordingKey": "WORD_SEE_CONTENT",
@@ -11364,6 +12568,10 @@
     "value": "あとで選ぶ"
   },
   {
+    "wordingKey": "WORD_SELECT_ALL",
+    "value": "すべてを選択"
+  },
+  {
     "wordingKey": "WORD_SELECT_CLEANUP_TITLE",
     "value": "取り消し確認"
   },
@@ -11384,6 +12592,10 @@
     "value": "フォント選択"
   },
   {
+    "wordingKey": "WORD_SELECT_HONOR_CHARACTER",
+    "value": "キャラクター表示選択"
+  },
+  {
     "wordingKey": "WORD_SELECT_LATER",
     "value": "あとで選択する"
   },
@@ -11398,6 +12610,10 @@
   {
     "wordingKey": "WORD_SELECT_LIVE_COSTUME",
     "value": "ライブ衣装選択"
+  },
+  {
+    "wordingKey": "WORD_SELECT_LONG_ALL_BUTTON",
+    "value": "全体選択"
   },
   {
     "wordingKey": "WORD_SELECT_MEMBER",
@@ -11464,12 +12680,24 @@
     "value": "BGMに設定"
   },
   {
+    "wordingKey": "WORD_SET_PLAYER_FRAME_COLOR",
+    "value": "設定したフレームカラー"
+  },
+  {
+    "wordingKey": "WORD_SET_PREVIEW_START_POINT",
+    "value": "譜面プレビューの開始地点を指定できます。"
+  },
+  {
     "wordingKey": "WORD_SET_PROFILE",
     "value": "プロフィールに設定"
   },
   {
     "wordingKey": "WORD_SET_PURCHASE",
     "value": "セットで購入"
+  },
+  {
+    "wordingKey": "WORD_SE_PREFERENCE",
+    "value": "サウンド設定"
   },
   {
     "wordingKey": "WORD_SHAPE",
@@ -11482,6 +12710,10 @@
   {
     "wordingKey": "WORD_SHAPE_MAIN_COLOR_SELECT",
     "value": "図形カラー選択"
+  },
+  {
+    "wordingKey": "WORD_SHAPE_OPACITY",
+    "value": "図形不透明度"
   },
   {
     "wordingKey": "WORD_SHAPE_OUTLINE_COLOR_SELECT",
@@ -11505,11 +12737,11 @@
   },
   {
     "wordingKey": "WORD_SHOP_AGE_DETAIL2",
-    "value": "20歳未満"
+    "value": "18歳未満"
   },
   {
     "wordingKey": "WORD_SHOP_AGE_DETAIL3",
-    "value": "20歳以上"
+    "value": "18歳以上"
   },
   {
     "wordingKey": "WORD_SHOP_AGE_TITLE",
@@ -11808,12 +13040,24 @@
     "value": "ランダム"
   },
   {
+    "wordingKey": "WORD_SOLO_VIRTUAL_LIVE_DESCRIPTION",
+    "value": "注意事項"
+  },
+  {
+    "wordingKey": "WORD_SOLO_VIRTUAL_LIVE_SUMMARY",
+    "value": "ライブ概要"
+  },
+  {
     "wordingKey": "WORD_SORT",
     "value": "並び替え"
   },
   {
     "wordingKey": "WORD_SORT_BY_NEWEST",
     "value": "新着順"
+  },
+  {
+    "wordingKey": "WORD_SORT_EXIST_CUSTOM_SCORE",
+    "value": "クリエイト譜面あり"
   },
   {
     "wordingKey": "WORD_SORT_NOT_AP",
@@ -11960,6 +13204,10 @@
     "value": "チアフルカーニバルイベント"
   },
   {
+    "wordingKey": "WORD_START_FROM_DISPLAY_POSITION",
+    "value": "表示位置からスタートする"
+  },
+  {
     "wordingKey": "WORD_START_LIVE",
     "value": "ライブスタート"
   },
@@ -11970,6 +13218,10 @@
   {
     "wordingKey": "WORD_STATUS",
     "value": "ステータス"
+  },
+  {
+    "wordingKey": "WORD_STOPPED_TESTPLAY",
+    "value": "一時停止しました。\nテストプレイに戻りますか？"
   },
   {
     "wordingKey": "WORD_STOP_PERIOD",
@@ -12152,6 +13404,14 @@
     "value": "{0}〜{1}"
   },
   {
+    "wordingKey": "WORD_TEST_PLAY",
+    "value": "テストプレイ"
+  },
+  {
+    "wordingKey": "WORD_TEST_PLAY_START",
+    "value": "テストプレイ開始"
+  },
+  {
     "wordingKey": "WORD_TEXT",
     "value": "テキスト"
   },
@@ -12260,6 +13520,10 @@
     "value": "タグ検索"
   },
   {
+    "wordingKey": "WORD_TITLE_SETTING_TAG",
+    "value": "タグ設定"
+  },
+  {
     "wordingKey": "WORD_TITLE_STAND",
     "value": "タイトルスタンド"
   },
@@ -12314,6 +13578,10 @@
   {
     "wordingKey": "WORD_TOS",
     "value": "利用規約"
+  },
+  {
+    "wordingKey": "WORD_TOTAL_COMBO_COUNT",
+    "value": "総コンボ数"
   },
   {
     "wordingKey": "WORD_TOTAL_FURNITURE_IS_CREATED",
@@ -12420,6 +13688,10 @@
     "value": "--------"
   },
   {
+    "wordingKey": "WORD_TO_BEGINNING",
+    "value": "はじめに"
+  },
+  {
     "wordingKey": "WORD_TO_CHEST",
     "value": "持ち物へ"
   },
@@ -12478,6 +13750,10 @@
   {
     "wordingKey": "WORD_TRESURE_BOX_NOTIFICATION",
     "value": "紙飛行機が出現しました！"
+  },
+  {
+    "wordingKey": "WORD_TUTORIAL",
+    "value": "チュートリアル"
   },
   {
     "wordingKey": "WORD_TUTORIAL_THIS_FURNITURE_IS_CREATED",
@@ -12568,6 +13844,10 @@
     "value": "エリアアイテム解放"
   },
   {
+    "wordingKey": "WORD_UNLOCK_COMPLETE",
+    "value": "解放しました。"
+  },
+  {
     "wordingKey": "WORD_UNLOCK_MUSIC",
     "value": "楽曲解放"
   },
@@ -12604,6 +13884,10 @@
     "value": "使用数"
   },
   {
+    "wordingKey": "WORD_USE_ITEM",
+    "value": "以下のアイテムを消費しました。"
+  },
+  {
     "wordingKey": "WORD_USE_ITEM_UNLOCK",
     "value": "ピース・ジェムで解放"
   },
@@ -12618,6 +13902,10 @@
   {
     "wordingKey": "WORD_VALUE_SHOP_NL",
     "value": "お得なセット"
+  },
+  {
+    "wordingKey": "WORD_VERTICAL_FLIP",
+    "value": "上下反転"
   },
   {
     "wordingKey": "WORD_VETERAN_ROOM_ENGLISH",
@@ -12950,6 +14238,10 @@
   {
     "wordingKey": "WORD_VOLUME",
     "value": "音量"
+  },
+  {
+    "wordingKey": "WORD_WAITING",
+    "value": "待機中"
   },
   {
     "wordingKey": "WORD_WAITING_ROOM",

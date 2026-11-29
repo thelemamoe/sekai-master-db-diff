@@ -761,5 +761,33 @@
     "name": "どんちゃん&かっちゃんのぬいぐるみ",
     "part": "Accessory_face",
     "assetbundleName": "accessory_0111"
+  },
+  {
+    "id": 112,
+    "seq": 1120,
+    "name": "「Parallel Paaaarty!!!!」ライブキャップ",
+    "part": "Accessory_face",
+    "assetbundleName": "accessory_0112"
+  },
+  {
+    "id": 113,
+    "seq": 1130,
+    "name": "Fleur de Soleil",
+    "part": "Accessory_face",
+    "assetbundleName": "accessory_0113"
+  },
+  {
+    "id": 114,
+    "seq": 1140,
+    "name": "「GO Hoppin’ Parade」ライブキャップ",
+    "part": "Accessory_face",
+    "assetbundleName": "accessory_0114"
+  },
+  {
+    "id": 115,
+    "seq": 1150,
+    "name": "「AWAKE Real Pulse」ライブキャップ",
+    "part": "Accessory_face",
+    "assetbundleName": "accessory_0115"
   }
 ]

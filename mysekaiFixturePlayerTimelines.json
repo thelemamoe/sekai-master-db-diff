@@ -864,9 +864,201 @@
     "assetbundleName": "tl_env0007_fixture_highchair1_000"
   },
   {
-    "id": 155,
+    "id": 145,
     "mysekaiFixtureId": 1153,
     "actionPoint": 13,
     "assetbundleName": "tl_env0007_fixture_highchair1_000"
+  },
+  {
+    "id": 146,
+    "mysekaiFixtureId": 918,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 147,
+    "mysekaiFixtureId": 923,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 148,
+    "mysekaiFixtureId": 928,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 149,
+    "mysekaiFixtureId": 933,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 150,
+    "mysekaiFixtureId": 938,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 151,
+    "mysekaiFixtureId": 943,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 152,
+    "mysekaiFixtureId": 1339,
+    "actionPoint": 23,
+    "assetbundleName": "tl_ext0026_fixture_birdcage1_000"
+  },
+  {
+    "id": 153,
+    "mysekaiFixtureId": 1342,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 154,
+    "mysekaiFixtureId": 1442,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0027_fixture_chair1_000_f"
+  },
+  {
+    "id": 155,
+    "mysekaiFixtureId": 1442,
+    "actionPoint": 11,
+    "assetbundleName": "tl_ext0027_fixture_chair1_000_b"
+  },
+  {
+    "id": 156,
+    "mysekaiFixtureId": 948,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 157,
+    "mysekaiFixtureId": 953,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 158,
+    "mysekaiFixtureId": 958,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 159,
+    "mysekaiFixtureId": 963,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 160,
+    "mysekaiFixtureId": 968,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 161,
+    "mysekaiFixtureId": 973,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 162,
+    "mysekaiFixtureId": 1447,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 163,
+    "mysekaiFixtureId": 1476,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 164,
+    "mysekaiFixtureId": 1477,
+    "actionPoint": 14,
+    "assetbundleName": "tl_env0009_fixture_bed1_000_r"
+  },
+  {
+    "id": 165,
+    "mysekaiFixtureId": 1477,
+    "actionPoint": 12,
+    "assetbundleName": "tl_env0009_fixture_bed1_000_l"
+  },
+  {
+    "id": 166,
+    "mysekaiFixtureId": 1648,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 167,
+    "mysekaiFixtureId": 1651,
+    "actionPoint": 13,
+    "assetbundleName": "tl_con0007_fixture_cauldron1_000"
+  },
+  {
+    "id": 168,
+    "mysekaiFixtureId": 1654,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 169,
+    "mysekaiFixtureId": 1652,
+    "actionPoint": 14,
+    "assetbundleName": "tl_con0008_fixture_bed1_000_r"
+  },
+  {
+    "id": 170,
+    "mysekaiFixtureId": 1652,
+    "actionPoint": 12,
+    "assetbundleName": "tl_con0008_fixture_bed1_000_l"
+  },
+  {
+    "id": 171,
+    "mysekaiFixtureId": 1819,
+    "actionPoint": 14,
+    "assetbundleName": "tl_ext0032_fixture_bed1_000"
+  },
+  {
+    "id": 172,
+    "mysekaiFixtureId": 1831,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0033_fixture_chair1_000_f"
+  },
+  {
+    "id": 174,
+    "mysekaiFixtureId": 1786,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0001_fixture_chair1_000"
+  },
+  {
+    "id": 175,
+    "mysekaiFixtureId": 1789,
+    "actionPoint": 23,
+    "assetbundleName": "tl_clb1104_fixture_hellokitty1_000"
+  },
+  {
+    "id": 176,
+    "mysekaiFixtureId": 1830,
+    "actionPoint": 13,
+    "assetbundleName": "tl_ext0033_fixture_table2_000"
+  },
+  {
+    "id": 178,
+    "mysekaiFixtureId": 1831,
+    "actionPoint": 14,
+    "assetbundleName": "tl_ext0033_fixture_chair1_000_r"
+  },
+  {
+    "id": 179,
+    "mysekaiFixtureId": 1831,
+    "actionPoint": 12,
+    "assetbundleName": "tl_ext0033_fixture_chair1_000_l"
   }
 ]

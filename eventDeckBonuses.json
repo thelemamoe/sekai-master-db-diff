@@ -20504,5 +20504,3694 @@
     "eventId": 199,
     "cardAttr": "cute",
     "bonusRate": 25.0
+  },
+  {
+    "id": 3183,
+    "eventId": 200,
+    "gameCharacterUnitId": 13,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3184,
+    "eventId": 200,
+    "gameCharacterUnitId": 14,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3185,
+    "eventId": 200,
+    "gameCharacterUnitId": 15,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3186,
+    "eventId": 200,
+    "gameCharacterUnitId": 16,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3187,
+    "eventId": 200,
+    "gameCharacterUnitId": 30,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3188,
+    "eventId": 200,
+    "gameCharacterUnitId": 35,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3189,
+    "eventId": 200,
+    "gameCharacterUnitId": 40,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3190,
+    "eventId": 200,
+    "gameCharacterUnitId": 45,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3191,
+    "eventId": 200,
+    "gameCharacterUnitId": 50,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3192,
+    "eventId": 200,
+    "gameCharacterUnitId": 55,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3193,
+    "eventId": 200,
+    "gameCharacterUnitId": 13,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3194,
+    "eventId": 200,
+    "gameCharacterUnitId": 14,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3195,
+    "eventId": 200,
+    "gameCharacterUnitId": 15,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3196,
+    "eventId": 200,
+    "gameCharacterUnitId": 16,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3197,
+    "eventId": 200,
+    "gameCharacterUnitId": 30,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3198,
+    "eventId": 200,
+    "gameCharacterUnitId": 35,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3199,
+    "eventId": 200,
+    "gameCharacterUnitId": 40,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3200,
+    "eventId": 200,
+    "gameCharacterUnitId": 45,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3201,
+    "eventId": 200,
+    "gameCharacterUnitId": 50,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3202,
+    "eventId": 200,
+    "gameCharacterUnitId": 55,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3203,
+    "eventId": 200,
+    "cardAttr": "cool",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3204,
+    "eventId": 201,
+    "gameCharacterUnitId": 9,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3205,
+    "eventId": 201,
+    "gameCharacterUnitId": 10,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3206,
+    "eventId": 201,
+    "gameCharacterUnitId": 11,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3207,
+    "eventId": 201,
+    "gameCharacterUnitId": 12,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3208,
+    "eventId": 201,
+    "gameCharacterUnitId": 29,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3209,
+    "eventId": 201,
+    "gameCharacterUnitId": 34,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3210,
+    "eventId": 201,
+    "gameCharacterUnitId": 39,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3211,
+    "eventId": 201,
+    "gameCharacterUnitId": 44,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3212,
+    "eventId": 201,
+    "gameCharacterUnitId": 49,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3213,
+    "eventId": 201,
+    "gameCharacterUnitId": 54,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3214,
+    "eventId": 201,
+    "gameCharacterUnitId": 9,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3215,
+    "eventId": 201,
+    "gameCharacterUnitId": 10,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3216,
+    "eventId": 201,
+    "gameCharacterUnitId": 11,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3217,
+    "eventId": 201,
+    "gameCharacterUnitId": 12,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3218,
+    "eventId": 201,
+    "gameCharacterUnitId": 29,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3219,
+    "eventId": 201,
+    "gameCharacterUnitId": 34,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3220,
+    "eventId": 201,
+    "gameCharacterUnitId": 39,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3221,
+    "eventId": 201,
+    "gameCharacterUnitId": 44,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3222,
+    "eventId": 201,
+    "gameCharacterUnitId": 49,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3223,
+    "eventId": 201,
+    "gameCharacterUnitId": 54,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3224,
+    "eventId": 201,
+    "cardAttr": "mysterious",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3225,
+    "eventId": 202,
+    "gameCharacterUnitId": 21,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3226,
+    "eventId": 202,
+    "gameCharacterUnitId": 27,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3227,
+    "eventId": 202,
+    "gameCharacterUnitId": 28,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3228,
+    "eventId": 202,
+    "gameCharacterUnitId": 29,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3229,
+    "eventId": 202,
+    "gameCharacterUnitId": 30,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3230,
+    "eventId": 202,
+    "gameCharacterUnitId": 31,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3231,
+    "eventId": 202,
+    "gameCharacterUnitId": 1,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3232,
+    "eventId": 202,
+    "gameCharacterUnitId": 6,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3233,
+    "eventId": 202,
+    "gameCharacterUnitId": 14,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3234,
+    "eventId": 202,
+    "gameCharacterUnitId": 17,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3235,
+    "eventId": 203,
+    "gameCharacterUnitId": 1,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3236,
+    "eventId": 203,
+    "gameCharacterUnitId": 2,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3237,
+    "eventId": 203,
+    "gameCharacterUnitId": 3,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3238,
+    "eventId": 203,
+    "gameCharacterUnitId": 4,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3239,
+    "eventId": 203,
+    "gameCharacterUnitId": 27,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3240,
+    "eventId": 203,
+    "gameCharacterUnitId": 32,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3241,
+    "eventId": 203,
+    "gameCharacterUnitId": 37,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3242,
+    "eventId": 203,
+    "gameCharacterUnitId": 42,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3243,
+    "eventId": 203,
+    "gameCharacterUnitId": 47,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3244,
+    "eventId": 203,
+    "gameCharacterUnitId": 52,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3245,
+    "eventId": 203,
+    "gameCharacterUnitId": 1,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3246,
+    "eventId": 203,
+    "gameCharacterUnitId": 2,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3247,
+    "eventId": 203,
+    "gameCharacterUnitId": 3,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3248,
+    "eventId": 203,
+    "gameCharacterUnitId": 4,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3249,
+    "eventId": 203,
+    "gameCharacterUnitId": 27,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3250,
+    "eventId": 203,
+    "gameCharacterUnitId": 32,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3251,
+    "eventId": 203,
+    "gameCharacterUnitId": 37,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3252,
+    "eventId": 203,
+    "gameCharacterUnitId": 42,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3253,
+    "eventId": 203,
+    "gameCharacterUnitId": 47,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3254,
+    "eventId": 203,
+    "gameCharacterUnitId": 52,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3255,
+    "eventId": 203,
+    "cardAttr": "mysterious",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3256,
+    "eventId": 204,
+    "gameCharacterUnitId": 9,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3257,
+    "eventId": 204,
+    "gameCharacterUnitId": 10,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3258,
+    "eventId": 204,
+    "gameCharacterUnitId": 11,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3259,
+    "eventId": 204,
+    "gameCharacterUnitId": 12,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3260,
+    "eventId": 204,
+    "gameCharacterUnitId": 29,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3261,
+    "eventId": 204,
+    "gameCharacterUnitId": 34,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3262,
+    "eventId": 204,
+    "gameCharacterUnitId": 39,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3263,
+    "eventId": 204,
+    "gameCharacterUnitId": 44,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3264,
+    "eventId": 204,
+    "gameCharacterUnitId": 49,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3265,
+    "eventId": 204,
+    "gameCharacterUnitId": 54,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3266,
+    "eventId": 204,
+    "gameCharacterUnitId": 9,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3267,
+    "eventId": 204,
+    "gameCharacterUnitId": 10,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3268,
+    "eventId": 204,
+    "gameCharacterUnitId": 11,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3269,
+    "eventId": 204,
+    "gameCharacterUnitId": 12,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3270,
+    "eventId": 204,
+    "gameCharacterUnitId": 29,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3271,
+    "eventId": 204,
+    "gameCharacterUnitId": 34,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3272,
+    "eventId": 204,
+    "gameCharacterUnitId": 39,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3273,
+    "eventId": 204,
+    "gameCharacterUnitId": 44,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3274,
+    "eventId": 204,
+    "gameCharacterUnitId": 49,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3275,
+    "eventId": 204,
+    "gameCharacterUnitId": 54,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3276,
+    "eventId": 204,
+    "cardAttr": "pure",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3277,
+    "eventId": 205,
+    "gameCharacterUnitId": 22,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3278,
+    "eventId": 205,
+    "gameCharacterUnitId": 32,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3279,
+    "eventId": 205,
+    "gameCharacterUnitId": 33,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3280,
+    "eventId": 205,
+    "gameCharacterUnitId": 34,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3281,
+    "eventId": 205,
+    "gameCharacterUnitId": 35,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3282,
+    "eventId": 205,
+    "gameCharacterUnitId": 36,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3283,
+    "eventId": 205,
+    "gameCharacterUnitId": 23,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3284,
+    "eventId": 205,
+    "gameCharacterUnitId": 37,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3285,
+    "eventId": 205,
+    "gameCharacterUnitId": 38,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3286,
+    "eventId": 205,
+    "gameCharacterUnitId": 39,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3287,
+    "eventId": 205,
+    "gameCharacterUnitId": 40,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3288,
+    "eventId": 205,
+    "gameCharacterUnitId": 41,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3289,
+    "eventId": 205,
+    "gameCharacterUnitId": 4,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3290,
+    "eventId": 205,
+    "gameCharacterUnitId": 5,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3291,
+    "eventId": 205,
+    "gameCharacterUnitId": 10,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3292,
+    "eventId": 205,
+    "gameCharacterUnitId": 13,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3293,
+    "eventId": 206,
+    "gameCharacterUnitId": 7,
+    "cardAttr": "happy",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3294,
+    "eventId": 206,
+    "gameCharacterUnitId": 8,
+    "cardAttr": "happy",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3295,
+    "eventId": 206,
+    "gameCharacterUnitId": 17,
+    "cardAttr": "happy",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3296,
+    "eventId": 206,
+    "gameCharacterUnitId": 20,
+    "cardAttr": "happy",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3297,
+    "eventId": 206,
+    "gameCharacterUnitId": 53,
+    "cardAttr": "happy",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3298,
+    "eventId": 206,
+    "gameCharacterUnitId": 7,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3299,
+    "eventId": 206,
+    "gameCharacterUnitId": 8,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3300,
+    "eventId": 206,
+    "gameCharacterUnitId": 17,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3301,
+    "eventId": 206,
+    "gameCharacterUnitId": 20,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3302,
+    "eventId": 206,
+    "gameCharacterUnitId": 53,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3303,
+    "eventId": 206,
+    "cardAttr": "happy",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3304,
+    "eventId": 207,
+    "gameCharacterUnitId": 24,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3305,
+    "eventId": 207,
+    "gameCharacterUnitId": 42,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3306,
+    "eventId": 207,
+    "gameCharacterUnitId": 43,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3307,
+    "eventId": 207,
+    "gameCharacterUnitId": 44,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3308,
+    "eventId": 207,
+    "gameCharacterUnitId": 45,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3309,
+    "eventId": 207,
+    "gameCharacterUnitId": 46,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3310,
+    "eventId": 207,
+    "gameCharacterUnitId": 8,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3311,
+    "eventId": 207,
+    "gameCharacterUnitId": 3,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3312,
+    "eventId": 207,
+    "gameCharacterUnitId": 9,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3313,
+    "eventId": 207,
+    "gameCharacterUnitId": 18,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3314,
+    "eventId": 208,
+    "gameCharacterUnitId": 13,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3315,
+    "eventId": 208,
+    "gameCharacterUnitId": 14,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3316,
+    "eventId": 208,
+    "gameCharacterUnitId": 15,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3317,
+    "eventId": 208,
+    "gameCharacterUnitId": 16,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3318,
+    "eventId": 208,
+    "gameCharacterUnitId": 30,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3319,
+    "eventId": 208,
+    "gameCharacterUnitId": 35,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3320,
+    "eventId": 208,
+    "gameCharacterUnitId": 40,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3321,
+    "eventId": 208,
+    "gameCharacterUnitId": 45,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3322,
+    "eventId": 208,
+    "gameCharacterUnitId": 50,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3323,
+    "eventId": 208,
+    "gameCharacterUnitId": 55,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3324,
+    "eventId": 208,
+    "gameCharacterUnitId": 13,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3325,
+    "eventId": 208,
+    "gameCharacterUnitId": 14,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3326,
+    "eventId": 208,
+    "gameCharacterUnitId": 15,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3327,
+    "eventId": 208,
+    "gameCharacterUnitId": 16,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3328,
+    "eventId": 208,
+    "gameCharacterUnitId": 30,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3329,
+    "eventId": 208,
+    "gameCharacterUnitId": 35,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3330,
+    "eventId": 208,
+    "gameCharacterUnitId": 40,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3331,
+    "eventId": 208,
+    "gameCharacterUnitId": 45,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3332,
+    "eventId": 208,
+    "gameCharacterUnitId": 50,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3333,
+    "eventId": 208,
+    "gameCharacterUnitId": 55,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3334,
+    "eventId": 208,
+    "cardAttr": "pure",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3335,
+    "eventId": 209,
+    "gameCharacterUnitId": 5,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3336,
+    "eventId": 209,
+    "gameCharacterUnitId": 6,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3337,
+    "eventId": 209,
+    "gameCharacterUnitId": 7,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3338,
+    "eventId": 209,
+    "gameCharacterUnitId": 8,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3339,
+    "eventId": 209,
+    "gameCharacterUnitId": 28,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3340,
+    "eventId": 209,
+    "gameCharacterUnitId": 33,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3341,
+    "eventId": 209,
+    "gameCharacterUnitId": 38,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3342,
+    "eventId": 209,
+    "gameCharacterUnitId": 43,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3343,
+    "eventId": 209,
+    "gameCharacterUnitId": 48,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3344,
+    "eventId": 209,
+    "gameCharacterUnitId": 53,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3345,
+    "eventId": 209,
+    "gameCharacterUnitId": 5,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3346,
+    "eventId": 209,
+    "gameCharacterUnitId": 6,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3347,
+    "eventId": 209,
+    "gameCharacterUnitId": 7,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3348,
+    "eventId": 209,
+    "gameCharacterUnitId": 8,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3349,
+    "eventId": 209,
+    "gameCharacterUnitId": 28,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3350,
+    "eventId": 209,
+    "gameCharacterUnitId": 33,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3351,
+    "eventId": 209,
+    "gameCharacterUnitId": 38,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3352,
+    "eventId": 209,
+    "gameCharacterUnitId": 43,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3353,
+    "eventId": 209,
+    "gameCharacterUnitId": 48,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3354,
+    "eventId": 209,
+    "gameCharacterUnitId": 53,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3355,
+    "eventId": 209,
+    "cardAttr": "mysterious",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3356,
+    "eventId": 210,
+    "gameCharacterUnitId": 17,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3357,
+    "eventId": 210,
+    "gameCharacterUnitId": 18,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3358,
+    "eventId": 210,
+    "gameCharacterUnitId": 19,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3359,
+    "eventId": 210,
+    "gameCharacterUnitId": 20,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3360,
+    "eventId": 210,
+    "gameCharacterUnitId": 31,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3361,
+    "eventId": 210,
+    "gameCharacterUnitId": 36,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3362,
+    "eventId": 210,
+    "gameCharacterUnitId": 41,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3363,
+    "eventId": 210,
+    "gameCharacterUnitId": 46,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3364,
+    "eventId": 210,
+    "gameCharacterUnitId": 51,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3365,
+    "eventId": 210,
+    "gameCharacterUnitId": 56,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3366,
+    "eventId": 210,
+    "gameCharacterUnitId": 17,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3367,
+    "eventId": 210,
+    "gameCharacterUnitId": 18,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3368,
+    "eventId": 210,
+    "gameCharacterUnitId": 19,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3369,
+    "eventId": 210,
+    "gameCharacterUnitId": 20,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3370,
+    "eventId": 210,
+    "gameCharacterUnitId": 31,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3371,
+    "eventId": 210,
+    "gameCharacterUnitId": 36,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3372,
+    "eventId": 210,
+    "gameCharacterUnitId": 41,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3373,
+    "eventId": 210,
+    "gameCharacterUnitId": 46,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3374,
+    "eventId": 210,
+    "gameCharacterUnitId": 51,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3375,
+    "eventId": 210,
+    "gameCharacterUnitId": 56,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3376,
+    "eventId": 210,
+    "cardAttr": "mysterious",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3377,
+    "eventId": 211,
+    "gameCharacterUnitId": 26,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3378,
+    "eventId": 211,
+    "gameCharacterUnitId": 52,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3379,
+    "eventId": 211,
+    "gameCharacterUnitId": 53,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3380,
+    "eventId": 211,
+    "gameCharacterUnitId": 54,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3381,
+    "eventId": 211,
+    "gameCharacterUnitId": 55,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3382,
+    "eventId": 211,
+    "gameCharacterUnitId": 56,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3383,
+    "eventId": 211,
+    "gameCharacterUnitId": 2,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3384,
+    "eventId": 211,
+    "gameCharacterUnitId": 12,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3385,
+    "eventId": 211,
+    "gameCharacterUnitId": 16,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3386,
+    "eventId": 211,
+    "gameCharacterUnitId": 20,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3387,
+    "eventId": 212,
+    "gameCharacterUnitId": 1,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3388,
+    "eventId": 212,
+    "gameCharacterUnitId": 2,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3389,
+    "eventId": 212,
+    "gameCharacterUnitId": 3,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3390,
+    "eventId": 212,
+    "gameCharacterUnitId": 4,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3391,
+    "eventId": 212,
+    "gameCharacterUnitId": 27,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3392,
+    "eventId": 212,
+    "gameCharacterUnitId": 32,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3393,
+    "eventId": 212,
+    "gameCharacterUnitId": 37,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3394,
+    "eventId": 212,
+    "gameCharacterUnitId": 42,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3395,
+    "eventId": 212,
+    "gameCharacterUnitId": 47,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3396,
+    "eventId": 212,
+    "gameCharacterUnitId": 52,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3397,
+    "eventId": 212,
+    "gameCharacterUnitId": 1,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3398,
+    "eventId": 212,
+    "gameCharacterUnitId": 2,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3399,
+    "eventId": 212,
+    "gameCharacterUnitId": 3,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3400,
+    "eventId": 212,
+    "gameCharacterUnitId": 4,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3401,
+    "eventId": 212,
+    "gameCharacterUnitId": 27,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3402,
+    "eventId": 212,
+    "gameCharacterUnitId": 32,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3403,
+    "eventId": 212,
+    "gameCharacterUnitId": 37,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3404,
+    "eventId": 212,
+    "gameCharacterUnitId": 42,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3405,
+    "eventId": 212,
+    "gameCharacterUnitId": 47,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3406,
+    "eventId": 212,
+    "gameCharacterUnitId": 52,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3407,
+    "eventId": 212,
+    "cardAttr": "cute",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3408,
+    "eventId": 213,
+    "gameCharacterUnitId": 5,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3409,
+    "eventId": 213,
+    "gameCharacterUnitId": 6,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3410,
+    "eventId": 213,
+    "gameCharacterUnitId": 7,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3411,
+    "eventId": 213,
+    "gameCharacterUnitId": 8,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3412,
+    "eventId": 213,
+    "gameCharacterUnitId": 28,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3413,
+    "eventId": 213,
+    "gameCharacterUnitId": 33,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3414,
+    "eventId": 213,
+    "gameCharacterUnitId": 38,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3415,
+    "eventId": 213,
+    "gameCharacterUnitId": 43,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3416,
+    "eventId": 213,
+    "gameCharacterUnitId": 48,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3417,
+    "eventId": 213,
+    "gameCharacterUnitId": 53,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3418,
+    "eventId": 213,
+    "gameCharacterUnitId": 5,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3419,
+    "eventId": 213,
+    "gameCharacterUnitId": 6,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3420,
+    "eventId": 213,
+    "gameCharacterUnitId": 7,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3421,
+    "eventId": 213,
+    "gameCharacterUnitId": 8,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3422,
+    "eventId": 213,
+    "gameCharacterUnitId": 28,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3423,
+    "eventId": 213,
+    "gameCharacterUnitId": 33,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3424,
+    "eventId": 213,
+    "gameCharacterUnitId": 38,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3425,
+    "eventId": 213,
+    "gameCharacterUnitId": 43,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3426,
+    "eventId": 213,
+    "gameCharacterUnitId": 48,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3427,
+    "eventId": 213,
+    "gameCharacterUnitId": 53,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3428,
+    "eventId": 213,
+    "cardAttr": "cute",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3429,
+    "eventId": 214,
+    "gameCharacterUnitId": 25,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3430,
+    "eventId": 214,
+    "gameCharacterUnitId": 47,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3431,
+    "eventId": 214,
+    "gameCharacterUnitId": 48,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3432,
+    "eventId": 214,
+    "gameCharacterUnitId": 49,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3433,
+    "eventId": 214,
+    "gameCharacterUnitId": 50,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3434,
+    "eventId": 214,
+    "gameCharacterUnitId": 51,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3435,
+    "eventId": 214,
+    "gameCharacterUnitId": 7,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3436,
+    "eventId": 214,
+    "gameCharacterUnitId": 11,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3437,
+    "eventId": 214,
+    "gameCharacterUnitId": 15,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3438,
+    "eventId": 214,
+    "gameCharacterUnitId": 19,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3439,
+    "eventId": 215,
+    "gameCharacterUnitId": 27,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3440,
+    "eventId": 215,
+    "gameCharacterUnitId": 35,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3441,
+    "eventId": 215,
+    "gameCharacterUnitId": 38,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3442,
+    "eventId": 215,
+    "gameCharacterUnitId": 44,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3443,
+    "eventId": 215,
+    "gameCharacterUnitId": 51,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3444,
+    "eventId": 215,
+    "gameCharacterUnitId": 55,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3445,
+    "eventId": 215,
+    "gameCharacterUnitId": 27,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3446,
+    "eventId": 215,
+    "gameCharacterUnitId": 35,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3447,
+    "eventId": 215,
+    "gameCharacterUnitId": 38,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3448,
+    "eventId": 215,
+    "gameCharacterUnitId": 44,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3449,
+    "eventId": 215,
+    "gameCharacterUnitId": 51,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3450,
+    "eventId": 215,
+    "gameCharacterUnitId": 55,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3451,
+    "eventId": 215,
+    "cardAttr": "pure",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3452,
+    "eventId": 216,
+    "gameCharacterUnitId": 9,
+    "cardAttr": "happy",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3453,
+    "eventId": 216,
+    "gameCharacterUnitId": 10,
+    "cardAttr": "happy",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3454,
+    "eventId": 216,
+    "gameCharacterUnitId": 11,
+    "cardAttr": "happy",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3455,
+    "eventId": 216,
+    "gameCharacterUnitId": 12,
+    "cardAttr": "happy",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3456,
+    "eventId": 216,
+    "gameCharacterUnitId": 29,
+    "cardAttr": "happy",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3457,
+    "eventId": 216,
+    "gameCharacterUnitId": 34,
+    "cardAttr": "happy",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3458,
+    "eventId": 216,
+    "gameCharacterUnitId": 39,
+    "cardAttr": "happy",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3459,
+    "eventId": 216,
+    "gameCharacterUnitId": 44,
+    "cardAttr": "happy",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3460,
+    "eventId": 216,
+    "gameCharacterUnitId": 49,
+    "cardAttr": "happy",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3461,
+    "eventId": 216,
+    "gameCharacterUnitId": 54,
+    "cardAttr": "happy",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3462,
+    "eventId": 216,
+    "gameCharacterUnitId": 9,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3463,
+    "eventId": 216,
+    "gameCharacterUnitId": 10,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3464,
+    "eventId": 216,
+    "gameCharacterUnitId": 11,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3465,
+    "eventId": 216,
+    "gameCharacterUnitId": 12,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3466,
+    "eventId": 216,
+    "gameCharacterUnitId": 29,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3467,
+    "eventId": 216,
+    "gameCharacterUnitId": 34,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3468,
+    "eventId": 216,
+    "gameCharacterUnitId": 39,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3469,
+    "eventId": 216,
+    "gameCharacterUnitId": 44,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3470,
+    "eventId": 216,
+    "gameCharacterUnitId": 49,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3471,
+    "eventId": 216,
+    "gameCharacterUnitId": 54,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3472,
+    "eventId": 216,
+    "cardAttr": "happy",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3473,
+    "eventId": 217,
+    "gameCharacterUnitId": 13,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3474,
+    "eventId": 217,
+    "gameCharacterUnitId": 14,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3475,
+    "eventId": 217,
+    "gameCharacterUnitId": 15,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3476,
+    "eventId": 217,
+    "gameCharacterUnitId": 16,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3477,
+    "eventId": 217,
+    "gameCharacterUnitId": 30,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3478,
+    "eventId": 217,
+    "gameCharacterUnitId": 35,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3479,
+    "eventId": 217,
+    "gameCharacterUnitId": 40,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3480,
+    "eventId": 217,
+    "gameCharacterUnitId": 45,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3481,
+    "eventId": 217,
+    "gameCharacterUnitId": 50,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3482,
+    "eventId": 217,
+    "gameCharacterUnitId": 55,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3483,
+    "eventId": 217,
+    "gameCharacterUnitId": 13,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3484,
+    "eventId": 217,
+    "gameCharacterUnitId": 14,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3485,
+    "eventId": 217,
+    "gameCharacterUnitId": 15,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3486,
+    "eventId": 217,
+    "gameCharacterUnitId": 16,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3487,
+    "eventId": 217,
+    "gameCharacterUnitId": 30,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3488,
+    "eventId": 217,
+    "gameCharacterUnitId": 35,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3489,
+    "eventId": 217,
+    "gameCharacterUnitId": 40,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3490,
+    "eventId": 217,
+    "gameCharacterUnitId": 45,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3491,
+    "eventId": 217,
+    "gameCharacterUnitId": 50,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3492,
+    "eventId": 217,
+    "gameCharacterUnitId": 55,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3493,
+    "eventId": 217,
+    "cardAttr": "cute",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3494,
+    "eventId": 218,
+    "gameCharacterUnitId": 1,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3495,
+    "eventId": 218,
+    "gameCharacterUnitId": 2,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3496,
+    "eventId": 218,
+    "gameCharacterUnitId": 3,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3497,
+    "eventId": 218,
+    "gameCharacterUnitId": 4,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3498,
+    "eventId": 218,
+    "gameCharacterUnitId": 5,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3499,
+    "eventId": 218,
+    "gameCharacterUnitId": 6,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3500,
+    "eventId": 218,
+    "gameCharacterUnitId": 7,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3501,
+    "eventId": 218,
+    "gameCharacterUnitId": 8,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3502,
+    "eventId": 218,
+    "gameCharacterUnitId": 9,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3503,
+    "eventId": 218,
+    "gameCharacterUnitId": 10,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3504,
+    "eventId": 218,
+    "gameCharacterUnitId": 11,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3505,
+    "eventId": 218,
+    "gameCharacterUnitId": 12,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3506,
+    "eventId": 218,
+    "gameCharacterUnitId": 13,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3507,
+    "eventId": 218,
+    "gameCharacterUnitId": 14,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3508,
+    "eventId": 218,
+    "gameCharacterUnitId": 15,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3509,
+    "eventId": 218,
+    "gameCharacterUnitId": 16,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3510,
+    "eventId": 218,
+    "gameCharacterUnitId": 17,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3511,
+    "eventId": 218,
+    "gameCharacterUnitId": 18,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3512,
+    "eventId": 218,
+    "gameCharacterUnitId": 19,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3513,
+    "eventId": 218,
+    "gameCharacterUnitId": 20,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3514,
+    "eventId": 218,
+    "gameCharacterUnitId": 21,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3515,
+    "eventId": 218,
+    "gameCharacterUnitId": 22,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3516,
+    "eventId": 218,
+    "gameCharacterUnitId": 23,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3517,
+    "eventId": 218,
+    "gameCharacterUnitId": 24,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3518,
+    "eventId": 218,
+    "gameCharacterUnitId": 25,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3519,
+    "eventId": 218,
+    "gameCharacterUnitId": 26,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3520,
+    "eventId": 218,
+    "gameCharacterUnitId": 27,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3521,
+    "eventId": 218,
+    "gameCharacterUnitId": 28,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3522,
+    "eventId": 218,
+    "gameCharacterUnitId": 29,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3523,
+    "eventId": 218,
+    "gameCharacterUnitId": 30,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3524,
+    "eventId": 218,
+    "gameCharacterUnitId": 31,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3525,
+    "eventId": 218,
+    "gameCharacterUnitId": 32,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3526,
+    "eventId": 218,
+    "gameCharacterUnitId": 33,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3527,
+    "eventId": 218,
+    "gameCharacterUnitId": 34,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3528,
+    "eventId": 218,
+    "gameCharacterUnitId": 35,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3529,
+    "eventId": 218,
+    "gameCharacterUnitId": 36,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3530,
+    "eventId": 218,
+    "gameCharacterUnitId": 37,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3531,
+    "eventId": 218,
+    "gameCharacterUnitId": 38,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3532,
+    "eventId": 218,
+    "gameCharacterUnitId": 39,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3533,
+    "eventId": 218,
+    "gameCharacterUnitId": 40,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3534,
+    "eventId": 218,
+    "gameCharacterUnitId": 41,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3535,
+    "eventId": 218,
+    "gameCharacterUnitId": 42,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3536,
+    "eventId": 218,
+    "gameCharacterUnitId": 43,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3537,
+    "eventId": 218,
+    "gameCharacterUnitId": 44,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3538,
+    "eventId": 218,
+    "gameCharacterUnitId": 45,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3539,
+    "eventId": 218,
+    "gameCharacterUnitId": 46,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3540,
+    "eventId": 218,
+    "gameCharacterUnitId": 47,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3541,
+    "eventId": 218,
+    "gameCharacterUnitId": 48,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3542,
+    "eventId": 218,
+    "gameCharacterUnitId": 49,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3543,
+    "eventId": 218,
+    "gameCharacterUnitId": 50,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3544,
+    "eventId": 218,
+    "gameCharacterUnitId": 51,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3545,
+    "eventId": 218,
+    "gameCharacterUnitId": 52,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3546,
+    "eventId": 218,
+    "gameCharacterUnitId": 53,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3547,
+    "eventId": 218,
+    "gameCharacterUnitId": 54,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3548,
+    "eventId": 218,
+    "gameCharacterUnitId": 55,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3549,
+    "eventId": 218,
+    "gameCharacterUnitId": 56,
+    "bonusRate": 5.0
+  },
+  {
+    "id": 3550,
+    "eventId": 219,
+    "gameCharacterUnitId": 1,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3551,
+    "eventId": 219,
+    "gameCharacterUnitId": 7,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3552,
+    "eventId": 219,
+    "gameCharacterUnitId": 9,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3553,
+    "eventId": 219,
+    "gameCharacterUnitId": 16,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3554,
+    "eventId": 219,
+    "gameCharacterUnitId": 19,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3555,
+    "eventId": 219,
+    "gameCharacterUnitId": 1,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3556,
+    "eventId": 219,
+    "gameCharacterUnitId": 7,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3557,
+    "eventId": 219,
+    "gameCharacterUnitId": 9,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3558,
+    "eventId": 219,
+    "gameCharacterUnitId": 16,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3559,
+    "eventId": 219,
+    "gameCharacterUnitId": 19,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3560,
+    "eventId": 219,
+    "cardAttr": "cool",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3561,
+    "eventId": 220,
+    "gameCharacterUnitId": 1,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3562,
+    "eventId": 220,
+    "gameCharacterUnitId": 2,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3563,
+    "eventId": 220,
+    "gameCharacterUnitId": 3,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3564,
+    "eventId": 220,
+    "gameCharacterUnitId": 4,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3565,
+    "eventId": 220,
+    "gameCharacterUnitId": 27,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3566,
+    "eventId": 220,
+    "gameCharacterUnitId": 32,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3567,
+    "eventId": 220,
+    "gameCharacterUnitId": 37,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3568,
+    "eventId": 220,
+    "gameCharacterUnitId": 42,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3569,
+    "eventId": 220,
+    "gameCharacterUnitId": 47,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3570,
+    "eventId": 220,
+    "gameCharacterUnitId": 52,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3571,
+    "eventId": 220,
+    "gameCharacterUnitId": 1,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3572,
+    "eventId": 220,
+    "gameCharacterUnitId": 2,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3573,
+    "eventId": 220,
+    "gameCharacterUnitId": 3,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3574,
+    "eventId": 220,
+    "gameCharacterUnitId": 4,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3575,
+    "eventId": 220,
+    "gameCharacterUnitId": 27,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3576,
+    "eventId": 220,
+    "gameCharacterUnitId": 32,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3577,
+    "eventId": 220,
+    "gameCharacterUnitId": 37,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3578,
+    "eventId": 220,
+    "gameCharacterUnitId": 42,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3579,
+    "eventId": 220,
+    "gameCharacterUnitId": 47,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3580,
+    "eventId": 220,
+    "gameCharacterUnitId": 52,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3581,
+    "eventId": 220,
+    "cardAttr": "pure",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3582,
+    "eventId": 221,
+    "gameCharacterUnitId": 9,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3583,
+    "eventId": 221,
+    "gameCharacterUnitId": 10,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3584,
+    "eventId": 221,
+    "gameCharacterUnitId": 11,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3585,
+    "eventId": 221,
+    "gameCharacterUnitId": 12,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3586,
+    "eventId": 221,
+    "gameCharacterUnitId": 9,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3587,
+    "eventId": 221,
+    "gameCharacterUnitId": 10,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3588,
+    "eventId": 221,
+    "gameCharacterUnitId": 11,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3589,
+    "eventId": 221,
+    "gameCharacterUnitId": 12,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3590,
+    "eventId": 221,
+    "gameCharacterUnitId": 9,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3591,
+    "eventId": 221,
+    "gameCharacterUnitId": 10,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3592,
+    "eventId": 221,
+    "gameCharacterUnitId": 11,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3593,
+    "eventId": 221,
+    "gameCharacterUnitId": 12,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3594,
+    "eventId": 221,
+    "gameCharacterUnitId": 9,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3595,
+    "eventId": 221,
+    "gameCharacterUnitId": 10,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3596,
+    "eventId": 221,
+    "gameCharacterUnitId": 11,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3597,
+    "eventId": 221,
+    "gameCharacterUnitId": 12,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3598,
+    "eventId": 221,
+    "gameCharacterUnitId": 9,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3599,
+    "eventId": 221,
+    "gameCharacterUnitId": 10,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3600,
+    "eventId": 221,
+    "gameCharacterUnitId": 11,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3601,
+    "eventId": 221,
+    "gameCharacterUnitId": 12,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3602,
+    "eventId": 221,
+    "cardAttr": "cute",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3603,
+    "eventId": 221,
+    "cardAttr": "cool",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3604,
+    "eventId": 221,
+    "cardAttr": "pure",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3605,
+    "eventId": 221,
+    "cardAttr": "happy",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3606,
+    "eventId": 221,
+    "cardAttr": "mysterious",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3607,
+    "eventId": 222,
+    "gameCharacterUnitId": 5,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3608,
+    "eventId": 222,
+    "gameCharacterUnitId": 6,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3609,
+    "eventId": 222,
+    "gameCharacterUnitId": 7,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3610,
+    "eventId": 222,
+    "gameCharacterUnitId": 8,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3611,
+    "eventId": 222,
+    "gameCharacterUnitId": 5,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3612,
+    "eventId": 222,
+    "gameCharacterUnitId": 6,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3613,
+    "eventId": 222,
+    "gameCharacterUnitId": 7,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3614,
+    "eventId": 222,
+    "gameCharacterUnitId": 8,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3615,
+    "eventId": 222,
+    "gameCharacterUnitId": 5,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3616,
+    "eventId": 222,
+    "gameCharacterUnitId": 6,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3617,
+    "eventId": 222,
+    "gameCharacterUnitId": 7,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3618,
+    "eventId": 222,
+    "gameCharacterUnitId": 8,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3619,
+    "eventId": 222,
+    "gameCharacterUnitId": 5,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3620,
+    "eventId": 222,
+    "gameCharacterUnitId": 6,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3621,
+    "eventId": 222,
+    "gameCharacterUnitId": 7,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3622,
+    "eventId": 222,
+    "gameCharacterUnitId": 8,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3623,
+    "eventId": 222,
+    "gameCharacterUnitId": 5,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3624,
+    "eventId": 222,
+    "gameCharacterUnitId": 6,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3625,
+    "eventId": 222,
+    "gameCharacterUnitId": 7,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3626,
+    "eventId": 222,
+    "gameCharacterUnitId": 8,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3627,
+    "eventId": 222,
+    "cardAttr": "cute",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3628,
+    "eventId": 222,
+    "cardAttr": "cool",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3629,
+    "eventId": 222,
+    "cardAttr": "pure",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3630,
+    "eventId": 222,
+    "cardAttr": "happy",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3631,
+    "eventId": 222,
+    "cardAttr": "mysterious",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3632,
+    "eventId": 223,
+    "gameCharacterUnitId": 17,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3633,
+    "eventId": 223,
+    "gameCharacterUnitId": 18,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3634,
+    "eventId": 223,
+    "gameCharacterUnitId": 19,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3635,
+    "eventId": 223,
+    "gameCharacterUnitId": 20,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3636,
+    "eventId": 223,
+    "gameCharacterUnitId": 31,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3637,
+    "eventId": 223,
+    "gameCharacterUnitId": 36,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3638,
+    "eventId": 223,
+    "gameCharacterUnitId": 41,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3639,
+    "eventId": 223,
+    "gameCharacterUnitId": 46,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3640,
+    "eventId": 223,
+    "gameCharacterUnitId": 51,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3641,
+    "eventId": 223,
+    "gameCharacterUnitId": 56,
+    "cardAttr": "cute",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3642,
+    "eventId": 223,
+    "gameCharacterUnitId": 17,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3643,
+    "eventId": 223,
+    "gameCharacterUnitId": 18,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3644,
+    "eventId": 223,
+    "gameCharacterUnitId": 19,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3645,
+    "eventId": 223,
+    "gameCharacterUnitId": 20,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3646,
+    "eventId": 223,
+    "gameCharacterUnitId": 31,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3647,
+    "eventId": 223,
+    "gameCharacterUnitId": 36,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3648,
+    "eventId": 223,
+    "gameCharacterUnitId": 41,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3649,
+    "eventId": 223,
+    "gameCharacterUnitId": 46,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3650,
+    "eventId": 223,
+    "gameCharacterUnitId": 51,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3651,
+    "eventId": 223,
+    "gameCharacterUnitId": 56,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3652,
+    "eventId": 223,
+    "cardAttr": "cute",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3653,
+    "eventId": 224,
+    "gameCharacterUnitId": 1,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3654,
+    "eventId": 224,
+    "gameCharacterUnitId": 5,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3655,
+    "eventId": 224,
+    "gameCharacterUnitId": 9,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3656,
+    "eventId": 224,
+    "gameCharacterUnitId": 13,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3657,
+    "eventId": 224,
+    "gameCharacterUnitId": 17,
+    "cardAttr": "mysterious",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3658,
+    "eventId": 224,
+    "gameCharacterUnitId": 1,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3659,
+    "eventId": 224,
+    "gameCharacterUnitId": 5,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3660,
+    "eventId": 224,
+    "gameCharacterUnitId": 9,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3661,
+    "eventId": 224,
+    "gameCharacterUnitId": 13,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3662,
+    "eventId": 224,
+    "gameCharacterUnitId": 17,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3663,
+    "eventId": 224,
+    "cardAttr": "mysterious",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3664,
+    "eventId": 225,
+    "gameCharacterUnitId": 5,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3665,
+    "eventId": 225,
+    "gameCharacterUnitId": 6,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3666,
+    "eventId": 225,
+    "gameCharacterUnitId": 7,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3667,
+    "eventId": 225,
+    "gameCharacterUnitId": 8,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3668,
+    "eventId": 225,
+    "gameCharacterUnitId": 28,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3669,
+    "eventId": 225,
+    "gameCharacterUnitId": 33,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3670,
+    "eventId": 225,
+    "gameCharacterUnitId": 38,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3671,
+    "eventId": 225,
+    "gameCharacterUnitId": 43,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3672,
+    "eventId": 225,
+    "gameCharacterUnitId": 48,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3673,
+    "eventId": 225,
+    "gameCharacterUnitId": 53,
+    "cardAttr": "pure",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3674,
+    "eventId": 225,
+    "gameCharacterUnitId": 5,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3675,
+    "eventId": 225,
+    "gameCharacterUnitId": 6,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3676,
+    "eventId": 225,
+    "gameCharacterUnitId": 7,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3677,
+    "eventId": 225,
+    "gameCharacterUnitId": 8,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3678,
+    "eventId": 225,
+    "gameCharacterUnitId": 28,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3679,
+    "eventId": 225,
+    "gameCharacterUnitId": 33,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3680,
+    "eventId": 225,
+    "gameCharacterUnitId": 38,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3681,
+    "eventId": 225,
+    "gameCharacterUnitId": 43,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3682,
+    "eventId": 225,
+    "gameCharacterUnitId": 48,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3683,
+    "eventId": 225,
+    "gameCharacterUnitId": 53,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3684,
+    "eventId": 225,
+    "cardAttr": "pure",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3685,
+    "eventId": 226,
+    "gameCharacterUnitId": 13,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3686,
+    "eventId": 226,
+    "gameCharacterUnitId": 14,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3687,
+    "eventId": 226,
+    "gameCharacterUnitId": 15,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3688,
+    "eventId": 226,
+    "gameCharacterUnitId": 16,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3689,
+    "eventId": 226,
+    "gameCharacterUnitId": 13,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3690,
+    "eventId": 226,
+    "gameCharacterUnitId": 14,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3691,
+    "eventId": 226,
+    "gameCharacterUnitId": 15,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3692,
+    "eventId": 226,
+    "gameCharacterUnitId": 16,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3693,
+    "eventId": 226,
+    "gameCharacterUnitId": 13,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3694,
+    "eventId": 226,
+    "gameCharacterUnitId": 14,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3695,
+    "eventId": 226,
+    "gameCharacterUnitId": 15,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3696,
+    "eventId": 226,
+    "gameCharacterUnitId": 16,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3697,
+    "eventId": 226,
+    "gameCharacterUnitId": 13,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3698,
+    "eventId": 226,
+    "gameCharacterUnitId": 14,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3699,
+    "eventId": 226,
+    "gameCharacterUnitId": 15,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3700,
+    "eventId": 226,
+    "gameCharacterUnitId": 16,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3701,
+    "eventId": 226,
+    "gameCharacterUnitId": 13,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3702,
+    "eventId": 226,
+    "gameCharacterUnitId": 14,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3703,
+    "eventId": 226,
+    "gameCharacterUnitId": 15,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3704,
+    "eventId": 226,
+    "gameCharacterUnitId": 16,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3705,
+    "eventId": 226,
+    "cardAttr": "cute",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3706,
+    "eventId": 226,
+    "cardAttr": "cool",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3707,
+    "eventId": 226,
+    "cardAttr": "pure",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3708,
+    "eventId": 226,
+    "cardAttr": "happy",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3709,
+    "eventId": 226,
+    "cardAttr": "mysterious",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3710,
+    "eventId": 227,
+    "gameCharacterUnitId": 1,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3711,
+    "eventId": 227,
+    "gameCharacterUnitId": 2,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3712,
+    "eventId": 227,
+    "gameCharacterUnitId": 3,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3713,
+    "eventId": 227,
+    "gameCharacterUnitId": 4,
+    "cardAttr": "cute",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3714,
+    "eventId": 227,
+    "gameCharacterUnitId": 1,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3715,
+    "eventId": 227,
+    "gameCharacterUnitId": 2,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3716,
+    "eventId": 227,
+    "gameCharacterUnitId": 3,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3717,
+    "eventId": 227,
+    "gameCharacterUnitId": 4,
+    "cardAttr": "cool",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3718,
+    "eventId": 227,
+    "gameCharacterUnitId": 1,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3719,
+    "eventId": 227,
+    "gameCharacterUnitId": 2,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3720,
+    "eventId": 227,
+    "gameCharacterUnitId": 3,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3721,
+    "eventId": 227,
+    "gameCharacterUnitId": 4,
+    "cardAttr": "pure",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3722,
+    "eventId": 227,
+    "gameCharacterUnitId": 1,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3723,
+    "eventId": 227,
+    "gameCharacterUnitId": 2,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3724,
+    "eventId": 227,
+    "gameCharacterUnitId": 3,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3725,
+    "eventId": 227,
+    "gameCharacterUnitId": 4,
+    "cardAttr": "happy",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3726,
+    "eventId": 227,
+    "gameCharacterUnitId": 1,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3727,
+    "eventId": 227,
+    "gameCharacterUnitId": 2,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3728,
+    "eventId": 227,
+    "gameCharacterUnitId": 3,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3729,
+    "eventId": 227,
+    "gameCharacterUnitId": 4,
+    "cardAttr": "mysterious",
+    "bonusRate": 75.0
+  },
+  {
+    "id": 3730,
+    "eventId": 227,
+    "cardAttr": "cute",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3731,
+    "eventId": 227,
+    "cardAttr": "cool",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3732,
+    "eventId": 227,
+    "cardAttr": "pure",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3733,
+    "eventId": 227,
+    "cardAttr": "happy",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3734,
+    "eventId": 227,
+    "cardAttr": "mysterious",
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3735,
+    "eventId": 228,
+    "gameCharacterUnitId": 9,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3736,
+    "eventId": 228,
+    "gameCharacterUnitId": 10,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3737,
+    "eventId": 228,
+    "gameCharacterUnitId": 11,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3738,
+    "eventId": 228,
+    "gameCharacterUnitId": 12,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3739,
+    "eventId": 228,
+    "gameCharacterUnitId": 29,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3740,
+    "eventId": 228,
+    "gameCharacterUnitId": 34,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3741,
+    "eventId": 228,
+    "gameCharacterUnitId": 39,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3742,
+    "eventId": 228,
+    "gameCharacterUnitId": 44,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3743,
+    "eventId": 228,
+    "gameCharacterUnitId": 49,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3744,
+    "eventId": 228,
+    "gameCharacterUnitId": 54,
+    "cardAttr": "cool",
+    "bonusRate": 50.0
+  },
+  {
+    "id": 3745,
+    "eventId": 228,
+    "gameCharacterUnitId": 9,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3746,
+    "eventId": 228,
+    "gameCharacterUnitId": 10,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3747,
+    "eventId": 228,
+    "gameCharacterUnitId": 11,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3748,
+    "eventId": 228,
+    "gameCharacterUnitId": 12,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3749,
+    "eventId": 228,
+    "gameCharacterUnitId": 29,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3750,
+    "eventId": 228,
+    "gameCharacterUnitId": 34,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3751,
+    "eventId": 228,
+    "gameCharacterUnitId": 39,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3752,
+    "eventId": 228,
+    "gameCharacterUnitId": 44,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3753,
+    "eventId": 228,
+    "gameCharacterUnitId": 49,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3754,
+    "eventId": 228,
+    "gameCharacterUnitId": 54,
+    "bonusRate": 25.0
+  },
+  {
+    "id": 3755,
+    "eventId": 228,
+    "cardAttr": "cool",
+    "bonusRate": 25.0
   }
 ]

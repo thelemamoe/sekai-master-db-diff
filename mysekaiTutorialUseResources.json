@@ -361,5 +361,35 @@
     "id": 69,
     "resourceType": "mysekai_fixture",
     "resourceId": 840
+  },
+  {
+    "id": 70,
+    "resourceType": "mysekai_fixture",
+    "resourceId": 1469
+  },
+  {
+    "id": 71,
+    "resourceType": "mysekai_fixture",
+    "resourceId": 1795
+  },
+  {
+    "id": 72,
+    "resourceType": "mysekai_fixture",
+    "resourceId": 1840
+  },
+  {
+    "id": 73,
+    "resourceType": "mysekai_fixture",
+    "resourceId": 1841
+  },
+  {
+    "id": 74,
+    "resourceType": "mysekai_fixture",
+    "resourceId": 1839
+  },
+  {
+    "id": 75,
+    "resourceType": "mysekai_fixture",
+    "resourceId": 1842
   }
 ]

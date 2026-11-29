@@ -1275,5 +1275,265 @@
     ],
     "seq": 600,
     "assetbundleName": "ab_gacha_tab_15"
+  },
+  {
+    "id": 131,
+    "childGachaIds": [
+      931,
+      932
+    ],
+    "seq": 600,
+    "assetbundleName": "ab_gacha_tab_16"
+  },
+  {
+    "id": 132,
+    "childGachaIds": [
+      934,
+      935
+    ],
+    "seq": 560,
+    "assetbundleName": "ab_gacha_tab_30"
+  },
+  {
+    "id": 133,
+    "childGachaIds": [
+      939,
+      940
+    ],
+    "seq": 600,
+    "assetbundleName": "ab_gacha_tab_17"
+  },
+  {
+    "id": 134,
+    "childGachaIds": [
+      943,
+      944
+    ],
+    "seq": 600,
+    "assetbundleName": "ab_gacha_tab_18"
+  },
+  {
+    "id": 135,
+    "childGachaIds": [
+      948,
+      949
+    ],
+    "seq": 560,
+    "assetbundleName": "ab_gacha_tab_30"
+  },
+  {
+    "id": 136,
+    "childGachaIds": [
+      950,
+      951
+    ],
+    "seq": 600,
+    "assetbundleName": "ab_gacha_tab_19"
+  },
+  {
+    "id": 137,
+    "childGachaIds": [
+      953,
+      954
+    ],
+    "seq": 570,
+    "assetbundleName": "ab_gacha_tab_20"
+  },
+  {
+    "id": 138,
+    "childGachaIds": [
+      960,
+      961
+    ],
+    "seq": 560,
+    "assetbundleName": "ab_gacha_tab_30"
+  },
+  {
+    "id": 139,
+    "childGachaIds": [
+      962,
+      963
+    ],
+    "seq": 600,
+    "assetbundleName": "ab_gacha_tab_21"
+  },
+  {
+    "id": 140,
+    "childGachaIds": [
+      972,
+      973
+    ],
+    "seq": 560,
+    "assetbundleName": "ab_gacha_tab_30"
+  },
+  {
+    "id": 141,
+    "childGachaIds": [
+      974,
+      975
+    ],
+    "seq": 600,
+    "assetbundleName": "ab_gacha_tab_22"
+  },
+  {
+    "id": 142,
+    "childGachaIds": [
+      977,
+      978
+    ],
+    "seq": 570,
+    "assetbundleName": "ab_gacha_tab_23"
+  },
+  {
+    "id": 143,
+    "childGachaIds": [
+      984,
+      985
+    ],
+    "seq": 570,
+    "assetbundleName": "ab_gacha_tab_24"
+  },
+  {
+    "id": 144,
+    "childGachaIds": [
+      988,
+      989
+    ],
+    "seq": 560,
+    "assetbundleName": "ab_gacha_tab_30"
+  },
+  {
+    "id": 145,
+    "childGachaIds": [
+      991,
+      992
+    ],
+    "seq": 570,
+    "assetbundleName": "ab_gacha_tab_25"
+  },
+  {
+    "id": 146,
+    "childGachaIds": [
+      993,
+      994
+    ],
+    "seq": 560,
+    "assetbundleName": "ab_gacha_tab_26"
+  },
+  {
+    "id": 147,
+    "childGachaIds": [
+      4000,
+      4001
+    ],
+    "seq": 570,
+    "assetbundleName": "ab_gacha_tab_27"
+  },
+  {
+    "id": 148,
+    "childGachaIds": [
+      4003,
+      4004
+    ],
+    "seq": 560,
+    "assetbundleName": "ab_gacha_tab_30"
+  },
+  {
+    "id": 149,
+    "childGachaIds": [
+      4012,
+      4013
+    ],
+    "seq": 510,
+    "assetbundleName": "ab_gacha_tab_38"
+  },
+  {
+    "id": 150,
+    "childGachaIds": [
+      4016,
+      4017,
+      4018,
+      4019,
+      4020,
+      4021
+    ],
+    "seq": 250,
+    "assetbundleName": "ab_gacha_tab_39"
+  },
+  {
+    "id": 151,
+    "childGachaIds": [
+      4025,
+      4026,
+      4027,
+      4028,
+      4037,
+      4038
+    ],
+    "seq": 5000,
+    "assetbundleName": "ab_gacha_tab_40"
+  },
+  {
+    "id": 152,
+    "childGachaIds": [
+      4031,
+      4032
+    ],
+    "seq": 570,
+    "assetbundleName": "ab_gacha_tab_2"
+  },
+  {
+    "id": 153,
+    "childGachaIds": [
+      4041,
+      4042
+    ],
+    "seq": 560,
+    "assetbundleName": "ab_gacha_tab_30"
+  },
+  {
+    "id": 154,
+    "childGachaIds": [
+      4047,
+      4048
+    ],
+    "seq": 570,
+    "assetbundleName": "ab_gacha_tab_3"
+  },
+  {
+    "id": 155,
+    "childGachaIds": [
+      4055,
+      4056
+    ],
+    "seq": 570,
+    "assetbundleName": "ab_gacha_tab_4"
+  },
+  {
+    "id": 156,
+    "childGachaIds": [
+      4058,
+      4059
+    ],
+    "seq": 570,
+    "assetbundleName": "ab_gacha_tab_5"
+  },
+  {
+    "id": 157,
+    "childGachaIds": [
+      4061,
+      4062
+    ],
+    "seq": 560,
+    "assetbundleName": "ab_gacha_tab_30"
+  },
+  {
+    "id": 158,
+    "childGachaIds": [
+      4074,
+      4075
+    ],
+    "seq": 570,
+    "assetbundleName": "ab_gacha_tab_6"
   }
 ]

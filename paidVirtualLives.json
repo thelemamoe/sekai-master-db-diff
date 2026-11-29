@@ -1704,6 +1704,234 @@
     "isTheater": true
   },
   {
+    "id": 2138,
+    "virtualLiveId": 446,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "light_sound"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2138",
+    "backgroundAssetbundleName": "vl_archive_bg_02",
+    "isTheater": true
+  },
+  {
+    "id": 2139,
+    "virtualLiveId": 450,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "school_refusal"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2139",
+    "backgroundAssetbundleName": "vl_archive_bg_09",
+    "isTheater": true
+  },
+  {
+    "id": 2140,
+    "virtualLiveId": 451,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "piapro"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2140",
+    "backgroundAssetbundleName": "vl_archive_bg_22",
+    "isTheater": true
+  },
+  {
+    "id": 2141,
+    "virtualLiveId": 453,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "school_refusal"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2141",
+    "backgroundAssetbundleName": "vl_archive_bg_23",
+    "isTheater": true
+  },
+  {
+    "id": 2142,
+    "virtualLiveId": 454,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "piapro"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2142",
+    "backgroundAssetbundleName": "vl_archive_bg_10",
+    "isTheater": true
+  },
+  {
+    "id": 2143,
+    "virtualLiveId": 457,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "street"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2143",
+    "backgroundAssetbundleName": "vl_archive_bg_03",
+    "isTheater": true
+  },
+  {
+    "id": 2144,
+    "virtualLiveId": 460,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "idol"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2144",
+    "backgroundAssetbundleName": "vl_archive_bg_21",
+    "isTheater": true
+  },
+  {
+    "id": 2145,
+    "virtualLiveId": 463,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "idol"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2145",
+    "backgroundAssetbundleName": "vl_archive_bg_21",
+    "isTheater": true
+  },
+  {
+    "id": 2146,
+    "virtualLiveId": 465,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "school_refusal"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2146",
+    "backgroundAssetbundleName": "vl_archive_bg_09",
+    "isTheater": true
+  },
+  {
+    "id": 2147,
+    "virtualLiveId": 468,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "light_sound"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2147",
+    "backgroundAssetbundleName": "vl_archive_bg_02",
+    "isTheater": true
+  },
+  {
+    "id": 2148,
+    "virtualLiveId": 470,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "theme_park"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2148",
+    "backgroundAssetbundleName": "vl_archive_bg_08",
+    "isTheater": true
+  },
+  {
+    "id": 2149,
+    "virtualLiveId": 471,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "street"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2149",
+    "backgroundAssetbundleName": "vl_archive_bg_10",
+    "isTheater": true
+  },
+  {
+    "id": 2150,
+    "virtualLiveId": 473,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "theme_park"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2150",
+    "backgroundAssetbundleName": "vl_archive_bg_17",
+    "isTheater": true
+  },
+  {
+    "id": 2151,
+    "virtualLiveId": 477,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "theme_park"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2151",
+    "backgroundAssetbundleName": "vl_archive_bg_17",
+    "isTheater": true
+  },
+  {
+    "id": 2152,
+    "virtualLiveId": 478,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "street"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2152",
+    "backgroundAssetbundleName": "vl_archive_bg_22",
+    "isTheater": true
+  },
+  {
+    "id": 2153,
+    "virtualLiveId": 480,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "light_sound"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2153",
+    "backgroundAssetbundleName": "vl_archive_bg_07",
+    "isTheater": true
+  },
+  {
+    "id": 2154,
+    "virtualLiveId": 482,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "school_refusal"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2154",
+    "backgroundAssetbundleName": "vl_archive_bg_09",
+    "isTheater": true
+  },
+  {
+    "id": 2155,
+    "virtualLiveId": 483,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "piapro"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2155",
+    "backgroundAssetbundleName": "vl_archive_bg_08",
+    "isTheater": true
+  },
+  {
+    "id": 2156,
+    "virtualLiveId": 485,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "birthday",
+    "units": [
+      "theme_park"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_2156",
+    "backgroundAssetbundleName": "vl_archive_bg_24",
+    "isTheater": true
+  },
+  {
     "id": 3008,
     "virtualLiveId": 12,
     "virtualLivePart": 0,
@@ -2304,6 +2532,18 @@
     "isTheater": true
   },
   {
+    "id": 3058,
+    "virtualLiveId": 426,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "none"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_3058",
+    "backgroundAssetbundleName": "vl_archive_bg_29",
+    "isTheater": true
+  },
+  {
     "id": 4001,
     "virtualLiveId": 20001,
     "virtualLivePart": 0,
@@ -2594,5 +2834,317 @@
     "paidVirtualLiveType": "virtual_message",
     "units": [],
     "isTheater": false
+  },
+  {
+    "id": 6000,
+    "virtualLiveId": 491,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "light_sound"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6000",
+    "backgroundAssetbundleName": "vl_archive_bg_02",
+    "isTheater": true
+  },
+  {
+    "id": 6001,
+    "virtualLiveId": 492,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "light_sound"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6001",
+    "backgroundAssetbundleName": "vl_archive_bg_02",
+    "isTheater": true
+  },
+  {
+    "id": 6002,
+    "virtualLiveId": 493,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "light_sound"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6002",
+    "backgroundAssetbundleName": "vl_archive_bg_02",
+    "isTheater": true
+  },
+  {
+    "id": 6003,
+    "virtualLiveId": 494,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "light_sound"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6003",
+    "backgroundAssetbundleName": "vl_archive_bg_02",
+    "isTheater": true
+  },
+  {
+    "id": 6004,
+    "virtualLiveId": 495,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "idol"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6004",
+    "backgroundAssetbundleName": "vl_archive_bg_15",
+    "isTheater": true
+  },
+  {
+    "id": 6005,
+    "virtualLiveId": 496,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "idol"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6005",
+    "backgroundAssetbundleName": "vl_archive_bg_15",
+    "isTheater": true
+  },
+  {
+    "id": 6006,
+    "virtualLiveId": 497,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "idol"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6006",
+    "backgroundAssetbundleName": "vl_archive_bg_15",
+    "isTheater": true
+  },
+  {
+    "id": 6007,
+    "virtualLiveId": 498,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "idol"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6007",
+    "backgroundAssetbundleName": "vl_archive_bg_15",
+    "isTheater": true
+  },
+  {
+    "id": 6008,
+    "virtualLiveId": 499,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "street"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6008",
+    "backgroundAssetbundleName": "vl_archive_bg_10",
+    "isTheater": true
+  },
+  {
+    "id": 6009,
+    "virtualLiveId": 500,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "street"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6009",
+    "backgroundAssetbundleName": "vl_archive_bg_10",
+    "isTheater": true
+  },
+  {
+    "id": 6010,
+    "virtualLiveId": 501,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "street"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6010",
+    "backgroundAssetbundleName": "vl_archive_bg_10",
+    "isTheater": true
+  },
+  {
+    "id": 6011,
+    "virtualLiveId": 502,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "street"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6011",
+    "backgroundAssetbundleName": "vl_archive_bg_10",
+    "isTheater": true
+  },
+  {
+    "id": 6012,
+    "virtualLiveId": 503,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "theme_park"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6012",
+    "backgroundAssetbundleName": "vl_archive_bg_17",
+    "isTheater": true
+  },
+  {
+    "id": 6013,
+    "virtualLiveId": 504,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "theme_park"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6013",
+    "backgroundAssetbundleName": "vl_archive_bg_17",
+    "isTheater": true
+  },
+  {
+    "id": 6014,
+    "virtualLiveId": 505,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "theme_park"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6014",
+    "backgroundAssetbundleName": "vl_archive_bg_17",
+    "isTheater": true
+  },
+  {
+    "id": 6015,
+    "virtualLiveId": 506,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "theme_park"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6015",
+    "backgroundAssetbundleName": "vl_archive_bg_17",
+    "isTheater": true
+  },
+  {
+    "id": 6016,
+    "virtualLiveId": 507,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "school_refusal"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6016",
+    "backgroundAssetbundleName": "vl_archive_bg_23",
+    "isTheater": true
+  },
+  {
+    "id": 6017,
+    "virtualLiveId": 508,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "school_refusal"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6017",
+    "backgroundAssetbundleName": "vl_archive_bg_23",
+    "isTheater": true
+  },
+  {
+    "id": 6018,
+    "virtualLiveId": 509,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "school_refusal"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6018",
+    "backgroundAssetbundleName": "vl_archive_bg_23",
+    "isTheater": true
+  },
+  {
+    "id": 6019,
+    "virtualLiveId": 510,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "school_refusal"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6019",
+    "backgroundAssetbundleName": "vl_archive_bg_23",
+    "isTheater": true
+  },
+  {
+    "id": 6020,
+    "virtualLiveId": 511,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "piapro"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6020",
+    "backgroundAssetbundleName": "vl_archive_bg_15",
+    "isTheater": true
+  },
+  {
+    "id": 6021,
+    "virtualLiveId": 512,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "piapro"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6021",
+    "backgroundAssetbundleName": "vl_archive_bg_10",
+    "isTheater": true
+  },
+  {
+    "id": 6022,
+    "virtualLiveId": 513,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "piapro"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6022",
+    "backgroundAssetbundleName": "vl_archive_bg_23",
+    "isTheater": true
+  },
+  {
+    "id": 6023,
+    "virtualLiveId": 514,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "piapro"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6023",
+    "backgroundAssetbundleName": "vl_archive_bg_15",
+    "isTheater": true
+  },
+  {
+    "id": 6024,
+    "virtualLiveId": 515,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "piapro"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6024",
+    "backgroundAssetbundleName": "vl_archive_bg_02",
+    "isTheater": true
+  },
+  {
+    "id": 6025,
+    "virtualLiveId": 516,
+    "virtualLivePart": 0,
+    "paidVirtualLiveType": "season",
+    "units": [
+      "piapro"
+    ],
+    "iconAssetbundleName": "vl_archive_icon_6025",
+    "backgroundAssetbundleName": "vl_archive_bg_17",
+    "isTheater": true
   }
 ]
